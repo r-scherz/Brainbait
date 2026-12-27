@@ -396,7 +396,7 @@
   "palast": {
    "datei": "Summer Palace (3019150201).jpg",
    "was": "Pagode im Sommerpalast, Peking",
-   "mitte": "50% 40%",
+   "mitte": "50% 18%",
    "urheber": "Dave Proffer",
    "lizenz": "CC BY 2.0",
    "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
@@ -435,7 +435,7 @@
   "rakete": {
    "datei": "Falcon 9 preparing to launch CRS-5 Dragon (16077173984).jpg",
    "was": "Falcon 9 vor dem Start",
-   "mitte": "50% 50%",
+   "mitte": "78% 40%",
    "urheber": "SpaceX",
    "lizenz": "CC0",
    "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -576,17 +576,17 @@
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Vasa_-_panoramio.jpg/960px-Vasa_-_panoramio.jpg"
   },
   "vasa_deck": {
-   "datei": "Vasa ship by Hanay (56).jpg",
-   "was": "Die Vasa",
+   "datei": "Regalskeppet Vasa av Björn Landström.jpg",
+   "was": "Björn Landström: Die Vasa",
    "mitte": "50% 50%",
-   "urheber": "Hanay",
-   "lizenz": "CC BY-SA 3.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Vasa_ship_by_Hanay_(56).jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vasa_ship_by_Hanay_(56).jpg/120px-Vasa_ship_by_Hanay_(56).jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vasa_ship_by_Hanay_(56).jpg/330px-Vasa_ship_by_Hanay_(56).jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vasa_ship_by_Hanay_(56).jpg/960px-Vasa_ship_by_Hanay_(56).jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Vasa_ship_by_Hanay_(56).jpg/960px-Vasa_ship_by_Hanay_(56).jpg"
+   "urheber": "Björn Landström (1917–2002)",
+   "lizenz": "CC0",
+   "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/120px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/330px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/960px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/960px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg"
   },
   "vasa_heck": {
    "datei": "Vasa Museum interior 1.jpg",
