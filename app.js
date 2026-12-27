@@ -29,6 +29,17 @@ const mini = key => {
   const b = daten.bilder[key];
   return `<img src="${sicher(b.klein)}" alt="" crossorigin="anonymous" loading="lazy" decoding="async" draggable="false" style="object-position:${b.mitte || "50% 50%"}">`;
 };
+// Lädt ein Foto nicht, still noch dreimal versuchen. Bis dahin bleibt die Fläche leer.
+document.addEventListener("error", e => {
+  const bild = e.target;
+  if (bild.tagName !== "IMG") return;
+  bild.style.visibility = "hidden";
+  const mal = +(bild.dataset.mal || 0);
+  if (mal < 3) setTimeout(() => { bild.dataset.mal = mal + 1; bild.src = bild.src; }, 4000 * (mal + 1));
+}, true);
+document.addEventListener("load", e => { if (e.target.tagName === "IMG") e.target.style.visibility = ""; }, true);
+window.addEventListener("online", () => $$("img").forEach(b => { if (b.style.visibility === "hidden") { b.dataset.mal = 0; b.src = b.src; } }));
+
 const pumpe = () => {
   const schaufeln = [0, 60, 120, 180, 240, 300].map(w =>
     `<g transform="rotate(${w} 195 270)"><path d="M195 238C222 226 238 206 232 176" stroke="#fff" stroke-width="5"/><path class="fliesst" d="M203 236C240 226 258 204 256 172" stroke="#6cc4ff" stroke-width="5"/></g>`).join("");

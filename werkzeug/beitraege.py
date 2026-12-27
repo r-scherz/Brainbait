@@ -197,7 +197,7 @@ BEITRAEGE = [
             ("tulpen_satire", ["Bis heute heißt es, | das habe das ganze Land ruiniert.",
                                "Die Historikerin [Anne Goldgar](Anne Goldgar) | hat in den Archiven nachgesehen. | "
                                "Sie fand niemanden, | der deswegen pleiteging."]),
-            ("tulpen_satire", ["Viele der wilden Geschichten | stammen aus Spottschriften von damals."]),
+            ("tulpen_wagen", ["Viele der wilden Geschichten | stammen aus Spottschriften von damals."]),
             ("tulpe", ["Die Blase gab es also. | Der große Zusammenbruch danach | ist vor allem eine gute Geschichte."]),
         ],
     ),
