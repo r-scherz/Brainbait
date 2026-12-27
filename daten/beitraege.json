@@ -1,0 +1,1676 @@
+{
+ "themen": [
+  {
+   "id": "finanzen",
+   "name": "Finanzen",
+   "bild": "muenzen"
+  },
+  {
+   "id": "ki",
+   "name": "KI",
+   "bild": "tuerke"
+  },
+  {
+   "id": "autos",
+   "name": "Autos",
+   "bild": "motorwagen"
+  },
+  {
+   "id": "technik",
+   "name": "Technik",
+   "bild": "espresso"
+  },
+  {
+   "id": "geschichte",
+   "name": "Geschichte",
+   "bild": "palast"
+  },
+  {
+   "id": "psychologie",
+   "name": "Psychologie",
+   "bild": "hans"
+  },
+  {
+   "id": "weltall",
+   "name": "Weltall",
+   "bild": "rakete"
+  },
+  {
+   "id": "welt",
+   "name": "Allgemeinwissen",
+   "bild": "venedig"
+  }
+ ],
+ "bilder": {
+  "amazon": {},
+  "apollo15": {},
+  "apotheke": {},
+  "astronaut": {},
+  "bertha": {},
+  "beschnitten": {},
+  "bohlin": {},
+  "diomedes": {},
+  "eiffel": {},
+  "erde": {},
+  "espresso": {},
+  "gurt": {},
+  "hans": {},
+  "hans2": {},
+  "hans3": {},
+  "haughwout": {},
+  "iss": {},
+  "iss2": {},
+  "kourou": {},
+  "laufrad": {},
+  "motor": {},
+  "motorwagen": {},
+  "muenzen": {},
+  "newton": {},
+  "newyork": {},
+  "otis": {},
+  "otis_patent": {},
+  "palast": {},
+  "pumpe": {},
+  "pyramide": {},
+  "rakete": {},
+  "rialto": {},
+  "start": {},
+  "tuerke": {},
+  "tuerke_innen": {},
+  "tuerke_offen": {},
+  "tulpe": {},
+  "tulpen_feld": {},
+  "tulpen_satire": {},
+  "vasa": {},
+  "vasa_deck": {},
+  "vasa_heck": {},
+  "vasa_modell": {},
+  "venedig": {},
+  "venedig_kanal": {},
+  "venus": {},
+  "weizenbaum": {}
+ },
+ "beitraege": [
+  {
+   "id": "sommerpalast",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "palast",
+   "titel": "Das Geld war für Kriegsschiffe gedacht. Gebaut wurde ein Palast.",
+   "text": "Kaiserin Cixi ließ ab den 1880ern den Sommerpalast in Peking herrichten. Bezahlt hat zum Teil die Marine, deren Geld dafür umgeleitet wurde. Wie viel es war, ist bis heute umstritten. 1894 kam der Krieg gegen Japan, und Chinas wichtigste Flotte ging dabei unter. Im Park liegt noch immer ein Schiff: Es ist aus Stein und kann nicht fahren.",
+   "quelle": {
+    "name": "Wikipedia: Marble Boat",
+    "url": "https://en.wikipedia.org/wiki/Marble_Boat"
+   }
+  },
+  {
+   "id": "espresso",
+   "typ": "fakt",
+   "thema": "technik",
+   "bild": "espresso",
+   "titel": "In der Espressomaschine herrscht ein Druck wie 90 Meter unter Wasser.",
+   "text": "Rund 9 bar pressen das heiße Wasser durch das Kaffeemehl. Alle zehn Meter Wassertiefe bringen etwa ein bar dazu, daher die 90 Meter. Die frühen Maschinen arbeiteten mit Dampf und schafften nur etwa 1,5 bar. Erst der Hebel von Achille Gaggia brachte ab 1948 genug Druck für die Schaumschicht, die heute jeder erwartet: die Crema.",
+   "quelle": {
+    "name": "Gaggia: Firmengeschichte",
+    "url": "https://www.gaggia.com/our-history/"
+   }
+  },
+  {
+   "id": "raketen-osten",
+   "typ": "video",
+   "thema": "weltall",
+   "bild": "rakete",
+   "titel": "Warum Raketen meistens Richtung Osten starten",
+   "quelle": {
+    "name": "Aerospaceweb: Launch Speeds and Earth Rotation",
+    "url": "https://aerospaceweb.org/question/spacecraft/q0115b.shtml"
+   },
+   "ton": "ton/raketen-osten-987a3b5a.m4a",
+   "dauer": 49.06,
+   "szenen": [
+    {
+     "bild": "rakete",
+     "ab": 0.0
+    },
+    {
+     "bild": "erde",
+     "ab": 8.95
+    },
+    {
+     "bild": "start",
+     "ab": 19.13
+    },
+    {
+     "bild": "kourou",
+     "ab": 28.55
+    },
+    {
+     "bild": "rakete",
+     "ab": 35.8
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Die Erde schiebt sie"
+    ],
+    [
+     0.89,
+     "schon vor dem Start an."
+    ],
+    [
+     2.6,
+     "Eine Rakete auf der Rampe"
+    ],
+    [
+     3.98,
+     "sieht aus, als würde sie stillstehen."
+    ],
+    [
+     6.75,
+     "In Wahrheit fährt sie längst mit."
+    ],
+    [
+     8.95,
+     "Am Äquator dreht sich der Boden"
+    ],
+    [
+     10.71,
+     "mit rund 1.670 Stundenkilometern"
+    ],
+    [
+     13.67,
+     "nach Osten."
+    ],
+    [
+     14.85,
+     "Wer in diese Richtung startet,"
+    ],
+    [
+     16.73,
+     "bekommt dieses Tempo geschenkt."
+    ],
+    [
+     19.13,
+     "Für eine Umlaufbahn braucht eine Rakete"
+    ],
+    [
+     21.52,
+     "etwa 28.000 Stundenkilometer."
+    ],
+    [
+     24.76,
+     "Da hilft alles,"
+    ],
+    [
+     25.98,
+     "was keinen Treibstoff kostet."
+    ],
+    [
+     28.55,
+     "Deshalb startet Europa"
+    ],
+    [
+     30.02,
+     "in Südamerika, in Französisch-Guayana."
+    ],
+    [
+     33.23,
+     "Das liegt fast am Äquator."
+    ],
+    [
+     35.8,
+     "Israel macht es umgekehrt."
+    ],
+    [
+     37.62,
+     "Dort fliegen Raketen nach Westen,"
+    ],
+    [
+     39.79,
+     "hinaus aufs Mittelmeer,"
+    ],
+    [
+     41.35,
+     "damit nichts auf die Nachbarländer fällt."
+    ],
+    [
+     44.18,
+     "Dafür müssen sie"
+    ],
+    [
+     45.13,
+     "gegen die Drehung der Erde ankämpfen."
+    ]
+   ]
+  },
+  {
+   "id": "diomedes",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "diomedes",
+   "titel": "Von dieser Insel aus sieht man morgen.",
+   "text": "In der Beringstraße liegen zwei Inseln, knapp vier Kilometer voneinander entfernt. Die kleine gehört zu den USA, die große zu Russland. Dazwischen verläuft die Datumsgrenze. Wenn auf der kleinen Insel Samstagmittag ist, ist es drüben schon Sonntagmorgen. Der Unterschied beträgt je nach Jahreszeit 20 oder 21 Stunden.",
+   "quelle": {
+    "name": "NASA Earth Observatory: Yesterday and Tomorrow Islands",
+    "url": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/"
+   }
+  },
+  {
+   "id": "vasa",
+   "typ": "video",
+   "thema": "geschichte",
+   "bild": "vasa",
+   "titel": "Das Kriegsschiff, das im Hafen unterging",
+   "quelle": {
+    "name": "Vasa-Museum: The Inquiry",
+    "url": "https://www.vasamuseet.se/en/vasa-history/inquest"
+   },
+   "ton": "ton/vasa-0ed5bfc0.m4a",
+   "dauer": 40.94,
+   "szenen": [
+    {
+     "bild": "vasa",
+     "ab": 0.0
+    },
+    {
+     "bild": "vasa_heck",
+     "ab": 10.68
+    },
+    {
+     "bild": "vasa_deck",
+     "ab": 17.07
+    },
+    {
+     "bild": "vasa_modell",
+     "ab": 28.74
+    },
+    {
+     "bild": "vasa",
+     "ab": 33.48
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Das stolzeste Kriegsschiff Schwedens"
+    ],
+    [
+     1.8,
+     "kam ungefähr 1.300 Meter weit."
+    ],
+    [
+     4.77,
+     "Am 10. August 1628"
+    ],
+    [
+     7.34,
+     "legte die Vasa in Stockholm"
+    ],
+    [
+     8.72,
+     "zur ersten Fahrt ab."
+    ],
+    [
+     10.68,
+     "Ein Windstoß drückte sie auf die Seite."
+    ],
+    [
+     12.72,
+     "Wasser lief durch die offenen Kanonenluken,"
+    ],
+    [
+     15.01,
+     "und sie sank noch im Hafen."
+    ],
+    [
+     17.07,
+     "Dabei hatte es eine Warnung gegeben."
+    ],
+    [
+     19.2,
+     "Bei einem Test liefen 30 Männer"
+    ],
+    [
+     20.9,
+     "quer über das Deck,"
+    ],
+    [
+     22.09,
+     "hin und her."
+    ],
+    [
+     22.94,
+     "Das Schiff schwankte so stark,"
+    ],
+    [
+     24.43,
+     "dass der Admiral abbrechen ließ."
+    ],
+    [
+     26.59,
+     "Losgefahren ist man trotzdem."
+    ],
+    [
+     28.74,
+     "Gebaut war sie zu schmal"
+    ],
+    [
+     29.93,
+     "und oben zu schwer."
+    ],
+    [
+     31.11,
+     "Verurteilt wurde dafür niemand."
+    ],
+    [
+     33.48,
+     "1961 hat man sie gehoben."
+    ],
+    [
+     36.18,
+     "Heute steht sie fast vollständig"
+    ],
+    [
+     37.79,
+     "in einem Museum in Stockholm."
+    ]
+   ]
+  },
+  {
+   "id": "kreiselpumpe",
+   "typ": "video",
+   "thema": "technik",
+   "bild": "pumpe",
+   "titel": "Wie eine Kreiselpumpe funktioniert",
+   "quelle": {
+    "name": "KSB Kreiselpumpenlexikon: Self-priming pump",
+    "url": "https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/self-priming-pump-1118358"
+   },
+   "ton": "ton/kreiselpumpe-ce881ced.m4a",
+   "dauer": 37.75,
+   "szenen": [
+    {
+     "bild": "pumpe",
+     "ab": 0.0
+    },
+    {
+     "bild": "zeichnung:pumpe",
+     "ab": 4.51
+    },
+    {
+     "bild": "laufrad",
+     "ab": 23.39
+    },
+    {
+     "bild": "pumpe",
+     "ab": 31.56
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Diese Pumpe hat keinen Kolben."
+    ],
+    [
+     1.82,
+     "Sie schleudert das Wasser einfach hinaus."
+    ],
+    [
+     4.51,
+     "Innen dreht sich ein Rad"
+    ],
+    [
+     5.78,
+     "mit gebogenen Schaufeln."
+    ],
+    [
+     7.19,
+     "Das Wasser kommt in der Mitte an,"
+    ],
+    [
+     9.02,
+     "wird mitgerissen"
+    ],
+    [
+     9.87,
+     "und nach außen geschleudert."
+    ],
+    [
+     11.71,
+     "In der Mitte fehlt es dann."
+    ],
+    [
+     13.05,
+     "Dort entsteht ein Unterdruck,"
+    ],
+    [
+     14.59,
+     "und neues Wasser strömt nach."
+    ],
+    [
+     16.43,
+     "Rundherum sitzt ein Gehäuse,"
+    ],
+    [
+     17.99,
+     "das wie ein Schneckenhaus"
+    ],
+    [
+     18.94,
+     "immer weiter wird."
+    ],
+    [
+     19.86,
+     "Darin wird das Wasser langsamer,"
+    ],
+    [
+     21.45,
+     "und aus Tempo wird Druck."
+    ],
+    [
+     23.39,
+     "Einen Schwachpunkt gibt es: Luft."
+    ],
+    [
+     25.25,
+     "Sie ist zu leicht zum Schleudern."
+    ],
+    [
+     27.24,
+     "Darum müssen die meisten dieser Pumpen"
+    ],
+    [
+     29.04,
+     "vor dem Start mit Wasser gefüllt sein."
+    ],
+    [
+     31.56,
+     "Nach demselben Prinzip läuft das Wasser"
+    ],
+    [
+     33.59,
+     "durch Heizungen"
+    ],
+    [
+     34.33,
+     "und durch die Kühlung vieler Autos."
+    ]
+   ]
+  },
+  {
+   "id": "venustag",
+   "typ": "frage",
+   "thema": "weltall",
+   "bild": "venus",
+   "titel": "Auf welchem Planeten dauert eine Drehung länger als ein ganzes Jahr?",
+   "antworten": [
+    "Merkur",
+    "Venus",
+    "Mars",
+    "Jupiter"
+   ],
+   "richtig": 1,
+   "text": "Die Venus braucht 243 Erdtage für eine Drehung um sich selbst, aber nur 225 für eine Runde um die Sonne. Sie dreht sich außerdem verkehrt herum. Die Sonne geht dort im Westen auf.",
+   "quelle": {
+    "name": "NASA Space Place: All About Venus",
+    "url": "https://spaceplace.nasa.gov/all-about-venus/"
+   }
+  },
+  {
+   "id": "dreipunktgurt",
+   "typ": "video",
+   "thema": "autos",
+   "bild": "gurt",
+   "titel": "Volvo hat dieses Patent einfach freigegeben",
+   "quelle": {
+    "name": "Deutsches Patentamt: Der Dreipunktgurt",
+    "url": "https://www.dpma.de/entdecken/meilensteine/erfindungen-die-geschichten-schrieben/dreipunktgurt"
+   },
+   "ton": "ton/dreipunktgurt-ac73a372.m4a",
+   "dauer": 38.62,
+   "szenen": [
+    {
+     "bild": "gurt",
+     "ab": 0.0
+    },
+    {
+     "bild": "bohlin",
+     "ab": 11.97
+    },
+    {
+     "bild": "amazon",
+     "ab": 21.47
+    },
+    {
+     "bild": "gurt",
+     "ab": 27.65
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Ein Teil in deinem Auto"
+    ],
+    [
+     1.16,
+     "hat Volvo der Konkurrenz"
+    ],
+    [
+     2.32,
+     "einfach überlassen."
+    ],
+    [
+     3.77,
+     "Der Ingenieur Nils Bohlin"
+    ],
+    [
+     5.19,
+     "kam 1958 zu Volvo."
+    ],
+    [
+     7.8,
+     "Vorher hatte er bei Saab"
+    ],
+    [
+     9.03,
+     "an Schleudersitzen für Flugzeuge gearbeitet."
+    ],
+    [
+     11.97,
+     "Ein Gurt nur über dem Bauch"
+    ],
+    [
+     13.14,
+     "war ihm zu wenig."
+    ],
+    [
+     14.5,
+     "Also führte er ein Band"
+    ],
+    [
+     15.71,
+     "über Brust und Becken"
+    ],
+    [
+     16.73,
+     "und machte es unten neben dem Sitz fest."
+    ],
+    [
+     19.01,
+     "Schließen kann man es mit einer Hand."
+    ],
+    [
+     21.47,
+     "1959 kam der Gurt"
+    ],
+    [
+     23.65,
+     "in die ersten Volvos."
+    ],
+    [
+     24.93,
+     "Das Patent durfte jeder Hersteller nutzen."
+    ],
+    [
+     27.65,
+     "Beliebt war er trotzdem lange nicht."
+    ],
+    [
+     29.73,
+     "In Westdeutschland wurde Anschnallen vorne"
+    ],
+    [
+     31.68,
+     "erst 1976 Pflicht."
+    ],
+    [
+     34.27,
+     "Ein Bußgeld gab es"
+    ],
+    [
+     35.22,
+     "ab 1984."
+    ]
+   ]
+  },
+  {
+   "id": "kluger-hans",
+   "typ": "video",
+   "thema": "psychologie",
+   "bild": "hans",
+   "titel": "Das Pferd, das angeblich rechnen konnte",
+   "quelle": {
+    "name": "Oskar Pfungst: Clever Hans (Buch von 1911, frei lesbar)",
+    "url": "https://www.gutenberg.org/ebooks/33936"
+   },
+   "ton": "ton/kluger-hans-a3e9eb74.m4a",
+   "dauer": 40.6,
+   "szenen": [
+    {
+     "bild": "hans",
+     "ab": 0.0
+    },
+    {
+     "bild": "hans2",
+     "ab": 13.77
+    },
+    {
+     "bild": "hans3",
+     "ab": 22.48
+    },
+    {
+     "bild": "hans",
+     "ab": 29.81
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Dieses Pferd konnte rechnen."
+    ],
+    [
+     2.02,
+     "Zumindest glaubte das"
+    ],
+    [
+     3.38,
+     "halb Berlin."
+    ],
+    [
+     4.83,
+     "Um 1904 führte Wilhelm von Osten"
+    ],
+    [
+     7.4,
+     "seinen Hengst Hans vor."
+    ],
+    [
+     8.95,
+     "Man stellte eine Aufgabe,"
+    ],
+    [
+     10.64,
+     "und Hans klopfte die Antwort"
+    ],
+    [
+     12.19,
+     "mit dem Huf."
+    ],
+    [
+     13.77,
+     "Der Psychologe Oskar Pfungst"
+    ],
+    [
+     15.59,
+     "sah genauer hin."
+    ],
+    [
+     17.15,
+     "Kannte der Fragesteller"
+    ],
+    [
+     18.34,
+     "die Lösung selbst nicht,"
+    ],
+    [
+     20.05,
+     "lag Hans fast immer falsch."
+    ],
+    [
+     22.48,
+     "Das Pferd las die Menschen."
+    ],
+    [
+     24.08,
+     "Bei der richtigen Zahl"
+    ],
+    [
+     25.22,
+     "bewegten sie ganz leicht den Kopf."
+    ],
+    [
+     27.33,
+     "Dann hörte Hans auf zu klopfen."
+    ],
+    [
+     29.81,
+     "Absicht war das keine."
+    ],
+    [
+     31.22,
+     "Nicht einmal sein Besitzer"
+    ],
+    [
+     32.58,
+     "wusste davon."
+    ],
+    [
+     33.85,
+     "Darum lässt man bei guten Versuchen"
+    ],
+    [
+     35.77,
+     "oft auch die Prüfer im Dunkeln,"
+    ],
+    [
+     37.69,
+     "was herauskommen soll."
+    ]
+   ]
+  },
+  {
+   "id": "eliza",
+   "typ": "fakt",
+   "thema": "ki",
+   "bild": "weizenbaum",
+   "titel": "Der erste Chatbot war von 1966. Schon damals wollten Leute mit ihm allein sein.",
+   "text": "Joseph Weizenbaum schrieb am MIT ein Programm namens ELIZA. Es verstand nichts und drehte Sätze nur in Fragen um, so wie ein geduldiger Therapeut. Weizenbaum erzählte später, seine Sekretärin habe ihn nach ein paar Sätzen gebeten, den Raum zu verlassen. Dabei hatte sie monatelang zugesehen, wie das Programm entstand. Ihn hat das so erschreckt, dass er zu einem der schärfsten Kritiker seines Fachs wurde.",
+   "quelle": {
+    "name": "IEEE Spectrum: ELIZA",
+    "url": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
+   }
+  },
+  {
+   "id": "bertha-benz",
+   "typ": "video",
+   "thema": "autos",
+   "bild": "motorwagen",
+   "titel": "Die erste lange Autofahrt war nicht abgesprochen",
+   "quelle": {
+    "name": "Deutsches Patentamt: Bertha Benz",
+    "url": "https://dpma.de/dpma/veroeffentlichungen/patentefrauen/berthabenz/index.html"
+   },
+   "ton": "ton/bertha-benz-11c6101f.m4a",
+   "dauer": 34.84,
+   "szenen": [
+    {
+     "bild": "motorwagen",
+     "ab": 0.0
+    },
+    {
+     "bild": "bertha",
+     "ab": 12.11
+    },
+    {
+     "bild": "apotheke",
+     "ab": 18.4
+    },
+    {
+     "bild": "motor",
+     "ab": 26.41
+    },
+    {
+     "bild": "motorwagen",
+     "ab": 30.32
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Die erste Tankstelle der Welt"
+    ],
+    [
+     1.35,
+     "war eine Apotheke."
+    ],
+    [
+     2.87,
+     "Im August 1888 nahm Bertha Benz"
+    ],
+    [
+     5.78,
+     "den Motorwagen ihres Mannes"
+    ],
+    [
+     7.38,
+     "und fuhr mit ihren zwei Söhnen los."
+    ],
+    [
+     9.59,
+     "Carl Benz wusste nichts davon."
+    ],
+    [
+     12.11,
+     "Von Mannheim nach Pforzheim"
+    ],
+    [
+     13.34,
+     "sind es rund 100 Kilometer."
+    ],
+    [
+     15.26,
+     "So weit war noch niemand"
+    ],
+    [
+     16.41,
+     "mit einem Auto gefahren."
+    ],
+    [
+     18.4,
+     "Unterwegs wurde der Treibstoff knapp."
+    ],
+    [
+     20.38,
+     "In Wiesloch kaufte sie in der Apotheke"
+    ],
+    [
+     22.22,
+     "Ligroin, ein Reinigungsmittel."
+    ],
+    [
+     24.11,
+     "Damit lief der Motor weiter."
+    ],
+    [
+     26.41,
+     "Eine verstopfte Leitung"
+    ],
+    [
+     27.45,
+     "soll sie mit einer Hutnadel"
+    ],
+    [
+     28.61,
+     "frei gemacht haben."
+    ],
+    [
+     30.32,
+     "Danach war klar:"
+    ],
+    [
+     31.36,
+     "Mit diesem Ding"
+    ],
+    [
+     32.02,
+     "kann man wirklich reisen."
+    ]
+   ]
+  },
+  {
+   "id": "kleopatra",
+   "typ": "frage",
+   "thema": "geschichte",
+   "bild": "pyramide",
+   "titel": "Kleopatra starb 30 vor Christus. Was liegt zeitlich näher bei ihr?",
+   "antworten": [
+    "Der Bau der Cheops-Pyramide",
+    "Die Mondlandung"
+   ],
+   "richtig": 1,
+   "text": "Die Mondlandung war rund 2.000 Jahre nach ihrem Tod. Die Cheops-Pyramide stand damals schon etwa 2.500 Jahre. Für Kleopatra war sie älter, als es Kleopatra heute für uns ist.",
+   "quelle": {
+    "name": "WorldAtlas: Cleopatra and the Pyramids",
+    "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html"
+   }
+  },
+  {
+   "id": "schwerelos",
+   "typ": "video",
+   "thema": "weltall",
+   "bild": "iss",
+   "titel": "Warum man auf der Raumstation schwebt",
+   "quelle": {
+    "name": "NASA: What Is Microgravity?",
+    "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
+   },
+   "ton": "ton/schwerelos-7f73a03e.m4a",
+   "dauer": 39.18,
+   "szenen": [
+    {
+     "bild": "iss",
+     "ab": 0.0
+    },
+    {
+     "bild": "astronaut",
+     "ab": 11.93
+    },
+    {
+     "bild": "iss2",
+     "ab": 15.7
+    },
+    {
+     "bild": "astronaut",
+     "ab": 26.13
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Auf der Raumstation"
+    ],
+    [
+     1.25,
+     "gibt es fast so viel Schwerkraft"
+    ],
+    [
+     3.27,
+     "wie bei dir daheim."
+    ],
+    [
+     5.05,
+     "Rund 400 Kilometer über uns"
+    ],
+    [
+     7.39,
+     "zieht die Erde noch"
+    ],
+    [
+     8.54,
+     "mit etwa 90 Prozent ihrer Kraft."
+    ],
+    [
+     11.93,
+     "Trotzdem schweben dort Menschen,"
+    ],
+    [
+     13.66,
+     "Schrauben und Zahnbürsten."
+    ],
+    [
+     15.7,
+     "Der Grund:"
+    ],
+    [
+     16.59,
+     "Die ganze Station fällt."
+    ],
+    [
+     18.73,
+     "Sie ist dabei so schnell,"
+    ],
+    [
+     20.25,
+     "rund 28.000 Stundenkilometer,"
+    ],
+    [
+     23.15,
+     "dass sie ständig"
+    ],
+    [
+     23.95,
+     "an der Erde vorbeifällt."
+    ],
+    [
+     26.13,
+     "Und weil alles gleich schnell fällt,"
+    ],
+    [
+     27.89,
+     "drückt niemand auf den Boden."
+    ],
+    [
+     29.84,
+     "Im Aufzug kennst du das."
+    ],
+    [
+     31.56,
+     "Fährt er nach unten an,"
+    ],
+    [
+     33.17,
+     "bist du kurz etwas leichter."
+    ],
+    [
+     35.09,
+     "Dort oben"
+    ],
+    [
+     35.7,
+     "hört dieser Moment nicht auf."
+    ]
+   ]
+  },
+  {
+   "id": "tulpen",
+   "typ": "video",
+   "thema": "finanzen",
+   "bild": "tulpe",
+   "titel": "Die Tulpenblase, und was wirklich davon stimmt",
+   "quelle": {
+    "name": "Smithsonian Magazine: There Never Was a Real Tulip Fever",
+    "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
+   },
+   "ton": "ton/tulpen-44b4c212.m4a",
+   "dauer": 38.22,
+   "szenen": [
+    {
+     "bild": "tulpe",
+     "ab": 0.0
+    },
+    {
+     "bild": "tulpen_feld",
+     "ab": 10.79
+    },
+    {
+     "bild": "tulpen_satire",
+     "ab": 18.56
+    },
+    {
+     "bild": "tulpen_satire",
+     "ab": 27.99
+    },
+    {
+     "bild": "tulpe",
+     "ab": 32.06
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Für eine einzige Blumenzwiebel"
+    ],
+    [
+     1.57,
+     "zahlte man so viel"
+    ],
+    [
+     2.5,
+     "wie für ein Haus."
+    ],
+    [
+     3.85,
+     "Das war in den Niederlanden,"
+    ],
+    [
+     5.46,
+     "im Winter 1637."
+    ],
+    [
+     7.72,
+     "Die teuersten Tulpen"
+    ],
+    [
+     8.63,
+     "kosteten 5.000 Gulden."
+    ],
+    [
+     10.79,
+     "Gehandelt wurde oft nur auf Papier."
+    ],
+    [
+     12.62,
+     "Die Zwiebel steckte"
+    ],
+    [
+     13.45,
+     "noch in der Erde."
+    ],
+    [
+     14.71,
+     "Im Februar blieben die Käufer aus,"
+    ],
+    [
+     16.58,
+     "und die Preise brachen ein."
+    ],
+    [
+     18.56,
+     "Bis heute heißt es,"
+    ],
+    [
+     19.6,
+     "das habe das ganze Land ruiniert."
+    ],
+    [
+     21.7,
+     "Die Historikerin Anne Goldgar"
+    ],
+    [
+     23.19,
+     "hat in den Archiven nachgesehen."
+    ],
+    [
+     24.92,
+     "Sie fand niemanden,"
+    ],
+    [
+     26.04,
+     "der deswegen pleiteging."
+    ],
+    [
+     27.99,
+     "Viele der wilden Geschichten"
+    ],
+    [
+     29.37,
+     "stammen aus Spottschriften von damals."
+    ],
+    [
+     32.06,
+     "Die Blase gab es also."
+    ],
+    [
+     33.46,
+     "Der große Zusammenbruch danach"
+    ],
+    [
+     34.9,
+     "ist vor allem eine gute Geschichte."
+    ]
+   ]
+  },
+  {
+   "id": "eiffelturm",
+   "typ": "fakt",
+   "thema": "psychologie",
+   "bild": "eiffel",
+   "titel": "Paris wollte den Eiffelturm erst nicht. Dann sah man ihn jeden Tag.",
+   "text": "1887 protestierten bekannte Künstler in der Zeitung gegen den „unnützen und monströsen“ Turm. Heute ist er das Wahrzeichen der Stadt. Ein Teil davon lässt sich vielleicht mit einem Effekt erklären, den der Psychologe Robert Zajonc 1968 beschrieb: Was wir oft sehen, mögen wir mit der Zeit lieber, auch ohne neuen Grund. Das klappt mit Liedern, Gesichtern und Logos. Wer etwas von Anfang an gar nicht ausstehen kann, gewöhnt sich aber nicht unbedingt daran.",
+   "quelle": {
+    "name": "Offizielle Seite des Eiffelturms: Der Künstlerprotest",
+    "url": "https://www.toureiffel.paris/en/news/130-years/artists-who-protested-eiffel-tower"
+   }
+  },
+  {
+   "id": "schachtuerke",
+   "typ": "video",
+   "thema": "ki",
+   "bild": "tuerke",
+   "titel": "Der Schachcomputer von 1770",
+   "quelle": {
+    "name": "History: How a Phony 18th-Century Chess Robot Fooled the World",
+    "url": "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
+   },
+   "ton": "ton/schachtuerke-1e05be33.m4a",
+   "dauer": 43.88,
+   "szenen": [
+    {
+     "bild": "tuerke",
+     "ab": 0.0
+    },
+    {
+     "bild": "tuerke_offen",
+     "ab": 13.75
+    },
+    {
+     "bild": "tuerke_innen",
+     "ab": 23.13
+    },
+    {
+     "bild": "tuerke",
+     "ab": 30.35
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "1770 spielte in Wien"
+    ],
+    [
+     2.12,
+     "eine Maschine Schach."
+    ],
+    [
+     3.29,
+     "Und sie gewann."
+    ],
+    [
+     4.59,
+     "Eine Holzfigur mit Turban"
+    ],
+    [
+     6.23,
+     "saß an einem Kasten voller Zahnräder."
+    ],
+    [
+     8.64,
+     "Wolfgang von Kempelen"
+    ],
+    [
+     9.81,
+     "hatte sie für den Hof"
+    ],
+    [
+     11.09,
+     "von Maria Theresia gebaut."
+    ],
+    [
+     13.75,
+     "Vor jeder Partie öffnete er die Türen,"
+    ],
+    [
+     15.94,
+     "damit alle hineinsehen konnten."
+    ],
+    [
+     18.08,
+     "1809 spielte sogar Napoleon dagegen"
+    ],
+    [
+     21.52,
+     "und verlor."
+    ],
+    [
+     23.13,
+     "Das Geheimnis:"
+    ],
+    [
+     24.22,
+     "Im Kasten saß ein Mensch."
+    ],
+    [
+     25.89,
+     "Ein guter Schachspieler,"
+    ],
+    [
+     27.35,
+     "gut versteckt hinter den Zahnrädern."
+    ],
+    [
+     30.35,
+     "1854 verbrannte die Figur"
+    ],
+    [
+     33.49,
+     "in Philadelphia."
+    ],
+    [
+     35.23,
+     "Amazon hat später"
+    ],
+    [
+     36.36,
+     "einen Dienst nach ihr benannt."
+    ],
+    [
+     38.28,
+     "Dort erledigen Menschen Aufgaben,"
+    ],
+    [
+     40.55,
+     "die Computer schlecht können."
+    ]
+   ]
+  },
+  {
+   "id": "venedig",
+   "typ": "video",
+   "thema": "welt",
+   "bild": "venedig",
+   "titel": "Warum Venedig auf Holz steht und nicht verfault",
+   "quelle": {
+    "name": "idealista: How Venice was built",
+    "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering"
+   },
+   "ton": "ton/venedig-2144c21e.m4a",
+   "dauer": 38.36,
+   "szenen": [
+    {
+     "bild": "venedig",
+     "ab": 0.0
+    },
+    {
+     "bild": "venedig_kanal",
+     "ab": 11.06
+    },
+    {
+     "bild": "rialto",
+     "ab": 14.8
+    },
+    {
+     "bild": "venedig_kanal",
+     "ab": 18.96
+    },
+    {
+     "bild": "venedig",
+     "ab": 30.96
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Venedig steht auf Baumstämmen."
+    ],
+    [
+     1.94,
+     "Seit Jahrhunderten."
+    ],
+    [
+     3.43,
+     "Der Boden der Lagune ist weicher Schlamm."
+    ],
+    [
+     5.63,
+     "Also rammte man Pfähle hinein,"
+    ],
+    [
+     7.47,
+     "aus Eiche, Lärche und Erle,"
+    ],
+    [
+     9.44,
+     "dicht an dicht."
+    ],
+    [
+     11.06,
+     "Darauf kamen Bretter,"
+    ],
+    [
+     12.46,
+     "dann Stein,"
+    ],
+    [
+     13.25,
+     "dann die Häuser."
+    ],
+    [
+     14.8,
+     "Allein unter der Rialtobrücke"
+    ],
+    [
+     16.33,
+     "sollen es rund 12.000 sein."
+    ],
+    [
+     18.96,
+     "Und warum verfault das nicht?"
+    ],
+    [
+     20.94,
+     "Pilze, die Holz zersetzen,"
+    ],
+    [
+     23.18,
+     "brauchen Sauerstoff."
+    ],
+    [
+     24.49,
+     "Im nassen Schlamm"
+    ],
+    [
+     25.27,
+     "fehlt er fast ganz."
+    ],
+    [
+     27.09,
+     "Bakterien nagen zwar daran,"
+    ],
+    [
+     29.1,
+     "aber sehr langsam."
+    ],
+    [
+     30.96,
+     "Gefährlich wird es nur dort,"
+    ],
+    [
+     32.72,
+     "wo das Holz immer wieder trocken wird."
+    ],
+    [
+     34.83,
+     "Solange es nass bleibt,"
+    ],
+    [
+     36.22,
+     "hält es."
+    ]
+   ]
+  },
+  {
+   "id": "hammer-feder",
+   "typ": "duell",
+   "thema": "weltall",
+   "bild": "apollo15",
+   "titel": "Fallen schwere Dinge schneller als leichte? Wer hatte recht?",
+   "antworten": [
+    "Aristoteles: Ja, je schwerer, desto schneller",
+    "Galilei: Nein, nur die Luft bremst"
+   ],
+   "richtig": 1,
+   "text": "Galilei. 1971 ließ der Astronaut David Scott am Mond einen Hammer und eine Falkenfeder gleichzeitig fallen. Dort gibt es keine Luft, und beide kamen zugleich an. Auf der Erde wirkt es oft anders, weil die Luft eine Feder viel stärker bremst als einen Hammer.",
+   "quelle": {
+    "name": "NASA: The Apollo 15 Hammer-Feather Drop",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+   }
+  },
+  {
+   "id": "muenzrand",
+   "typ": "video",
+   "thema": "finanzen",
+   "bild": "muenzen",
+   "titel": "Wozu Münzen Rillen am Rand haben",
+   "quelle": {
+    "name": "Royal Mint: The Milled Edge Motif",
+    "url": "https://886.royalmint.com/blogs/the-journal/the-milled-edge-motif"
+   },
+   "ton": "ton/muenzrand-0e2aa05d.m4a",
+   "dauer": 37.31,
+   "szenen": [
+    {
+     "bild": "muenzen",
+     "ab": 0.0
+    },
+    {
+     "bild": "beschnitten",
+     "ab": 6.88
+    },
+    {
+     "bild": "muenzen",
+     "ab": 13.16
+    },
+    {
+     "bild": "newton",
+     "ab": 17.17
+    },
+    {
+     "bild": "muenzen",
+     "ab": 29.05
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "Die Rillen am Münzrand"
+    ],
+    [
+     1.06,
+     "sind eine alte Diebstahlsicherung."
+    ],
+    [
+     3.29,
+     "Früher war eine Silbermünze"
+    ],
+    [
+     4.55,
+     "so viel wert"
+    ],
+    [
+     5.16,
+     "wie das Silber darin."
+    ],
+    [
+     6.88,
+     "Also schnitten Leute"
+    ],
+    [
+     7.78,
+     "am Rand ein bisschen ab,"
+    ],
+    [
+     9.15,
+     "gaben die Münze zum vollen Wert weiter"
+    ],
+    [
+     11.03,
+     "und schmolzen die Späne ein."
+    ],
+    [
+     13.16,
+     "Bei einem glatten Rand"
+    ],
+    [
+     14.12,
+     "fiel das kaum auf."
+    ],
+    [
+     15.17,
+     "Bei einem gerillten sofort."
+    ],
+    [
+     17.17,
+     "In England kümmerte sich"
+    ],
+    [
+     18.21,
+     "ab 1696 sogar Isaac Newton darum,"
+    ],
+    [
+     21.78,
+     "als Aufseher der königlichen Münze."
+    ],
+    [
+     23.86,
+     "Er ließ Fälscher jagen."
+    ],
+    [
+     25.17,
+     "Einer von ihnen wurde 1699 gehängt."
+    ],
+    [
+     29.05,
+     "Silber steckt heute"
+    ],
+    [
+     29.94,
+     "in normalen Münzen keines mehr."
+    ],
+    [
+     31.81,
+     "Die Rillen sind geblieben."
+    ],
+    [
+     33.24,
+     "Blinde Menschen können damit"
+    ],
+    [
+     34.57,
+     "die Münzen ertasten."
+    ]
+   ]
+  },
+  {
+   "id": "aufzug",
+   "typ": "video",
+   "thema": "technik",
+   "bild": "otis",
+   "titel": "Der Mann, der sein eigenes Seil kappen ließ",
+   "quelle": {
+    "name": "Guinness World Records: First safety elevator",
+    "url": "https://www.guinnessworldrecords.com/world-records/72451-first-safety-elevator-lift"
+   },
+   "ton": "ton/aufzug-60064b81.m4a",
+   "dauer": 35.87,
+   "szenen": [
+    {
+     "bild": "otis",
+     "ab": 0.0
+    },
+    {
+     "bild": "otis_patent",
+     "ab": 14.97
+    },
+    {
+     "bild": "haughwout",
+     "ab": 22.02
+    },
+    {
+     "bild": "newyork",
+     "ab": 28.05
+    }
+   ],
+   "zeilen": [
+    [
+     0.0,
+     "1854 ließ sich ein Mann"
+    ],
+    [
+     2.41,
+     "hoch über dem Publikum"
+    ],
+    [
+     3.69,
+     "das Seil durchschneiden."
+    ],
+    [
+     5.4,
+     "Elisha Otis stand in New York"
+    ],
+    [
+     7.3,
+     "auf einer offenen Aufzugplattform."
+    ],
+    [
+     9.35,
+     "Ein Helfer kappte das Seil."
+    ],
+    [
+     11.25,
+     "Die Plattform sackte"
+    ],
+    [
+     12.12,
+     "ein paar Zentimeter ab"
+    ],
+    [
+     13.34,
+     "und blieb stehen."
+    ],
+    [
+     14.97,
+     "Der Trick war eine Feder."
+    ],
+    [
+     16.32,
+     "Solange das Seil zieht,"
+    ],
+    [
+     17.63,
+     "ist sie gespannt."
+    ],
+    [
+     18.53,
+     "Reißt es,"
+    ],
+    [
+     19.18,
+     "springt sie auf"
+    ],
+    [
+     19.84,
+     "und drückt Haken in die Schienen."
+    ],
+    [
+     22.02,
+     "1857 bekam ein Kaufhaus am Broadway"
+    ],
+    [
+     25.1,
+     "den ersten sicheren Aufzug für Personen."
+    ],
+    [
+     28.05,
+     "Vorher wollte kaum jemand"
+    ],
+    [
+     29.27,
+     "weit oben wohnen,"
+    ],
+    [
+     30.36,
+     "denn man musste zu Fuß hinauf."
+    ],
+    [
+     31.95,
+     "Erst mit dem Aufzug"
+    ],
+    [
+     33.0,
+     "wurden hohe Häuser sinnvoll."
+    ]
+   ]
+  }
+ ]
+}
