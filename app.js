@@ -21,24 +21,31 @@ const themen = Object.fromEntries(daten.themen.map(t => [t.id, t]));
 const beitraege = Object.fromEntries(daten.beitraege.map(b => [b.id, b]));
 
 /* ---------- Bilder ---------- */
-const foto = key => {
-  const b = daten.bilder[key];
-  return `<img src="${sicher(b.mittel)}" alt="${sicher(b.was)}" crossorigin="anonymous" loading="eager" decoding="async" draggable="false" style="object-position:${b.mitte || "50% 50%"}">`;
+// Jedes Foto gibt es in mehreren Größen. Klappt eine nicht, kommt die nächste dran.
+const bild = (key, groessen, was = "") => {
+  const b = daten.bilder[key], [erste, ...ersatz] = [...new Set(groessen.map(g => b[g]))];
+  return `<img src="${sicher(erste)}" data-ersatz="${sicher(ersatz.join(" "))}" alt="${sicher(was)}" crossorigin="anonymous" loading="${was ? "eager" : "lazy"}" decoding="async" draggable="false" style="object-position:${b.mitte || "50% 50%"}">`;
 };
-const mini = key => {
-  const b = daten.bilder[key];
-  return `<img src="${sicher(b.klein)}" alt="" crossorigin="anonymous" loading="lazy" decoding="async" draggable="false" style="object-position:${b.mitte || "50% 50%"}">`;
+const foto = key => bild(key, ["mittel", "gross", "kachel", "klein"], daten.bilder[key].was);
+const mini = key => bild(key, ["klein", "kachel"]);
+const mini2 = key => bild(key, ["kachel", "mittel", "klein"]);
+const naechsteGroesse = img => {
+  const wege = img.dataset.ersatz ? img.dataset.ersatz.split(" ") : [];
+  const jetzt = img.getAttribute("src");
+  img.dataset.ersatz = [...wege.slice(1), jetzt].join(" ");
+  img.src = wege[0] || jetzt;
 };
-// Lädt ein Foto nicht, still noch dreimal versuchen. Bis dahin bleibt die Fläche leer.
 document.addEventListener("error", e => {
-  const bild = e.target;
-  if (bild.tagName !== "IMG") return;
-  bild.style.visibility = "hidden";
-  const mal = +(bild.dataset.mal || 0);
-  if (mal < 3) setTimeout(() => { bild.dataset.mal = mal + 1; bild.src = bild.src; }, 4000 * (mal + 1));
+  const img = e.target;
+  if (img.tagName !== "IMG") return;
+  img.style.visibility = "hidden";
+  const mal = +(img.dataset.mal || 0);
+  img.dataset.mal = mal + 1;
+  // Zu viele Versuche auf einmal würden Wikimedia zum Sperren bringen, darum immer längere Pausen.
+  if (mal < 6) setTimeout(naechsteGroesse, [300, 3000, 8000, 15000, 30000, 60000][mal], img);
 }, true);
-document.addEventListener("load", e => { if (e.target.tagName === "IMG") e.target.style.visibility = ""; }, true);
-window.addEventListener("online", () => $$("img").forEach(b => { if (b.style.visibility === "hidden") { b.dataset.mal = 0; b.src = b.src; } }));
+document.addEventListener("load", e => { if (e.target.tagName === "IMG") { e.target.style.visibility = ""; e.target.dataset.mal = 0; } }, true);
+window.addEventListener("online", () => $$("img").forEach(b => { if (b.style.visibility === "hidden") { b.dataset.mal = 0; naechsteGroesse(b); } }));
 
 /* ---------- Auswahl und Reihenfolge ---------- */
 const passt = b => !merk.themenAus.includes(b.thema) && !gemeldet(b);
@@ -67,7 +74,7 @@ const link = (url, text) => `<a href="${sicher(url)}" target="_blank" rel="noope
 
 function karteHtml(b) {
   const antwort = b.antworten && !faellig(b) && merk.antworten[b.id];
-  return `<article class="karte" data-id="${b.id}">
+  return `<article class="karte${b.antworten ? " mitfrage" : ""}" data-id="${b.id}">
     <div class="kbild" data-tat="bild">${foto(b.bild)}</div>
     <div class="ktext">
       <div class="kkopf"><button data-tat="thema">${sicher(themen[b.thema].name)}</button></div>
@@ -92,11 +99,13 @@ function frageHtml(b, antwort) {
 }
 
 const mischen = liste => liste.map(b => [Math.random(), b]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-// Nie zweimal dasselbe Thema hintereinander, solange noch ein anderes da ist.
+// Nie zweimal dasselbe Thema und nie zwei Fragen hintereinander, solange noch etwas anderes da ist.
 function abwechseln(liste) {
   const rest = [...liste], neu = [];
   while (rest.length) {
-    const i = rest.findIndex(b => b.thema !== neu.at(-1)?.thema);
+    const vor = neu.at(-1), anders = b => b.thema !== vor?.thema;
+    let i = rest.findIndex(b => anders(b) && !(b.antworten && vor?.antworten));
+    if (i < 0) i = rest.findIndex(anders);
     neu.push(...rest.splice(Math.max(0, i), 1));
   }
   return neu;
@@ -140,7 +149,9 @@ const feedWaechter = new IntersectionObserver(eintraege => {
   for (const { target: el, isIntersecting } of eintraege) {
     clearTimeout(el.uhr);
     if (!isIntersecting) continue;
-    const id = el.dataset.id;
+    const id = el.dataset.id, img = $(".kbild img", el);
+    // Beim Zurückwischen ein aufgegebenes Foto noch einmal versuchen.
+    if (img.style.visibility === "hidden" && +img.dataset.mal > 6) { img.dataset.mal = 1; naechsteGroesse(img); }
     el.uhr = setTimeout(() => { merk.gesehen[id] ||= Date.now(); sichern(); }, 1500);
     if (el.dataset.vonVorne) { delete el.dataset.vonVorne; sagen("Du hast hier alles gesehen. Es geht von vorne los."); }
     if (!el.nextElementSibling?.nextElementSibling?.nextElementSibling) nachlegen();
@@ -154,7 +165,6 @@ function themaWaehlen(id) {
 
 /* ---------- Entdecken ---------- */
 const kachel = b => `<button data-tat="oeffnen" data-id="${b.id}" aria-label="${sicher(b.titel)}">${mini2(b.bild)}</button>`;
-const mini2 = key => mini(key).replace(daten.bilder[key].klein, daten.bilder[key].kachel);
 const gitter = liste => `<div class="gitter">${liste.map(kachel).join("")}</div>`;
 
 function entdeckenBauen() {

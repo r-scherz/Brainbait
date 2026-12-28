@@ -77,8 +77,11 @@ nav [data-ziel="entdecken"] svg, nav [data-ziel="profil"] svg { fill: none; }
 [data-tat="merken"][aria-pressed="true"] svg { fill: currentColor; }
 
 /* Fragen */
+.mitfrage .kbild { flex: 0 1 38%; }
+.mitfrage .ktext { flex: 1 0 auto; display: flex; flex-direction: column; }
+.mitfrage .kfuss { margin-top: auto; }
 .antworten { list-style: none; padding: 6px 0 0; }
-.antworten button { width: 100%; min-height: 46px; padding: 9px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font-size: 16px; font-weight: 500; border-bottom: 1px solid #3a3a3a; opacity: 1; }
+.antworten button { width: 100%; min-height: 50px; padding: 9px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font-size: 16px; font-weight: 500; border-bottom: 1px solid #3a3a3a; opacity: 1; }
 .antworten svg { width: 20px; height: 20px; stroke-width: 2.4; flex: none; }
 .antworten .falsch { color: #9a9a9a; }
 .antworten .richtig { color: #fff; font-weight: 700; }

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"Wunsch des Besitzers: Bei jedem Start einer Sitzung in diesem Projekt kommen mindestens 20 neue Beiträge dazu. Führe dafür mit der ersten Nachricht den Skill neue-beitraege aus. Steht in der Nachricht eine andere Aufgabe, erledige zuerst diese und danach die Beiträge. Lehnt der Besitzer die Beiträge für diesmal ab, lass sie weg.\""
+          }
+        ]
+      }
+    ]
+  }
+}
