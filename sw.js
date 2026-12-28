@@ -1,5 +1,5 @@
 // Hält die App und alles bereits Gesehene am Handy vor, damit sie auch ohne Netz läuft.
-const APP = "app-2", MEDIEN = "medien-1";
+const APP = "app-3", MEDIEN = "medien-2";
 const GRUND = ["./", "app.css", "app.js", "daten/beitraege.json", "fonts/schibsted.woff2", "manifest.webmanifest", "icon.svg", "icon-180.png"];
 
 self.addEventListener("install", e => {
@@ -15,8 +15,7 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
 self.addEventListener("fetch", e => {
   const { request } = e, url = new URL(request.url);
   if (request.method !== "GET") return;
-  if (url.pathname.endsWith(".m4a") && url.origin === location.origin) e.respondWith(ton(request, url));
-  else if (url.hostname === "upload.wikimedia.org") e.respondWith(ausSpeicher(request));
+  if (url.hostname === "upload.wikimedia.org") e.respondWith(ausSpeicher(request));
   else if (url.origin === location.origin) e.respondWith(frisch(request));
 });
 
@@ -27,25 +26,6 @@ async function ausSpeicher(request) {
   const neu = await fetch(request);
   if (neu.status === 200) c.put(request.url, neu.clone()).catch(() => {});
   return neu;
-}
-
-// Das iPhone holt Ton in Stücken. Gespeichert wird die ganze Datei, geliefert das verlangte Stück.
-async function ton(request, url) {
-  const ganz = await ausSpeicher(new Request(url.href));
-  const m = /bytes=(\d+)-(\d*)/.exec(request.headers.get("range") || "");
-  if (!m || ganz.status !== 200) return ganz;
-  const daten = await ganz.arrayBuffer();
-  const von = +m[1], bis = Math.min(m[2] ? +m[2] : Infinity, daten.byteLength - 1);
-  if (von > bis) return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${daten.byteLength}` } });
-  return new Response(daten.slice(von, bis + 1), {
-    status: 206,
-    headers: {
-      "Content-Type": "audio/mp4",
-      "Accept-Ranges": "bytes",
-      "Content-Length": bis - von + 1,
-      "Content-Range": `bytes ${von}-${bis}/${daten.byteLength}`,
-    },
-  });
 }
 
 // Eigene Dateien immer frisch, ohne Netz oder bei zu langsamem Netz aus dem Speicher.
