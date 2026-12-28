@@ -42,18 +42,57 @@
   }
  ],
  "bilder": {
-  "amazon": {
-   "datei": "1959 Volvo PV544.jpg",
-   "was": "Volvo PV 544 von 1959",
+  "ada": {
+   "datei": "Ada Lovelace.jpg",
+   "was": "Ada Lovelace, gemalt von Margaret Sarah Carpenter",
+   "mitte": "50% 18%",
+   "urheber": "Margaret Sarah Carpenter",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ada_Lovelace.jpg/120px-Ada_Lovelace.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ada_Lovelace.jpg/330px-Ada_Lovelace.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ada_Lovelace.jpg/960px-Ada_Lovelace.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Ada_Lovelace.jpg/960px-Ada_Lovelace.jpg"
+  },
+  "alphago": {
+   "datei": "Lee Se-Dol.jpg",
+   "was": "Lee Sedol",
+   "mitte": "50% 25%",
+   "urheber": "LG Electronics",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Lee_Se-Dol.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Lee_Se-Dol.jpg/120px-Lee_Se-Dol.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Lee_Se-Dol.jpg/500px-Lee_Se-Dol.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lee_Se-Dol.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lee_Se-Dol.jpg"
+  },
+  "anderson": {
+   "datei": "MaryAnderson(inventora).jpg",
+   "was": "Mary Anderson",
+   "mitte": "50% 25%",
+   "urheber": "unbekannt",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:MaryAnderson(inventora).jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/MaryAnderson(inventora).jpg/120px-MaryAnderson(inventora).jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/MaryAnderson(inventora).jpg/330px-MaryAnderson(inventora).jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MaryAnderson%28inventora%29.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/b/b9/MaryAnderson%28inventora%29.jpg"
+  },
+  "antikythera": {
+   "datei": "NAMA Machine d'Anticythère 1.jpg",
+   "was": "Der Mechanismus von Antikythera",
    "mitte": "50% 50%",
-   "urheber": "TTTNIS",
-   "lizenz": "CC0",
-   "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "seite": "https://commons.wikimedia.org/wiki/File:1959_Volvo_PV544.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/1959_Volvo_PV544.jpg/120px-1959_Volvo_PV544.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/1959_Volvo_PV544.jpg/960px-1959_Volvo_PV544.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/1959_Volvo_PV544.jpg/1920px-1959_Volvo_PV544.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/1959_Volvo_PV544.jpg/1920px-1959_Volvo_PV544.jpg"
+   "urheber": "No machine-readable author provided. Marsyas assumed (based on copyright claims).",
+   "lizenz": "CC BY 2.5",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/NAMA_Machine_d'Anticyth%C3%A8re_1.jpg/120px-NAMA_Machine_d'Anticyth%C3%A8re_1.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/NAMA_Machine_d'Anticyth%C3%A8re_1.jpg/500px-NAMA_Machine_d'Anticyth%C3%A8re_1.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/NAMA_Machine_d'Anticyth%C3%A8re_1.jpg/960px-NAMA_Machine_d'Anticyth%C3%A8re_1.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/NAMA_Machine_d'Anticyth%C3%A8re_1.jpg/960px-NAMA_Machine_d'Anticyth%C3%A8re_1.jpg"
   },
   "apollo15": {
    "datei": "AS15-88-11866 - Apollo 15 flag, rover, LM, Irwin - restoration1.jpg",
@@ -68,70 +107,57 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg/960px-AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg/1280px-AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg"
   },
-  "apotheke": {
-   "datei": "Wiesloch Stadtapotheke Erste Tankstelle 20100620.jpg",
-   "was": "Stadtapotheke Wiesloch",
+  "axolotl": {
+   "datei": "Leucistic Axolotl front 2010-02-24.JPG",
+   "was": "Ein heller Axolotl",
    "mitte": "50% 50%",
-   "urheber": "Rudolf Stricker",
-   "lizenz": "freie Nutzung mit Namensnennung",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg/120px-Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg/960px-Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg/1920px-Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg/1920px-Wiesloch_Stadtapotheke_Erste_Tankstelle_20100620.jpg"
+   "urheber": "Henry Mühlpfordt",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Leucistic_Axolotl_front_2010-02-24.JPG",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Leucistic_Axolotl_front_2010-02-24.JPG/120px-Leucistic_Axolotl_front_2010-02-24.JPG",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Leucistic_Axolotl_front_2010-02-24.JPG/960px-Leucistic_Axolotl_front_2010-02-24.JPG",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Leucistic_Axolotl_front_2010-02-24.JPG/1920px-Leucistic_Axolotl_front_2010-02-24.JPG",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Leucistic_Axolotl_front_2010-02-24.JPG/1920px-Leucistic_Axolotl_front_2010-02-24.JPG"
   },
-  "astronaut": {
-   "datei": "ISS-23 Tracy Caldwell Dyson floats freely in the Destiny laboratory.jpg",
-   "was": "Tracy Caldwell Dyson schwebt in der Raumstation",
+  "baarle": {
+   "datei": "Baarle-Nassau frontière café.jpg",
+   "was": "Die Grenze in Baarle",
    "mitte": "50% 50%",
-   "urheber": "NASA",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg/120px-ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg/960px-ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg/1920px-ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg/1920px-ISS-23_Tracy_Caldwell_Dyson_floats_freely_in_the_Destiny_laboratory.jpg"
+   "urheber": "User:Jérôme",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg/120px-Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg/960px-Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg/960px-Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg/960px-Baarle-Nassau_fronti%C3%A8re_caf%C3%A9.jpg"
   },
-  "bertha": {
-   "datei": "Berthabenzportrait.jpg",
-   "was": "Bertha Benz",
-   "mitte": "50% 30%",
-   "urheber": "Bühler, Mannheim",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Berthabenzportrait.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Berthabenzportrait.jpg/120px-Berthabenzportrait.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Berthabenzportrait.jpg/330px-Berthabenzportrait.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Berthabenzportrait.jpg/960px-Berthabenzportrait.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Berthabenzportrait.jpg/960px-Berthabenzportrait.jpg"
-  },
-  "beschnitten": {
-   "datei": "Clipped shilling 1.jpg",
-   "was": "Ein ganzer und ein beschnittener Schilling",
+  "concorde": {
+   "datei": "British Airways Concorde G-BOAC 02.jpg",
+   "was": "Concorde der British Airways",
    "mitte": "50% 50%",
-   "urheber": "Photograph by Mike Peel ( www.mikepeel.net ).",
-   "lizenz": "CC BY-SA 4.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Clipped_shilling_1.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Clipped_shilling_1.jpg/120px-Clipped_shilling_1.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Clipped_shilling_1.jpg/960px-Clipped_shilling_1.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Clipped_shilling_1.jpg/1920px-Clipped_shilling_1.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Clipped_shilling_1.jpg/1920px-Clipped_shilling_1.jpg"
+   "urheber": "Eduard Marmet",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_02.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/British_Airways_Concorde_G-BOAC_02.jpg/120px-British_Airways_Concorde_G-BOAC_02.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/British_Airways_Concorde_G-BOAC_02.jpg/960px-British_Airways_Concorde_G-BOAC_02.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/British_Airways_Concorde_G-BOAC_02.jpg/960px-British_Airways_Concorde_G-BOAC_02.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/British_Airways_Concorde_G-BOAC_02.jpg/960px-British_Airways_Concorde_G-BOAC_02.jpg"
   },
-  "bohlin": {
-   "datei": "Seatbelt testing apparatus.jpg",
-   "was": "Prüfstand für Sicherheitsgurte",
+  "deepblue": {
+   "datei": "IBM rs6000 SP - Deep Blue.jpg",
+   "was": "Deep Blue",
    "mitte": "50% 50%",
-   "urheber": "National Institute of Standards and Technology",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Seatbelt_testing_apparatus.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Seatbelt_testing_apparatus.jpg/120px-Seatbelt_testing_apparatus.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Seatbelt_testing_apparatus.jpg/500px-Seatbelt_testing_apparatus.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Seatbelt_testing_apparatus.jpg/1280px-Seatbelt_testing_apparatus.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Seatbelt_testing_apparatus.jpg/1920px-Seatbelt_testing_apparatus.jpg"
+   "urheber": "Christina Xu",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:IBM_rs6000_SP_-_Deep_Blue.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/IBM_rs6000_SP_-_Deep_Blue.jpg/120px-IBM_rs6000_SP_-_Deep_Blue.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/IBM_rs6000_SP_-_Deep_Blue.jpg/330px-IBM_rs6000_SP_-_Deep_Blue.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/IBM_rs6000_SP_-_Deep_Blue.jpg/960px-IBM_rs6000_SP_-_Deep_Blue.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/IBM_rs6000_SP_-_Deep_Blue.jpg/960px-IBM_rs6000_SP_-_Deep_Blue.jpg"
   },
   "diomedes": {
    "datei": "Little Diomede Island 2018 Drone Photo.jpg",
@@ -159,18 +185,31 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg"
   },
-  "erde": {
-   "datei": "The Earth seen from Apollo 17.jpg",
-   "was": "Die Erde, gesehen von Apollo 17",
+  "emus": {
+   "datei": "Emus, Wilsons Promontory National Park.jpg",
+   "was": "Emus in Australien",
    "mitte": "50% 50%",
-   "urheber": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+   "urheber": "Eduardo Mariz from Sydney, Australia",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Emus,_Wilsons_Promontory_National_Park.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Emus,_Wilsons_Promontory_National_Park.jpg/120px-Emus,_Wilsons_Promontory_National_Park.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Emus,_Wilsons_Promontory_National_Park.jpg/960px-Emus,_Wilsons_Promontory_National_Park.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Emus,_Wilsons_Promontory_National_Park.jpg/1280px-Emus,_Wilsons_Promontory_National_Park.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Emus,_Wilsons_Promontory_National_Park.jpg/1920px-Emus,_Wilsons_Promontory_National_Park.jpg"
+  },
+  "enceladus": {
+   "datei": "PIA17202 - Approaching Enceladus.jpg",
+   "was": "Enceladus mit seinen Fontänen",
+   "mitte": "50% 50%",
+   "urheber": "National Aeronautics and Space Administration (NASA) / Jet Propulsion Laboratory (JPL)",
    "lizenz": "gemeinfrei",
    "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/120px-The_Earth_seen_from_Apollo_17.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/500px-The_Earth_seen_from_Apollo_17.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/960px-The_Earth_seen_from_Apollo_17.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1280px-The_Earth_seen_from_Apollo_17.jpg"
+   "seite": "https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/120px-PIA17202_-_Approaching_Enceladus.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/500px-PIA17202_-_Approaching_Enceladus.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/960px-PIA17202_-_Approaching_Enceladus.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/PIA17202_-_Approaching_Enceladus.jpg/960px-PIA17202_-_Approaching_Enceladus.jpg"
   },
   "espresso": {
    "datei": "Espresso shot close-up.jpg",
@@ -184,6 +223,45 @@
    "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Espresso_shot_close-up.jpg/960px-Espresso_shot_close-up.jpg",
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Espresso_shot_close-up.jpg/1920px-Espresso_shot_close-up.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Espresso_shot_close-up.jpg/1920px-Espresso_shot_close-up.jpg"
+  },
+  "falkirk": {
+   "datei": "FalkirkWheelSide 2004 SeanMcClean (jha).jpg",
+   "was": "Das Falkirk Wheel in Schottland",
+   "mitte": "50% 50%",
+   "urheber": "Sean Mack",
+   "lizenz": "CC BY 2.5",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:FalkirkWheelSide_2004_SeanMcClean_(jha).jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/FalkirkWheelSide_2004_SeanMcClean_(jha).jpg/120px-FalkirkWheelSide_2004_SeanMcClean_(jha).jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/FalkirkWheelSide_2004_SeanMcClean_(jha).jpg/960px-FalkirkWheelSide_2004_SeanMcClean_(jha).jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/FalkirkWheelSide_2004_SeanMcClean_(jha).jpg/1920px-FalkirkWheelSide_2004_SeanMcClean_(jha).jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/FalkirkWheelSide_2004_SeanMcClean_(jha).jpg/1920px-FalkirkWheelSide_2004_SeanMcClean_(jha).jpg"
+  },
+  "gage": {
+   "datei": "Phineas Gage GageMillerPhoto2010-02-17 Unretouched Color Cropped.jpg",
+   "was": "Phineas Gage mit der Eisenstange",
+   "mitte": "50% 22%",
+   "urheber": "Author of underlying work unknown.",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg/120px-Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg/330px-Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg/960px-Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg/960px-Phineas_Gage_GageMillerPhoto2010-02-17_Unretouched_Color_Cropped.jpg"
+  },
+  "goldplatte": {
+   "datei": "The Sounds of Earth - GPN-2000-001976.jpg",
+   "was": "Die goldene Schallplatte der Voyager-Sonden",
+   "mitte": "50% 50%",
+   "urheber": "NASA",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Sounds_of_Earth_-_GPN-2000-001976.jpg/120px-The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Sounds_of_Earth_-_GPN-2000-001976.jpg/500px-The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Sounds_of_Earth_-_GPN-2000-001976.jpg/960px-The_Sounds_of_Earth_-_GPN-2000-001976.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Sounds_of_Earth_-_GPN-2000-001976.jpg/1280px-The_Sounds_of_Earth_-_GPN-2000-001976.jpg"
   },
   "gurt": {
    "datei": "Car seat belt.jpg",
@@ -211,44 +289,18 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/5/57/Osten_und_Hans.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/5/57/Osten_und_Hans.jpg"
   },
-  "hans2": {
-   "datei": "Hans Prüfung 1907.jpg",
-   "was": "Hans wird geprüft",
-   "mitte": "50% 50%",
-   "urheber": "unbekannt, Urheberrecht lag bei Karl Krall",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Hans_Pr%C3%BCfung_1907.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hans_Pr%C3%BCfung_1907.jpg/120px-Hans_Pr%C3%BCfung_1907.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hans_Pr%C3%BCfung_1907.jpg/960px-Hans_Pr%C3%BCfung_1907.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hans_Pr%C3%BCfung_1907.jpg/1280px-Hans_Pr%C3%BCfung_1907.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hans_Pr%C3%BCfung_1907.jpg/1920px-Hans_Pr%C3%BCfung_1907.jpg"
-  },
-  "hans3": {
-   "datei": "Hans beim Zählen.jpg",
-   "was": "Hans gibt eine Zahl an",
-   "mitte": "50% 50%",
-   "urheber": "Karl Krall",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Hans_beim_Z%C3%A4hlen.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hans_beim_Z%C3%A4hlen.jpg/120px-Hans_beim_Z%C3%A4hlen.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hans_beim_Z%C3%A4hlen.jpg/330px-Hans_beim_Z%C3%A4hlen.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hans_beim_Z%C3%A4hlen.jpg/960px-Hans_beim_Z%C3%A4hlen.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hans_beim_Z%C3%A4hlen.jpg/960px-Hans_beim_Z%C3%A4hlen.jpg"
-  },
-  "haughwout": {
-   "datei": "E.V. Haughwout Building 1.jpg",
-   "was": "Das Haughwout Building in New York",
-   "mitte": "50% 50%",
-   "urheber": "Michael from New York City",
-   "lizenz": "CC BY 2.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:E.V._Haughwout_Building_1.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/E.V._Haughwout_Building_1.jpg/120px-E.V._Haughwout_Building_1.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/E.V._Haughwout_Building_1.jpg/960px-E.V._Haughwout_Building_1.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/E.V._Haughwout_Building_1.jpg/1280px-E.V._Haughwout_Building_1.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/E.V._Haughwout_Building_1.jpg/1920px-E.V._Haughwout_Building_1.jpg"
+  "inflation": {
+   "datei": "Bundesarchiv Bild 102-00104, Inflation, Tapezieren mit Geldscheinen.jpg",
+   "was": "Tapezieren mit Geldscheinen, 1923",
+   "mitte": "50% 35%",
+   "urheber": "Pahl, Georg",
+   "lizenz": "CC BY-SA 3.0 de",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "seite": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg/120px-Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg/330px-Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bundesarchiv_Bild_102-00104%2C_Inflation%2C_Tapezieren_mit_Geldscheinen.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bundesarchiv_Bild_102-00104%2C_Inflation%2C_Tapezieren_mit_Geldscheinen.jpg"
   },
   "iss": {
    "datei": "International Space Station after undocking of STS-132.jpg",
@@ -263,57 +315,135 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/International_Space_Station_after_undocking_of_STS-132.jpg/1920px-International_Space_Station_after_undocking_of_STS-132.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/International_Space_Station_after_undocking_of_STS-132.jpg/1920px-International_Space_Station_after_undocking_of_STS-132.jpg"
   },
-  "iss2": {
-   "datei": "Tracy Caldwell Dyson in Cupola ISS.jpg",
-   "was": "Tracy Caldwell Dyson blickt aus der Raumstation zur Erde",
+  "jamais": {
+   "datei": "Jamais contente.jpg",
+   "was": "La Jamais Contente, 1899",
    "mitte": "50% 50%",
-   "urheber": "NASA/Tracy Caldwell Dyson",
+   "urheber": "unbekannt",
    "lizenz": "gemeinfrei",
    "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg/120px-Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg/960px-Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg/1920px-Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg/1920px-Tracy_Caldwell_Dyson_in_Cupola_ISS.jpg"
+   "seite": "https://commons.wikimedia.org/wiki/File:Jamais_contente.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Jamais_contente.jpg/120px-Jamais_contente.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jamais_contente.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jamais_contente.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jamais_contente.jpg"
   },
-  "kourou": {
-   "datei": "James Webb Space Telescope Launch (NHQ202112250011).jpg",
-   "was": "Start einer Ariane 5 in Kourou",
+  "jupiter": {
+   "datei": "Portrait of Jupiter from Cassini.jpg",
+   "was": "Jupiter mit dem Großen Roten Fleck",
    "mitte": "50% 50%",
-   "urheber": "Bill Ingalls",
+   "urheber": "NASA/JPL/Space Science Institute",
    "lizenz": "gemeinfrei",
    "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg/120px-James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg/330px-James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg/960px-James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg/1280px-James_Webb_Space_Telescope_Launch_(NHQ202112250011).jpg"
+   "seite": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Portrait_of_Jupiter_from_Cassini.jpg/120px-Portrait_of_Jupiter_from_Cassini.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Portrait_of_Jupiter_from_Cassini.jpg/330px-Portrait_of_Jupiter_from_Cassini.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Portrait_of_Jupiter_from_Cassini.jpg/960px-Portrait_of_Jupiter_from_Cassini.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Portrait_of_Jupiter_from_Cassini.jpg/1280px-Portrait_of_Jupiter_from_Cassini.jpg"
   },
-  "laufrad": {
-   "datei": "Pumpenlaufrad.jpg",
-   "was": "Laufrad einer Pumpe",
+  "kaenguru": {
+   "datei": "Rotes Riesenkänguru im Sprung.JPG",
+   "was": "Rotes Riesenkänguru im Sprung",
    "mitte": "50% 50%",
-   "urheber": "Jochen Schneider ( LimboDancer )",
+   "urheber": "J. Patrick Fischer",
    "lizenz": "CC BY-SA 3.0",
    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Pumpenlaufrad.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Pumpenlaufrad.jpg/120px-Pumpenlaufrad.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Pumpenlaufrad.jpg/960px-Pumpenlaufrad.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Pumpenlaufrad.jpg/1920px-Pumpenlaufrad.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Pumpenlaufrad.jpg/1920px-Pumpenlaufrad.jpg"
+   "seite": "https://commons.wikimedia.org/wiki/File:Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG/120px-Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG/500px-Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG/960px-Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG/1280px-Rotes_Riesenk%C3%A4nguru_im_Sprung.JPG"
   },
-  "motor": {
-   "datei": "Patent-Motorwagen Nr.1 Benz 2.jpg",
-   "was": "Benz Patent-Motorwagen",
+  "klett": {
+   "datei": "Velcro Hooks.jpg",
+   "was": "Haken eines Klettverschlusses",
    "mitte": "50% 50%",
-   "urheber": "DaimlerChrysler AG",
-   "lizenz": "CC BY-SA 3.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "seite": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/120px-Patent-Motorwagen_Nr.1_Benz_2.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/960px-Patent-Motorwagen_Nr.1_Benz_2.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/1280px-Patent-Motorwagen_Nr.1_Benz_2.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Patent-Motorwagen_Nr.1_Benz_2.jpg/1280px-Patent-Motorwagen_Nr.1_Benz_2.jpg"
+   "urheber": "Alexander Klink",
+   "lizenz": "CC BY 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Velcro_Hooks.jpg/120px-Velcro_Hooks.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Velcro_Hooks.jpg/960px-Velcro_Hooks.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Velcro_Hooks.jpg/1920px-Velcro_Hooks.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Velcro_Hooks.jpg/1920px-Velcro_Hooks.jpg"
+  },
+  "kreuzung": {
+   "datei": "Shibuya Crossing, Aerial.jpg",
+   "was": "Shibuya-Kreuzung in Tokio",
+   "mitte": "50% 50%",
+   "urheber": "David Kernan",
+   "lizenz": "CC BY 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing,_Aerial.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/120px-Shibuya_Crossing,_Aerial.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/960px-Shibuya_Crossing,_Aerial.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/1920px-Shibuya_Crossing,_Aerial.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing,_Aerial.jpg/1920px-Shibuya_Crossing,_Aerial.jpg"
+  },
+  "lohner": {
+   "datei": "Lohner Porsche.jpg",
+   "was": "Lohner-Porsche",
+   "mitte": "50% 50%",
+   "urheber": "unbekannt",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Lohner_Porsche.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Lohner_Porsche.jpg/120px-Lohner_Porsche.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Lohner_Porsche.jpg/960px-Lohner_Porsche.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Lohner_Porsche.jpg/1280px-Lohner_Porsche.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Lohner_Porsche.jpg/1280px-Lohner_Porsche.jpg"
+  },
+  "lustig": {
+   "datei": "Victor Lustig.jpg",
+   "was": "Victor Lustig in einer Zeitung von 1935",
+   "mitte": "50% 25%",
+   "urheber": "Page from a 1935 Philadelphia newspaper",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Victor_Lustig.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Victor_Lustig.jpg/120px-Victor_Lustig.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Victor_Lustig.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Victor_Lustig.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Victor_Lustig.jpg"
+  },
+  "melasse": {
+   "datei": "BostonMolassesDisaster.jpg",
+   "was": "Boston nach der Melassekatastrophe, 1919",
+   "mitte": "50% 50%",
+   "urheber": "BPL",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/120px-BostonMolassesDisaster.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/960px-BostonMolassesDisaster.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/1280px-BostonMolassesDisaster.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/1920px-BostonMolassesDisaster.jpg"
+  },
+  "mikrowelle": {
+   "datei": "Panasonic NN-SD69LS 20220410.jpg",
+   "was": "Eine Mikrowelle von heute",
+   "mitte": "50% 50%",
+   "urheber": "Mrbeastmodeallday",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Panasonic_NN-SD69LS_20220410.jpg/120px-Panasonic_NN-SD69LS_20220410.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Panasonic_NN-SD69LS_20220410.jpg/500px-Panasonic_NN-SD69LS_20220410.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Panasonic_NN-SD69LS_20220410.jpg/960px-Panasonic_NN-SD69LS_20220410.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Panasonic_NN-SD69LS_20220410.jpg/1280px-Panasonic_NN-SD69LS_20220410.jpg"
+  },
+  "modelt": {
+   "datei": "Ford T Jon Sullivan.jpg",
+   "was": "Ford Modell T",
+   "mitte": "50% 50%",
+   "urheber": "Jon Sullivan",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Ford_T_Jon_Sullivan.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ford_T_Jon_Sullivan.jpg/120px-Ford_T_Jon_Sullivan.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ford_T_Jon_Sullivan.jpg/960px-Ford_T_Jon_Sullivan.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ford_T_Jon_Sullivan.jpg/960px-Ford_T_Jon_Sullivan.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ford_T_Jon_Sullivan.jpg/960px-Ford_T_Jon_Sullivan.jpg"
   },
   "motorwagen": {
    "datei": "Benz Patent-Motorwagen Nummer 1 (D.M. Verkehrszentrum).jpg",
@@ -341,31 +471,31 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/20_cent_Euro_coins.jpg/1280px-20_cent_Euro_coins.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/20_cent_Euro_coins.jpg/1920px-20_cent_Euro_coins.jpg"
   },
-  "newton": {
-   "datei": "Portrait of Sir Isaac Newton, 1689.jpg",
-   "was": "Isaac Newton, 1689",
-   "mitte": "50% 30%",
-   "urheber": "Godfrey Kneller",
+  "nauru": {
+   "datei": "Karst following phosphate mining on Nauru.jpg",
+   "was": "Nauru nach dem Phosphatabbau",
+   "mitte": "50% 50%",
+   "urheber": "unbekannt",
    "lizenz": "gemeinfrei",
    "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_of_Sir_Isaac_Newton,_1689.jpg/120px-Portrait_of_Sir_Isaac_Newton,_1689.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_of_Sir_Isaac_Newton,_1689.jpg/500px-Portrait_of_Sir_Isaac_Newton,_1689.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_of_Sir_Isaac_Newton,_1689.jpg/960px-Portrait_of_Sir_Isaac_Newton,_1689.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Portrait_of_Sir_Isaac_Newton,_1689.jpg/1280px-Portrait_of_Sir_Isaac_Newton,_1689.jpg"
+   "seite": "https://commons.wikimedia.org/wiki/File:Karst_following_phosphate_mining_on_Nauru.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Karst_following_phosphate_mining_on_Nauru.jpg/120px-Karst_following_phosphate_mining_on_Nauru.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Karst_following_phosphate_mining_on_Nauru.jpg/960px-Karst_following_phosphate_mining_on_Nauru.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Karst_following_phosphate_mining_on_Nauru.jpg/1280px-Karst_following_phosphate_mining_on_Nauru.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Karst_following_phosphate_mining_on_Nauru.jpg/1280px-Karst_following_phosphate_mining_on_Nauru.jpg"
   },
-  "newyork": {
-   "datei": "View of Empire State Building from Rockefeller Center New York City dllu (vertical crop).jpg",
-   "was": "Manhattan mit dem Empire State Building",
+  "olympus": {
+   "datei": "Olympus Mons - ESA Mars Express - Flickr - Andrea Luck.png",
+   "was": "Olympus Mons auf dem Mars",
    "mitte": "50% 50%",
-   "urheber": "Dllu",
-   "lizenz": "CC BY-SA 4.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg/120px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg/330px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(vertical_crop).jpg"
+   "urheber": "ESA/DLR/FUBerlin/AndreaLuck",
+   "lizenz": "CC BY 2.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by/2.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png/120px-Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png/960px-Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png/1920px-Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png/1920px-Olympus_Mons_-_ESA_Mars_Express_-_Flickr_-_Andrea_Luck.png"
   },
   "otis": {
    "datei": "Elisha OTIS 1854.jpg",
@@ -380,18 +510,18 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Elisha_OTIS_1854.jpg/960px-Elisha_OTIS_1854.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Elisha_OTIS_1854.jpg/1280px-Elisha_OTIS_1854.jpg"
   },
-  "otis_patent": {
-   "datei": "Elisha Otis's Elevator Patent Drawing - NARA - 305889.jpg",
-   "was": "Patentzeichnung von Otis",
+  "oxford": {
+   "datei": "Divinity School Interior 3, Bodleian Library, Oxford, UK - Diliff.jpg",
+   "was": "Divinity School in Oxford",
    "mitte": "50% 50%",
-   "urheber": "unbekannt",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg/120px-Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg/960px-Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg/1920px-Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg/1920px-Elisha_Otis's_Elevator_Patent_Drawing_-_NARA_-_305889.jpg"
+   "urheber": "Diliff",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg/120px-Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg/960px-Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg/1280px-Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg/1920px-Divinity_School_Interior_3,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg"
   },
   "palast": {
    "datei": "Summer Palace (3019150201).jpg",
@@ -405,6 +535,71 @@
    "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Summer_Palace_(3019150201).jpg/330px-Summer_Palace_(3019150201).jpg",
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Summer_Palace_(3019150201).jpg/960px-Summer_Palace_(3019150201).jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Summer_Palace_(3019150201).jpg/960px-Summer_Palace_(3019150201).jpg"
+  },
+  "pando": {
+   "datei": "FallPando02.jpg",
+   "was": "Pando im Herbst",
+   "mitte": "50% 50%",
+   "urheber": "J Zapell",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:FallPando02.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/FallPando02.jpg/120px-FallPando02.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/FallPando02.jpg/960px-FallPando02.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/FallPando02.jpg/960px-FallPando02.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/FallPando02.jpg/960px-FallPando02.jpg"
+  },
+  "pawlow": {
+   "datei": "One of Pavlov's dogs.jpg",
+   "was": "Einer von Pawlows Hunden, ausgestopft im Museum",
+   "mitte": "50% 50%",
+   "urheber": "Rklawton",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:One_of_Pavlov%27s_dogs.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/One_of_Pavlov's_dogs.jpg/120px-One_of_Pavlov's_dogs.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/e/ec/One_of_Pavlov%27s_dogs.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/e/ec/One_of_Pavlov%27s_dogs.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/e/ec/One_of_Pavlov%27s_dogs.jpg"
+  },
+  "perzeptron": {
+   "datei": "330-PSA-80-60 (USN 710739) (20897323365).jpg",
+   "was": "Das Mark I Perceptron",
+   "mitte": "50% 50%",
+   "urheber": "National Museum of the U.S. Navy",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:330-PSA-80-60_(USN_710739)_(20897323365).jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/330-PSA-80-60_(USN_710739)_(20897323365).jpg/120px-330-PSA-80-60_(USN_710739)_(20897323365).jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/330-PSA-80-60_(USN_710739)_(20897323365).jpg/960px-330-PSA-80-60_(USN_710739)_(20897323365).jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/330-PSA-80-60_(USN_710739)_(20897323365).jpg/1280px-330-PSA-80-60_(USN_710739)_(20897323365).jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/330-PSA-80-60_(USN_710739)_(20897323365).jpg/1920px-330-PSA-80-60_(USN_710739)_(20897323365).jpg"
+  },
+  "pluto": {
+   "datei": "Pluto in True Color - High-Res.jpg",
+   "was": "Pluto",
+   "mitte": "50% 50%",
+   "urheber": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/120px-Pluto_in_True_Color_-_High-Res.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/500px-Pluto_in_True_Color_-_High-Res.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/960px-Pluto_in_True_Color_-_High-Res.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/1280px-Pluto_in_True_Color_-_High-Res.jpg"
+  },
+  "ponzi": {
+   "datei": "Charles Ponzi.jpg",
+   "was": "Charles Ponzi",
+   "mitte": "50% 50%",
+   "urheber": "Boston Library ( NYT ); en.wikipedia.org",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Charles_Ponzi.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Charles_Ponzi.jpg/120px-Charles_Ponzi.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/6/66/Charles_Ponzi.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/6/66/Charles_Ponzi.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/6/66/Charles_Ponzi.jpg"
   },
   "pumpe": {
    "datei": "Centrifugal Pump.jpg",
@@ -445,31 +640,135 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Falcon_9_preparing_to_launch_CRS-5_Dragon_(16077173984).jpg/960px-Falcon_9_preparing_to_launch_CRS-5_Dragon_(16077173984).jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Falcon_9_preparing_to_launch_CRS-5_Dragon_(16077173984).jpg/960px-Falcon_9_preparing_to_launch_CRS-5_Dragon_(16077173984).jpg"
   },
-  "rialto": {
-   "datei": "Ponte di Rialto Venice 1.jpg",
-   "was": "Die Rialtobrücke",
+  "sansibar": {
+   "datei": "AngloZanzibarWar.jpg",
+   "was": "Der Palast von Sansibar nach dem Beschuss, 1896",
    "mitte": "50% 50%",
-   "urheber": "kallerna",
+   "urheber": "Richard Mohun",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:AngloZanzibarWar.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/AngloZanzibarWar.jpg/120px-AngloZanzibarWar.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AngloZanzibarWar.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AngloZanzibarWar.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AngloZanzibarWar.jpg"
+  },
+  "saturn": {
+   "datei": "Saturn from Cassini Orbiter (2004-10-06).jpg",
+   "was": "Saturn, aufgenommen von Cassini",
+   "mitte": "50% 50%",
+   "urheber": "NASA/JPL/Space Science Institute",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_(2004-10-06).jpg/120px-Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_(2004-10-06).jpg/960px-Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_(2004-10-06).jpg/1920px-Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_(2004-10-06).jpg/1920px-Saturn_from_Cassini_Orbiter_(2004-10-06).jpg"
+  },
+  "sokotra": {
+   "datei": "Socotra dragon tree.JPG",
+   "was": "Drachenbaum auf Sokotra",
+   "mitte": "50% 50%",
+   "urheber": "Boris Khvostichenko( User:Boriskhv )",
    "lizenz": "CC BY-SA 4.0",
    "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Ponte_di_Rialto_Venice_1.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ponte_di_Rialto_Venice_1.jpg/120px-Ponte_di_Rialto_Venice_1.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ponte_di_Rialto_Venice_1.jpg/960px-Ponte_di_Rialto_Venice_1.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ponte_di_Rialto_Venice_1.jpg/1920px-Ponte_di_Rialto_Venice_1.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ponte_di_Rialto_Venice_1.jpg/1920px-Ponte_di_Rialto_Venice_1.jpg"
+   "seite": "https://commons.wikimedia.org/wiki/File:Socotra_dragon_tree.JPG",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Socotra_dragon_tree.JPG/120px-Socotra_dragon_tree.JPG",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Socotra_dragon_tree.JPG/960px-Socotra_dragon_tree.JPG",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Socotra_dragon_tree.JPG/960px-Socotra_dragon_tree.JPG",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Socotra_dragon_tree.JPG/960px-Socotra_dragon_tree.JPG"
   },
-  "start": {
-   "datei": "Launch of Falcon 9 carrying DSCOVR (16079045013).jpg",
-   "was": "Start einer Falcon 9",
+  "stecker": {
+   "datei": "107-2-D1 - Danish electrical plugs - Studio 2011 (cropped).jpg",
+   "was": "Dänische Stecker und eine Steckdose",
    "mitte": "50% 50%",
-   "urheber": "SpaceX",
-   "lizenz": "CC0",
-   "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "seite": "https://commons.wikimedia.org/wiki/File:Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg/120px-Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg/330px-Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg/960px-Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg/960px-Launch_of_Falcon_9_carrying_DSCOVR_(16079045013).jpg"
+   "urheber": "Bill Ebbesen",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg/120px-107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg/500px-107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg/960px-107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg/1280px-107-2-D1_-_Danish_electrical_plugs_-_Studio_2011_(cropped).jpg"
+  },
+  "steingeld": {
+   "datei": "Yap Stone Money.jpg",
+   "was": "Steingeld auf Yap",
+   "mitte": "50% 50%",
+   "urheber": "Eric Guinther",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yap_Stone_Money.jpg/120px-Yap_Stone_Money.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yap_Stone_Money.jpg/500px-Yap_Stone_Money.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yap_Stone_Money.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yap_Stone_Money.jpg"
+  },
+  "suedsee": {
+   "datei": "South Sea Bubble.jpg",
+   "was": "Edward Matthew Ward: Die Südseeblase",
+   "mitte": "50% 50%",
+   "urheber": "Edward Matthew Ward",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:South_Sea_Bubble.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/South_Sea_Bubble.jpg/120px-South_Sea_Bubble.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/South_Sea_Bubble.jpg/960px-South_Sea_Bubble.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/South_Sea_Bubble.jpg/1920px-South_Sea_Bubble.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/South_Sea_Bubble.jpg/1920px-South_Sea_Bubble.jpg"
+  },
+  "tanzwut": {
+   "datei": "Die Wallfahrt der Fallsuechtigen nach Meulebeeck.jpg",
+   "was": "Nach Pieter Bruegel dem Älteren: Die Wallfahrt der Fallsüchtigen",
+   "mitte": "50% 50%",
+   "urheber": "Pieter Bruegel the Elder",
+   "lizenz": "gemeinfrei",
+   "lizenzUrl": "",
+   "seite": "https://commons.wikimedia.org/wiki/File:Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg/120px-Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg/330px-Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg/960px-Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg/1280px-Die_Wallfahrt_der_Fallsuechtigen_nach_Meulebeeck.jpg"
+  },
+  "terrakotta": {
+   "datei": "Terracotta Army Pit 1 - 5.jpg",
+   "was": "Die Terrakotta-Armee",
+   "mitte": "50% 50%",
+   "urheber": "Maros M r a z ( Maros )",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Terracotta_Army_Pit_1_-_5.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Terracotta_Army_Pit_1_-_5.jpg/120px-Terracotta_Army_Pit_1_-_5.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Terracotta_Army_Pit_1_-_5.jpg/960px-Terracotta_Army_Pit_1_-_5.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Terracotta_Army_Pit_1_-_5.jpg/1920px-Terracotta_Army_Pit_1_-_5.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Terracotta_Army_Pit_1_-_5.jpg/1920px-Terracotta_Army_Pit_1_-_5.jpg"
+  },
+  "totesmeer": {
+   "datei": "Schwimmen im Toten Meer.jpg",
+   "was": "Baden im Toten Meer",
+   "mitte": "50% 50%",
+   "urheber": "Benutzer Tschebureki, bürgerlicher Name Martin Dittmar",
+   "lizenz": "CC BY-SA 3.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "seite": "https://commons.wikimedia.org/wiki/File:Schwimmen_im_Toten_Meer.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Schwimmen_im_Toten_Meer.jpg/120px-Schwimmen_im_Toten_Meer.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Schwimmen_im_Toten_Meer.jpg/330px-Schwimmen_im_Toten_Meer.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Schwimmen_im_Toten_Meer.jpg/960px-Schwimmen_im_Toten_Meer.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Schwimmen_im_Toten_Meer.jpg/960px-Schwimmen_im_Toten_Meer.jpg"
+  },
+  "trabant": {
+   "datei": "Trabant 601 S de Luxe from 1986 original condition I.jpg",
+   "was": "Trabant 601 von 1986",
+   "mitte": "50% 50%",
+   "urheber": "Max schwalbe",
+   "lizenz": "CC BY-SA 4.0",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "seite": "https://commons.wikimedia.org/wiki/File:Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg/120px-Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg/960px-Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg/1920px-Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg/1920px-Trabant_601_S_de_Luxe_from_1986_original_condition_I.jpg"
   },
   "tuerke": {
    "datei": "Racknitz - The Turk 1.jpg",
@@ -484,32 +783,6 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Racknitz_-_The_Turk_1.jpg/1280px-Racknitz_-_The_Turk_1.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Racknitz_-_The_Turk_1.jpg/1920px-Racknitz_-_The_Turk_1.jpg"
   },
-  "tuerke_innen": {
-   "datei": "Racknitz - The Turk 3.jpg",
-   "was": "So könnte der Mensch darin gesessen haben, Stich von 1789",
-   "mitte": "50% 50%",
-   "urheber": "Joseph Racknitz",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/120px-Racknitz_-_The_Turk_3.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/500px-Racknitz_-_The_Turk_3.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/1280px-Racknitz_-_The_Turk_3.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/1920px-Racknitz_-_The_Turk_3.jpg"
-  },
-  "tuerke_offen": {
-   "datei": "Racknitz - The Turk 2.jpg",
-   "was": "Der Schachtürke, Stich von 1789",
-   "mitte": "50% 50%",
-   "urheber": "Joseph Racknitz",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_2.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Racknitz_-_The_Turk_2.jpg/120px-Racknitz_-_The_Turk_2.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Racknitz_-_The_Turk_2.jpg/500px-Racknitz_-_The_Turk_2.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Racknitz_-_The_Turk_2.jpg/1280px-Racknitz_-_The_Turk_2.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Racknitz_-_The_Turk_2.jpg/1920px-Racknitz_-_The_Turk_2.jpg"
-  },
   "tulpe": {
    "datei": "Semper Augustus Tulip 17th century.jpg",
    "was": "Die Tulpe Semper Augustus, 17. Jahrhundert",
@@ -523,44 +796,18 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Semper_Augustus_Tulip_17th_century.jpg/960px-Semper_Augustus_Tulip_17th_century.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Semper_Augustus_Tulip_17th_century.jpg/960px-Semper_Augustus_Tulip_17th_century.jpg"
   },
-  "tulpen_feld": {
-   "datei": "Bollenveld Hillegom.JPG",
-   "was": "Tulpenfeld bei Hillegom",
+  "uyuni": {
+   "datei": "Piles of Salt Salar de Uyuni Bolivia Luca Galuzzi 2006 a.jpg",
+   "was": "Salzhaufen im Salar de Uyuni",
    "mitte": "50% 50%",
-   "urheber": "Joris van Rooden",
-   "lizenz": "CC BY-SA 3.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "seite": "https://commons.wikimedia.org/wiki/File:Bollenveld_Hillegom.JPG",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Bollenveld_Hillegom.JPG/120px-Bollenveld_Hillegom.JPG",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Bollenveld_Hillegom.JPG/960px-Bollenveld_Hillegom.JPG",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Bollenveld_Hillegom.JPG/1280px-Bollenveld_Hillegom.JPG",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Bollenveld_Hillegom.JPG/1920px-Bollenveld_Hillegom.JPG"
-  },
-  "tulpen_satire": {
-   "datei": "Allegorie der Tulipomanie.jpg",
-   "was": "Jan Brueghel der Jüngere: Spottbild auf das Tulpenfieber",
-   "mitte": "50% 50%",
-   "urheber": "Jan Brueghel the Younger",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Allegorie_der_Tulipomanie.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Allegorie_der_Tulipomanie.jpg/120px-Allegorie_der_Tulipomanie.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Allegorie_der_Tulipomanie.jpg/960px-Allegorie_der_Tulipomanie.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Allegorie_der_Tulipomanie.jpg/1280px-Allegorie_der_Tulipomanie.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Allegorie_der_Tulipomanie.jpg/1280px-Allegorie_der_Tulipomanie.jpg"
-  },
-  "tulpen_wagen": {
-   "datei": "Hendrik Gerritsz. Pot 001.jpg",
-   "was": "Hendrik Pot: Floras Narrenwagen",
-   "mitte": "50% 50%",
-   "urheber": "Hendrik Gerritsz Pot",
-   "lizenz": "gemeinfrei",
-   "lizenzUrl": "",
-   "seite": "https://commons.wikimedia.org/wiki/File:Hendrik_Gerritsz._Pot_001.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Hendrik_Gerritsz._Pot_001.jpg/120px-Hendrik_Gerritsz._Pot_001.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Hendrik_Gerritsz._Pot_001.jpg/960px-Hendrik_Gerritsz._Pot_001.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Hendrik_Gerritsz._Pot_001.jpg/1280px-Hendrik_Gerritsz._Pot_001.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Hendrik_Gerritsz._Pot_001.jpg/1920px-Hendrik_Gerritsz._Pot_001.jpg"
+   "urheber": "Luca Galuzzi ( Lucag ), edit by Trialsanderrors",
+   "lizenz": "CC BY-SA 2.5",
+   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "seite": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg/120px-Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg/960px-Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg/1920px-Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg/1920px-Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg"
   },
   "vasa": {
    "datei": "Vasa - panoramio.jpg",
@@ -575,45 +822,6 @@
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Vasa_-_panoramio.jpg/960px-Vasa_-_panoramio.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Vasa_-_panoramio.jpg/960px-Vasa_-_panoramio.jpg"
   },
-  "vasa_deck": {
-   "datei": "Regalskeppet Vasa av Björn Landström.jpg",
-   "was": "Björn Landström: Die Vasa",
-   "mitte": "50% 50%",
-   "urheber": "Björn Landström (1917–2002)",
-   "lizenz": "CC0",
-   "lizenzUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "seite": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/120px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/330px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/960px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/960px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg"
-  },
-  "vasa_heck": {
-   "datei": "Vasa Museum interior 1.jpg",
-   "was": "Die Vasa im Vasa-Museum",
-   "mitte": "50% 50%",
-   "urheber": "Steven Lek",
-   "lizenz": "CC BY-SA 4.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Vasa_Museum_interior_1.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Vasa_Museum_interior_1.jpg/120px-Vasa_Museum_interior_1.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Vasa_Museum_interior_1.jpg/330px-Vasa_Museum_interior_1.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Vasa_Museum_interior_1.jpg/960px-Vasa_Museum_interior_1.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Vasa_Museum_interior_1.jpg/960px-Vasa_Museum_interior_1.jpg"
-  },
-  "vasa_modell": {
-   "datei": "Regalskeppet Vasa modell.jpg",
-   "was": "Modell vom Bau der Vasa",
-   "mitte": "50% 50%",
-   "urheber": "Peulle",
-   "lizenz": "CC BY-SA 4.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_modell.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Regalskeppet_Vasa_modell.jpg/120px-Regalskeppet_Vasa_modell.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Regalskeppet_Vasa_modell.jpg/960px-Regalskeppet_Vasa_modell.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Regalskeppet_Vasa_modell.jpg/1920px-Regalskeppet_Vasa_modell.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Regalskeppet_Vasa_modell.jpg/1920px-Regalskeppet_Vasa_modell.jpg"
-  },
   "venedig": {
    "datei": "Venice Gondola Grand Canal.jpg",
    "was": "Gondel am Canal Grande in Venedig",
@@ -626,19 +834,6 @@
    "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Venice_Gondola_Grand_Canal.jpg/330px-Venice_Gondola_Grand_Canal.jpg",
    "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Venice_Gondola_Grand_Canal.jpg/960px-Venice_Gondola_Grand_Canal.jpg",
    "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Venice_Gondola_Grand_Canal.jpg/1280px-Venice_Gondola_Grand_Canal.jpg"
-  },
-  "venedig_kanal": {
-   "datei": "Venezia Gondel auf dem Canal Grande 2.jpg",
-   "was": "Der Canal Grande in Venedig",
-   "mitte": "50% 50%",
-   "urheber": "Zairon",
-   "lizenz": "CC BY-SA 4.0",
-   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "seite": "https://commons.wikimedia.org/wiki/File:Venezia_Gondel_auf_dem_Canal_Grande_2.jpg",
-   "klein": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Venezia_Gondel_auf_dem_Canal_Grande_2.jpg/120px-Venezia_Gondel_auf_dem_Canal_Grande_2.jpg",
-   "kachel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Venezia_Gondel_auf_dem_Canal_Grande_2.jpg/960px-Venezia_Gondel_auf_dem_Canal_Grande_2.jpg",
-   "mittel": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Venezia_Gondel_auf_dem_Canal_Grande_2.jpg/1920px-Venezia_Gondel_auf_dem_Canal_Grande_2.jpg",
-   "gross": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Venezia_Gondel_auf_dem_Canal_Grande_2.jpg/1920px-Venezia_Gondel_auf_dem_Canal_Grande_2.jpg"
   },
   "venus": {
    "datei": "Computer Simulated Global View of Venus (54007006274).jpg",
@@ -675,6 +870,10 @@
    "bild": "palast",
    "titel": "Das Geld war für Kriegsschiffe gedacht. Gebaut wurde ein Palast.",
    "text": "Kaiserin Cixi ließ ab den 1880ern den Sommerpalast in Peking herrichten. Bezahlt hat zum Teil die Marine, deren Geld dafür umgeleitet wurde. Wie viel es war, ist bis heute umstritten. 1894 kam der Krieg gegen Japan, und Chinas wichtigste Flotte ging dabei unter. Im Park liegt noch immer ein Schiff: Es ist aus Stein und kann nicht fahren.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Neuer_Sommerpalast_(Peking)"
+   },
    "quelle": {
     "name": "Wikipedia: Marble Boat",
     "url": "https://en.wikipedia.org/wiki/Marble_Boat"
@@ -687,6 +886,10 @@
    "bild": "espresso",
    "titel": "In der Espressomaschine herrscht ein Druck wie 90 Meter unter Wasser.",
    "text": "Rund 9 bar pressen das heiße Wasser durch das Kaffeemehl. Alle zehn Meter Wassertiefe bringen etwa ein bar dazu, daher die 90 Meter. Die frühen Maschinen arbeiteten mit Dampf und schafften nur etwa 1,5 bar. Erst der Hebel von Achille Gaggia brachte ab 1948 genug Druck für die Schaumschicht, die heute jeder erwartet: die Crema.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Espressomaschine"
+   },
    "quelle": {
     "name": "Gaggia: Firmengeschichte",
     "url": "https://www.gaggia.com/our-history/"
@@ -694,132 +897,19 @@
   },
   {
    "id": "raketen-osten",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "weltall",
    "bild": "rakete",
    "titel": "Warum Raketen meistens Richtung Osten starten",
+   "text": "Am Äquator dreht sich der Boden mit rund 1.670 Stundenkilometern nach Osten. Eine Rakete, die in diese Richtung startet, bekommt dieses Tempo geschenkt. Deshalb startet Europa in Südamerika, fast genau am Äquator. Israel macht es umgekehrt und schießt nach Westen aufs Meer hinaus, damit nichts auf die Nachbarländer fällt.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Weltraumbahnhof"
+   },
    "quelle": {
     "name": "Aerospaceweb: Launch Speeds and Earth Rotation",
     "url": "https://aerospaceweb.org/question/spacecraft/q0115b.shtml"
-   },
-   "ton": "ton/raketen-osten-987a3b5a.m4a",
-   "dauer": 49.06,
-   "zeilen": [
-    [
-     0.0,
-     "Die Erde schiebt sie"
-    ],
-    [
-     0.89,
-     "schon vor dem Start an."
-    ],
-    [
-     2.6,
-     "Eine Rakete auf der Rampe"
-    ],
-    [
-     3.98,
-     "sieht aus, als würde sie stillstehen."
-    ],
-    [
-     6.75,
-     "In Wahrheit fährt sie längst mit."
-    ],
-    [
-     8.95,
-     "Am Äquator dreht sich der Boden"
-    ],
-    [
-     10.71,
-     "mit rund 1.670 Stundenkilometern"
-    ],
-    [
-     13.67,
-     "nach Osten."
-    ],
-    [
-     14.85,
-     "Wer in diese Richtung startet,"
-    ],
-    [
-     16.73,
-     "bekommt dieses Tempo geschenkt."
-    ],
-    [
-     19.13,
-     "Für eine Umlaufbahn braucht eine Rakete"
-    ],
-    [
-     21.52,
-     "etwa 28.000 Stundenkilometer."
-    ],
-    [
-     24.76,
-     "Da hilft alles,"
-    ],
-    [
-     25.98,
-     "was keinen Treibstoff kostet."
-    ],
-    [
-     28.55,
-     "Deshalb startet Europa"
-    ],
-    [
-     30.02,
-     "in Südamerika, in Französisch-Guayana."
-    ],
-    [
-     33.23,
-     "Das liegt fast am Äquator."
-    ],
-    [
-     35.8,
-     "Israel macht es umgekehrt."
-    ],
-    [
-     37.62,
-     "Dort fliegen Raketen nach Westen,"
-    ],
-    [
-     39.79,
-     "hinaus aufs Mittelmeer,"
-    ],
-    [
-     41.35,
-     "damit nichts auf die Nachbarländer fällt."
-    ],
-    [
-     44.18,
-     "Dafür müssen sie"
-    ],
-    [
-     45.13,
-     "gegen die Drehung der Erde ankämpfen."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "rakete",
-     "ab": 0.0
-    },
-    {
-     "bild": "erde",
-     "ab": 8.95
-    },
-    {
-     "bild": "start",
-     "ab": 19.13
-    },
-    {
-     "bild": "kourou",
-     "ab": 28.55
-    },
-    {
-     "bild": "rakete",
-     "ab": 35.8
-    }
-   ]
+   }
   },
   {
    "id": "diomedes",
@@ -828,6 +918,10 @@
    "bild": "diomedes",
    "titel": "Von dieser Insel aus sieht man morgen.",
    "text": "In der Beringstraße liegen zwei Inseln, knapp vier Kilometer voneinander entfernt. Die kleine gehört zu den USA, die große zu Russland. Dazwischen verläuft die Datumsgrenze. Wenn auf der kleinen Insel Samstagmittag ist, ist es drüben schon Sonntagmorgen. Der Unterschied beträgt je nach Jahreszeit 20 oder 21 Stunden.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Diomedes-Inseln"
+   },
    "quelle": {
     "name": "NASA Earth Observatory: Yesterday and Tomorrow Islands",
     "url": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/"
@@ -835,245 +929,35 @@
   },
   {
    "id": "vasa",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "geschichte",
    "bild": "vasa",
    "titel": "Das Kriegsschiff, das im Hafen unterging",
+   "text": "1628 legte das stolzeste Kriegsschiff Schwedens in Stockholm ab und kam ungefähr 1.300 Meter weit. Ein Windstoß drückte es auf die Seite, Wasser lief durch die offenen Kanonenluken, und es sank noch im Hafen. Dabei hatte es bei einem Test vorher schon so geschwankt, dass der Admiral abbrechen ließ. Verurteilt wurde niemand.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Vasa"
+   },
    "quelle": {
     "name": "Vasa-Museum: The Inquiry",
     "url": "https://www.vasamuseet.se/en/vasa-history/inquest"
-   },
-   "ton": "ton/vasa-0ed5bfc0.m4a",
-   "dauer": 40.94,
-   "zeilen": [
-    [
-     0.0,
-     "Das stolzeste Kriegsschiff Schwedens"
-    ],
-    [
-     1.8,
-     "kam ungefähr 1.300 Meter weit."
-    ],
-    [
-     4.77,
-     "Am 10. August 1628"
-    ],
-    [
-     7.34,
-     "legte die Vasa in Stockholm"
-    ],
-    [
-     8.72,
-     "zur ersten Fahrt ab."
-    ],
-    [
-     10.68,
-     "Ein Windstoß drückte sie auf die Seite."
-    ],
-    [
-     12.72,
-     "Wasser lief durch die offenen Kanonenluken,"
-    ],
-    [
-     15.01,
-     "und sie sank noch im Hafen."
-    ],
-    [
-     17.07,
-     "Dabei hatte es eine Warnung gegeben."
-    ],
-    [
-     19.2,
-     "Bei einem Test liefen 30 Männer"
-    ],
-    [
-     20.9,
-     "quer über das Deck,"
-    ],
-    [
-     22.09,
-     "hin und her."
-    ],
-    [
-     22.94,
-     "Das Schiff schwankte so stark,"
-    ],
-    [
-     24.43,
-     "dass der Admiral abbrechen ließ."
-    ],
-    [
-     26.59,
-     "Losgefahren ist man trotzdem."
-    ],
-    [
-     28.74,
-     "Gebaut war sie zu schmal"
-    ],
-    [
-     29.93,
-     "und oben zu schwer."
-    ],
-    [
-     31.11,
-     "Verurteilt wurde dafür niemand."
-    ],
-    [
-     33.48,
-     "1961 hat man sie gehoben."
-    ],
-    [
-     36.18,
-     "Heute steht sie fast vollständig"
-    ],
-    [
-     37.79,
-     "in einem Museum in Stockholm."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "vasa",
-     "ab": 0.0
-    },
-    {
-     "bild": "vasa_heck",
-     "ab": 10.68
-    },
-    {
-     "bild": "vasa_deck",
-     "ab": 17.07
-    },
-    {
-     "bild": "vasa_modell",
-     "ab": 28.74
-    },
-    {
-     "bild": "vasa",
-     "ab": 33.48
-    }
-   ]
+   }
   },
   {
    "id": "kreiselpumpe",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "technik",
    "bild": "pumpe",
    "titel": "Wie eine Kreiselpumpe funktioniert",
+   "text": "Innen dreht sich ein Rad mit gebogenen Schaufeln und schleudert das Wasser nach außen. In der Mitte fehlt es dann, und genau dadurch strömt neues nach. Nur Luft mag die Pumpe nicht: Die ist zu leicht zum Schleudern. Darum müssen die meisten dieser Pumpen vor dem Start mit Wasser gefüllt sein.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Kreiselpumpe"
+   },
    "quelle": {
     "name": "KSB Kreiselpumpenlexikon: Self-priming pump",
     "url": "https://www.ksb.com/en-global/centrifugal-pump-lexicon/article/self-priming-pump-1118358"
-   },
-   "ton": "ton/kreiselpumpe-ce881ced.m4a",
-   "dauer": 37.75,
-   "zeilen": [
-    [
-     0.0,
-     "Diese Pumpe hat keinen Kolben."
-    ],
-    [
-     1.82,
-     "Sie schleudert das Wasser einfach hinaus."
-    ],
-    [
-     4.51,
-     "Innen dreht sich ein Rad"
-    ],
-    [
-     5.78,
-     "mit gebogenen Schaufeln."
-    ],
-    [
-     7.19,
-     "Das Wasser kommt in der Mitte an,"
-    ],
-    [
-     9.02,
-     "wird mitgerissen"
-    ],
-    [
-     9.87,
-     "und nach außen geschleudert."
-    ],
-    [
-     11.71,
-     "In der Mitte fehlt es dann."
-    ],
-    [
-     13.05,
-     "Dort entsteht ein Unterdruck,"
-    ],
-    [
-     14.59,
-     "und neues Wasser strömt nach."
-    ],
-    [
-     16.43,
-     "Rundherum sitzt ein Gehäuse,"
-    ],
-    [
-     17.99,
-     "das wie ein Schneckenhaus"
-    ],
-    [
-     18.94,
-     "immer weiter wird."
-    ],
-    [
-     19.86,
-     "Darin wird das Wasser langsamer,"
-    ],
-    [
-     21.45,
-     "und aus Tempo wird Druck."
-    ],
-    [
-     23.39,
-     "Einen Schwachpunkt gibt es: Luft."
-    ],
-    [
-     25.25,
-     "Sie ist zu leicht zum Schleudern."
-    ],
-    [
-     27.24,
-     "Darum müssen die meisten dieser Pumpen"
-    ],
-    [
-     29.04,
-     "vor dem Start mit Wasser gefüllt sein."
-    ],
-    [
-     31.56,
-     "Nach demselben Prinzip läuft das Wasser"
-    ],
-    [
-     33.59,
-     "durch Heizungen"
-    ],
-    [
-     34.33,
-     "und durch die Kühlung vieler Autos."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "pumpe",
-     "ab": 0.0
-    },
-    {
-     "bild": "zeichnung:pumpe",
-     "ab": 4.51
-    },
-    {
-     "bild": "laufrad",
-     "ab": 23.39
-    },
-    {
-     "bild": "pumpe",
-     "ab": 31.56
-    }
-   ]
+   }
   },
   {
    "id": "venustag",
@@ -1089,6 +973,10 @@
    ],
    "richtig": 1,
    "text": "Die Venus braucht 243 Erdtage für eine Drehung um sich selbst, aber nur 225 für eine Runde um die Sonne. Sie dreht sich außerdem verkehrt herum. Die Sonne geht dort im Westen auf.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Venus_(Planet)"
+   },
    "quelle": {
     "name": "NASA Space Place: All About Venus",
     "url": "https://spaceplace.nasa.gov/all-about-venus/"
@@ -1096,245 +984,35 @@
   },
   {
    "id": "dreipunktgurt",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "autos",
    "bild": "gurt",
    "titel": "Volvo hat dieses Patent einfach freigegeben",
+   "text": "Nils Bohlin arbeitete an Schleudersitzen für Flugzeuge, bevor er zu Volvo kam. Dort erfand er den Gurt, der über Brust und Becken läuft und sich mit einer Hand schließen lässt. 1959 kam er in die ersten Volvos, und das Patent durfte jeder Hersteller nutzen. Beliebt war er trotzdem lange nicht: Ein Bußgeld fürs Nichtanschnallen gab es in Westdeutschland erst 1984.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Nils_Bohlin"
+   },
    "quelle": {
     "name": "Deutsches Patentamt: Der Dreipunktgurt",
     "url": "https://www.dpma.de/entdecken/meilensteine/erfindungen-die-geschichten-schrieben/dreipunktgurt"
-   },
-   "ton": "ton/dreipunktgurt-ac73a372.m4a",
-   "dauer": 38.62,
-   "zeilen": [
-    [
-     0.0,
-     "Ein Teil in deinem Auto"
-    ],
-    [
-     1.16,
-     "hat Volvo der Konkurrenz"
-    ],
-    [
-     2.32,
-     "einfach überlassen."
-    ],
-    [
-     3.77,
-     "Der Ingenieur Nils Bohlin"
-    ],
-    [
-     5.19,
-     "kam 1958 zu Volvo."
-    ],
-    [
-     7.8,
-     "Vorher hatte er bei Saab"
-    ],
-    [
-     9.03,
-     "an Schleudersitzen für Flugzeuge gearbeitet."
-    ],
-    [
-     11.97,
-     "Ein Gurt nur über dem Bauch"
-    ],
-    [
-     13.14,
-     "war ihm zu wenig."
-    ],
-    [
-     14.5,
-     "Also führte er ein Band"
-    ],
-    [
-     15.71,
-     "über Brust und Becken"
-    ],
-    [
-     16.73,
-     "und machte es unten neben dem Sitz fest."
-    ],
-    [
-     19.01,
-     "Schließen kann man es mit einer Hand."
-    ],
-    [
-     21.47,
-     "1959 kam der Gurt"
-    ],
-    [
-     23.65,
-     "in die ersten Volvos."
-    ],
-    [
-     24.93,
-     "Das Patent durfte jeder Hersteller nutzen."
-    ],
-    [
-     27.65,
-     "Beliebt war er trotzdem lange nicht."
-    ],
-    [
-     29.73,
-     "In Westdeutschland wurde Anschnallen vorne"
-    ],
-    [
-     31.68,
-     "erst 1976 Pflicht."
-    ],
-    [
-     34.27,
-     "Ein Bußgeld gab es"
-    ],
-    [
-     35.22,
-     "ab 1984."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "gurt",
-     "ab": 0.0
-    },
-    {
-     "bild": "bohlin",
-     "ab": 11.97
-    },
-    {
-     "bild": "amazon",
-     "ab": 21.47
-    },
-    {
-     "bild": "gurt",
-     "ab": 27.65
-    }
-   ]
+   }
   },
   {
    "id": "kluger-hans",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "psychologie",
    "bild": "hans",
    "titel": "Das Pferd, das angeblich rechnen konnte",
+   "text": "Um 1904 klopfte der Hengst Hans in Berlin die Lösungen von Rechenaufgaben mit dem Huf. Ein Psychologe sah genauer hin: Kannte der Fragesteller die Antwort selbst nicht, lag Hans fast immer falsch. Das Pferd las die Menschen. Bei der richtigen Zahl bewegten sie ganz leicht den Kopf, und nicht einmal sein Besitzer wusste davon.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Kluger_Hans"
+   },
    "quelle": {
     "name": "Oskar Pfungst: Clever Hans (Buch von 1911, frei lesbar)",
     "url": "https://www.gutenberg.org/ebooks/33936"
-   },
-   "ton": "ton/kluger-hans-a3e9eb74.m4a",
-   "dauer": 40.6,
-   "zeilen": [
-    [
-     0.0,
-     "Dieses Pferd konnte rechnen."
-    ],
-    [
-     2.02,
-     "Zumindest glaubte das"
-    ],
-    [
-     3.38,
-     "halb Berlin."
-    ],
-    [
-     4.83,
-     "Um 1904 führte Wilhelm von Osten"
-    ],
-    [
-     7.4,
-     "seinen Hengst Hans vor."
-    ],
-    [
-     8.95,
-     "Man stellte eine Aufgabe,"
-    ],
-    [
-     10.64,
-     "und Hans klopfte die Antwort"
-    ],
-    [
-     12.19,
-     "mit dem Huf."
-    ],
-    [
-     13.77,
-     "Der Psychologe Oskar Pfungst"
-    ],
-    [
-     15.59,
-     "sah genauer hin."
-    ],
-    [
-     17.15,
-     "Kannte der Fragesteller"
-    ],
-    [
-     18.34,
-     "die Lösung selbst nicht,"
-    ],
-    [
-     20.05,
-     "lag Hans fast immer falsch."
-    ],
-    [
-     22.48,
-     "Das Pferd las die Menschen."
-    ],
-    [
-     24.08,
-     "Bei der richtigen Zahl"
-    ],
-    [
-     25.22,
-     "bewegten sie ganz leicht den Kopf."
-    ],
-    [
-     27.33,
-     "Dann hörte Hans auf zu klopfen."
-    ],
-    [
-     29.81,
-     "Absicht war das keine."
-    ],
-    [
-     31.22,
-     "Nicht einmal sein Besitzer"
-    ],
-    [
-     32.58,
-     "wusste davon."
-    ],
-    [
-     33.85,
-     "Darum lässt man bei guten Versuchen"
-    ],
-    [
-     35.77,
-     "oft auch die Prüfer im Dunkeln,"
-    ],
-    [
-     37.69,
-     "was herauskommen soll."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "hans",
-     "ab": 0.0
-    },
-    {
-     "bild": "hans2",
-     "ab": 13.77
-    },
-    {
-     "bild": "hans3",
-     "ab": 22.48
-    },
-    {
-     "bild": "hans",
-     "ab": 29.81
-    }
-   ]
+   }
   },
   {
    "id": "eliza",
@@ -1342,7 +1020,11 @@
    "thema": "ki",
    "bild": "weizenbaum",
    "titel": "Der erste Chatbot war von 1966. Schon damals wollten Leute mit ihm allein sein.",
-   "text": "Joseph Weizenbaum schrieb am MIT ein Programm namens ELIZA. Es verstand nichts und drehte Sätze nur in Fragen um, so wie ein geduldiger Therapeut. Weizenbaum erzählte später, seine Sekretärin habe ihn nach ein paar Sätzen gebeten, den Raum zu verlassen. Dabei hatte sie monatelang zugesehen, wie das Programm entstand. Ihn hat das so erschreckt, dass er zu einem der schärfsten Kritiker seines Fachs wurde.",
+   "text": "Joseph Weizenbaum schrieb am MIT ein Programm namens ELIZA. Es verstand nichts und drehte Sätze nur in Fragen um, wie ein geduldiger Therapeut. Er erzählte später, seine Sekretärin habe ihn nach ein paar Sätzen gebeten, den Raum zu verlassen. Ihn hat das so erschreckt, dass er zu einem der schärfsten Kritiker seines Fachs wurde.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/ELIZA"
+   },
    "quelle": {
     "name": "IEEE Spectrum: ELIZA",
     "url": "https://spectrum.ieee.org/why-people-demanded-privacy-to-confide-in-the-worlds-first-chatbot"
@@ -1350,120 +1032,19 @@
   },
   {
    "id": "bertha-benz",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "autos",
    "bild": "motorwagen",
    "titel": "Die erste lange Autofahrt war nicht abgesprochen",
+   "text": "Im August 1888 nahm Bertha Benz den Motorwagen ihres Mannes und fuhr mit ihren zwei Söhnen rund 100 Kilometer von Mannheim nach Pforzheim. Carl Benz wusste nichts davon. Unterwegs ging der Treibstoff aus, und sie kaufte Reinigungsmittel in einer Apotheke. Die Apotheke in Wiesloch gilt seither als erste Tankstelle der Welt.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Bertha_Benz"
+   },
    "quelle": {
     "name": "Deutsches Patentamt: Bertha Benz",
     "url": "https://dpma.de/dpma/veroeffentlichungen/patentefrauen/berthabenz/index.html"
-   },
-   "ton": "ton/bertha-benz-11c6101f.m4a",
-   "dauer": 34.84,
-   "zeilen": [
-    [
-     0.0,
-     "Die erste Tankstelle der Welt"
-    ],
-    [
-     1.35,
-     "war eine Apotheke."
-    ],
-    [
-     2.87,
-     "Im August 1888 nahm Bertha Benz"
-    ],
-    [
-     5.78,
-     "den Motorwagen ihres Mannes"
-    ],
-    [
-     7.38,
-     "und fuhr mit ihren zwei Söhnen los."
-    ],
-    [
-     9.59,
-     "Carl Benz wusste nichts davon."
-    ],
-    [
-     12.11,
-     "Von Mannheim nach Pforzheim"
-    ],
-    [
-     13.34,
-     "sind es rund 100 Kilometer."
-    ],
-    [
-     15.26,
-     "So weit war noch niemand"
-    ],
-    [
-     16.41,
-     "mit einem Auto gefahren."
-    ],
-    [
-     18.4,
-     "Unterwegs wurde der Treibstoff knapp."
-    ],
-    [
-     20.38,
-     "In Wiesloch kaufte sie in der Apotheke"
-    ],
-    [
-     22.22,
-     "Ligroin, ein Reinigungsmittel."
-    ],
-    [
-     24.11,
-     "Damit lief der Motor weiter."
-    ],
-    [
-     26.41,
-     "Eine verstopfte Leitung"
-    ],
-    [
-     27.45,
-     "soll sie mit einer Hutnadel"
-    ],
-    [
-     28.61,
-     "frei gemacht haben."
-    ],
-    [
-     30.32,
-     "Danach war klar:"
-    ],
-    [
-     31.36,
-     "Mit diesem Ding"
-    ],
-    [
-     32.02,
-     "kann man wirklich reisen."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "motorwagen",
-     "ab": 0.0
-    },
-    {
-     "bild": "bertha",
-     "ab": 12.11
-    },
-    {
-     "bild": "apotheke",
-     "ab": 18.4
-    },
-    {
-     "bild": "motor",
-     "ab": 26.41
-    },
-    {
-     "bild": "motorwagen",
-     "ab": 30.32
-    }
-   ]
+   }
   },
   {
    "id": "kleopatra",
@@ -1477,6 +1058,10 @@
    ],
    "richtig": 1,
    "text": "Die Mondlandung war rund 2.000 Jahre nach ihrem Tod. Die Cheops-Pyramide stand damals schon etwa 2.500 Jahre. Für Kleopatra war sie älter, als es Kleopatra heute für uns ist.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Kleopatra_VII."
+   },
    "quelle": {
     "name": "WorldAtlas: Cleopatra and the Pyramids",
     "url": "https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html"
@@ -1484,249 +1069,35 @@
   },
   {
    "id": "schwerelos",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "weltall",
    "bild": "iss",
    "titel": "Warum man auf der Raumstation schwebt",
+   "text": "400 Kilometer über uns zieht die Erde noch mit etwa 90 Prozent ihrer Kraft. Trotzdem schwebt auf der Raumstation alles. Der Grund: Die ganze Station fällt. Sie ist dabei mit rund 28.000 Stundenkilometern so schnell, dass sie ständig an der Erde vorbeifällt, und alles darin fällt gleich schnell mit.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Schwerelosigkeit"
+   },
    "quelle": {
     "name": "NASA: What Is Microgravity?",
     "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/"
-   },
-   "ton": "ton/schwerelos-7f73a03e.m4a",
-   "dauer": 39.18,
-   "zeilen": [
-    [
-     0.0,
-     "Auf der Raumstation"
-    ],
-    [
-     1.25,
-     "gibt es fast so viel Schwerkraft"
-    ],
-    [
-     3.27,
-     "wie bei dir daheim."
-    ],
-    [
-     5.05,
-     "Rund 400 Kilometer über uns"
-    ],
-    [
-     7.39,
-     "zieht die Erde noch"
-    ],
-    [
-     8.54,
-     "mit etwa 90 Prozent ihrer Kraft."
-    ],
-    [
-     11.93,
-     "Trotzdem schweben dort Menschen,"
-    ],
-    [
-     13.66,
-     "Schrauben und Zahnbürsten."
-    ],
-    [
-     15.7,
-     "Der Grund:"
-    ],
-    [
-     16.59,
-     "Die ganze Station fällt."
-    ],
-    [
-     18.73,
-     "Sie ist dabei so schnell,"
-    ],
-    [
-     20.25,
-     "rund 28.000 Stundenkilometer,"
-    ],
-    [
-     23.15,
-     "dass sie ständig"
-    ],
-    [
-     23.95,
-     "an der Erde vorbeifällt."
-    ],
-    [
-     26.13,
-     "Und weil alles gleich schnell fällt,"
-    ],
-    [
-     27.89,
-     "drückt niemand auf den Boden."
-    ],
-    [
-     29.84,
-     "Im Aufzug kennst du das."
-    ],
-    [
-     31.56,
-     "Fährt er nach unten an,"
-    ],
-    [
-     33.17,
-     "bist du kurz etwas leichter."
-    ],
-    [
-     35.09,
-     "Dort oben"
-    ],
-    [
-     35.7,
-     "hört dieser Moment nicht auf."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "iss",
-     "ab": 0.0
-    },
-    {
-     "bild": "astronaut",
-     "ab": 11.93
-    },
-    {
-     "bild": "iss2",
-     "ab": 15.7
-    },
-    {
-     "bild": "astronaut",
-     "ab": 26.13
-    }
-   ]
+   }
   },
   {
    "id": "tulpen",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "finanzen",
    "bild": "tulpe",
    "titel": "Die Tulpenblase, und was wirklich davon stimmt",
+   "text": "Im Winter 1637 kosteten die teuersten Tulpenzwiebeln in den Niederlanden so viel wie ein Haus. Gehandelt wurde oft nur auf Papier, während die Zwiebel noch in der Erde steckte. Im Februar brachen die Preise ein. Dass das ganze Land daran pleiteging, stimmt aber nicht: Eine Historikerin suchte in den Archiven und fand niemanden, den es ruiniert hat.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Tulpenmanie"
+   },
    "quelle": {
     "name": "Smithsonian Magazine: There Never Was a Real Tulip Fever",
     "url": "https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/"
-   },
-   "ton": "ton/tulpen-44b4c212.m4a",
-   "dauer": 38.22,
-   "zeilen": [
-    [
-     0.0,
-     "Für eine einzige Blumenzwiebel"
-    ],
-    [
-     1.57,
-     "zahlte man so viel"
-    ],
-    [
-     2.5,
-     "wie für ein Haus."
-    ],
-    [
-     3.85,
-     "Das war in den Niederlanden,"
-    ],
-    [
-     5.46,
-     "im Winter 1637."
-    ],
-    [
-     7.72,
-     "Die teuersten Tulpen"
-    ],
-    [
-     8.63,
-     "kosteten 5.000 Gulden."
-    ],
-    [
-     10.79,
-     "Gehandelt wurde oft nur auf Papier."
-    ],
-    [
-     12.62,
-     "Die Zwiebel steckte"
-    ],
-    [
-     13.45,
-     "noch in der Erde."
-    ],
-    [
-     14.71,
-     "Im Februar blieben die Käufer aus,"
-    ],
-    [
-     16.58,
-     "und die Preise brachen ein."
-    ],
-    [
-     18.56,
-     "Bis heute heißt es,"
-    ],
-    [
-     19.6,
-     "das habe das ganze Land ruiniert."
-    ],
-    [
-     21.7,
-     "Die Historikerin Anne Goldgar"
-    ],
-    [
-     23.19,
-     "hat in den Archiven nachgesehen."
-    ],
-    [
-     24.92,
-     "Sie fand niemanden,"
-    ],
-    [
-     26.04,
-     "der deswegen pleiteging."
-    ],
-    [
-     27.99,
-     "Viele der wilden Geschichten"
-    ],
-    [
-     29.37,
-     "stammen aus Spottschriften von damals."
-    ],
-    [
-     32.06,
-     "Die Blase gab es also."
-    ],
-    [
-     33.46,
-     "Der große Zusammenbruch danach"
-    ],
-    [
-     34.9,
-     "ist vor allem eine gute Geschichte."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "tulpe",
-     "ab": 0.0
-    },
-    {
-     "bild": "tulpen_feld",
-     "ab": 10.79
-    },
-    {
-     "bild": "tulpen_satire",
-     "ab": 18.56
-    },
-    {
-     "bild": "tulpen_wagen",
-     "ab": 27.99
-    },
-    {
-     "bild": "tulpe",
-     "ab": 32.06
-    }
-   ]
+   }
   },
   {
    "id": "eiffelturm",
@@ -1734,7 +1105,11 @@
    "thema": "psychologie",
    "bild": "eiffel",
    "titel": "Paris wollte den Eiffelturm erst nicht. Dann sah man ihn jeden Tag.",
-   "text": "1887 protestierten bekannte Künstler in der Zeitung gegen den „unnützen und monströsen“ Turm. Heute ist er das Wahrzeichen der Stadt. Ein Teil davon lässt sich vielleicht mit einem Effekt erklären, den der Psychologe Robert Zajonc 1968 beschrieb: Was wir oft sehen, mögen wir mit der Zeit lieber, auch ohne neuen Grund. Das klappt mit Liedern, Gesichtern und Logos. Wer etwas von Anfang an gar nicht ausstehen kann, gewöhnt sich aber nicht unbedingt daran.",
+   "text": "1887 protestierten bekannte Künstler in der Zeitung gegen den „unnützen und monströsen“ Turm. Heute ist er das Wahrzeichen der Stadt. Zum Teil steckt vielleicht ein Effekt dahinter, den der Psychologe Robert Zajonc 1968 beschrieb: Was wir oft sehen, mögen wir mit der Zeit lieber, auch ohne neuen Grund. Das klappt mit Liedern, Gesichtern und Logos.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Eiffelturm"
+   },
    "quelle": {
     "name": "Offizielle Seite des Eiffelturms: Der Künstlerprotest",
     "url": "https://www.toureiffel.paris/en/news/130-years/artists-who-protested-eiffel-tower"
@@ -1742,249 +1117,35 @@
   },
   {
    "id": "schachtuerke",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "ki",
    "bild": "tuerke",
    "titel": "Der Schachcomputer von 1770",
+   "text": "Ab 1770 spielte eine Holzfigur mit Turban Schach und gewann fast immer, 1809 sogar gegen Napoleon. Vor jeder Partie wurden die Türen geöffnet, damit alle die Zahnräder sehen konnten. Dahinter versteckte sich ein guter Schachspieler. Amazon hat später einen Dienst nach der Figur benannt, bei dem Menschen Aufgaben für Computer erledigen.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Schacht%C3%BCrke"
+   },
    "quelle": {
     "name": "History: How a Phony 18th-Century Chess Robot Fooled the World",
     "url": "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
-   },
-   "ton": "ton/schachtuerke-1e05be33.m4a",
-   "dauer": 43.88,
-   "zeilen": [
-    [
-     0.0,
-     "1770 spielte in Wien"
-    ],
-    [
-     2.12,
-     "eine Maschine Schach."
-    ],
-    [
-     3.29,
-     "Und sie gewann."
-    ],
-    [
-     4.59,
-     "Eine Holzfigur mit Turban"
-    ],
-    [
-     6.23,
-     "saß an einem Kasten voller Zahnräder."
-    ],
-    [
-     8.64,
-     "Wolfgang von Kempelen"
-    ],
-    [
-     9.81,
-     "hatte sie für den Hof"
-    ],
-    [
-     11.09,
-     "von Maria Theresia gebaut."
-    ],
-    [
-     13.75,
-     "Vor jeder Partie öffnete er die Türen,"
-    ],
-    [
-     15.94,
-     "damit alle hineinsehen konnten."
-    ],
-    [
-     18.08,
-     "1809 spielte sogar Napoleon dagegen"
-    ],
-    [
-     21.52,
-     "und verlor."
-    ],
-    [
-     23.13,
-     "Das Geheimnis:"
-    ],
-    [
-     24.22,
-     "Im Kasten saß ein Mensch."
-    ],
-    [
-     25.89,
-     "Ein guter Schachspieler,"
-    ],
-    [
-     27.35,
-     "gut versteckt hinter den Zahnrädern."
-    ],
-    [
-     30.35,
-     "1854 verbrannte die Figur"
-    ],
-    [
-     33.49,
-     "in Philadelphia."
-    ],
-    [
-     35.23,
-     "Amazon hat später"
-    ],
-    [
-     36.36,
-     "einen Dienst nach ihr benannt."
-    ],
-    [
-     38.28,
-     "Dort erledigen Menschen Aufgaben,"
-    ],
-    [
-     40.55,
-     "die Computer schlecht können."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "tuerke",
-     "ab": 0.0
-    },
-    {
-     "bild": "tuerke_offen",
-     "ab": 13.75
-    },
-    {
-     "bild": "tuerke_innen",
-     "ab": 23.13
-    },
-    {
-     "bild": "tuerke",
-     "ab": 30.35
-    }
-   ]
+   }
   },
   {
    "id": "venedig",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "welt",
    "bild": "venedig",
    "titel": "Warum Venedig auf Holz steht und nicht verfault",
+   "text": "Der Boden der Lagune ist weicher Schlamm. Also rammte man Baumstämme hinein, dicht an dicht, und baute darauf die Häuser. Pilze, die Holz zersetzen, brauchen Sauerstoff, und den gibt es im nassen Schlamm kaum. Gefährlich wird es nur dort, wo das Holz immer wieder trocken wird.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Venedig"
+   },
    "quelle": {
     "name": "idealista: How Venice was built",
     "url": "https://www.idealista.it/en/news/lifestyle-in-italy/2025/03/25/214370-how-venice-was-built-the-italian-masterpiece-of-lagoon-engineering"
-   },
-   "ton": "ton/venedig-2144c21e.m4a",
-   "dauer": 38.36,
-   "zeilen": [
-    [
-     0.0,
-     "Venedig steht auf Baumstämmen."
-    ],
-    [
-     1.94,
-     "Seit Jahrhunderten."
-    ],
-    [
-     3.43,
-     "Der Boden der Lagune ist weicher Schlamm."
-    ],
-    [
-     5.63,
-     "Also rammte man Pfähle hinein,"
-    ],
-    [
-     7.47,
-     "aus Eiche, Lärche und Erle,"
-    ],
-    [
-     9.44,
-     "dicht an dicht."
-    ],
-    [
-     11.06,
-     "Darauf kamen Bretter,"
-    ],
-    [
-     12.46,
-     "dann Stein,"
-    ],
-    [
-     13.25,
-     "dann die Häuser."
-    ],
-    [
-     14.8,
-     "Allein unter der Rialtobrücke"
-    ],
-    [
-     16.33,
-     "sollen es rund 12.000 sein."
-    ],
-    [
-     18.96,
-     "Und warum verfault das nicht?"
-    ],
-    [
-     20.94,
-     "Pilze, die Holz zersetzen,"
-    ],
-    [
-     23.18,
-     "brauchen Sauerstoff."
-    ],
-    [
-     24.49,
-     "Im nassen Schlamm"
-    ],
-    [
-     25.27,
-     "fehlt er fast ganz."
-    ],
-    [
-     27.09,
-     "Bakterien nagen zwar daran,"
-    ],
-    [
-     29.1,
-     "aber sehr langsam."
-    ],
-    [
-     30.96,
-     "Gefährlich wird es nur dort,"
-    ],
-    [
-     32.72,
-     "wo das Holz immer wieder trocken wird."
-    ],
-    [
-     34.83,
-     "Solange es nass bleibt,"
-    ],
-    [
-     36.22,
-     "hält es."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "venedig",
-     "ab": 0.0
-    },
-    {
-     "bild": "venedig_kanal",
-     "ab": 11.06
-    },
-    {
-     "bild": "rialto",
-     "ab": 14.8
-    },
-    {
-     "bild": "venedig_kanal",
-     "ab": 18.96
-    },
-    {
-     "bild": "venedig",
-     "ab": 30.96
-    }
-   ]
+   }
   },
   {
    "id": "hammer-feder",
@@ -1998,6 +1159,10 @@
    ],
    "richtig": 1,
    "text": "Galilei. 1971 ließ der Astronaut David Scott am Mond einen Hammer und eine Falkenfeder gleichzeitig fallen. Dort gibt es keine Luft, und beide kamen zugleich an. Auf der Erde wirkt es oft anders, weil die Luft eine Feder viel stärker bremst als einen Hammer.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Apollo_15"
+   },
    "quelle": {
     "name": "NASA: The Apollo 15 Hammer-Feather Drop",
     "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
@@ -2005,249 +1170,723 @@
   },
   {
    "id": "muenzrand",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "finanzen",
    "bild": "muenzen",
    "titel": "Wozu Münzen Rillen am Rand haben",
+   "text": "Früher war eine Silbermünze so viel wert wie das Silber darin. Also schnitten Leute am Rand ein bisschen ab und schmolzen die Späne ein. Bei einem glatten Rand fiel das kaum auf, bei einem gerillten sofort. In England jagte ab 1696 sogar Isaac Newton die Münzfälscher. Heute helfen die Rillen blinden Menschen beim Ertasten.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/M%C3%BCnzrand"
+   },
    "quelle": {
     "name": "Royal Mint: The Milled Edge Motif",
     "url": "https://886.royalmint.com/blogs/the-journal/the-milled-edge-motif"
-   },
-   "ton": "ton/muenzrand-0e2aa05d.m4a",
-   "dauer": 37.31,
-   "zeilen": [
-    [
-     0.0,
-     "Die Rillen am Münzrand"
-    ],
-    [
-     1.06,
-     "sind eine alte Diebstahlsicherung."
-    ],
-    [
-     3.29,
-     "Früher war eine Silbermünze"
-    ],
-    [
-     4.55,
-     "so viel wert"
-    ],
-    [
-     5.16,
-     "wie das Silber darin."
-    ],
-    [
-     6.88,
-     "Also schnitten Leute"
-    ],
-    [
-     7.78,
-     "am Rand ein bisschen ab,"
-    ],
-    [
-     9.15,
-     "gaben die Münze zum vollen Wert weiter"
-    ],
-    [
-     11.03,
-     "und schmolzen die Späne ein."
-    ],
-    [
-     13.16,
-     "Bei einem glatten Rand"
-    ],
-    [
-     14.12,
-     "fiel das kaum auf."
-    ],
-    [
-     15.17,
-     "Bei einem gerillten sofort."
-    ],
-    [
-     17.17,
-     "In England kümmerte sich"
-    ],
-    [
-     18.21,
-     "ab 1696 sogar Isaac Newton darum,"
-    ],
-    [
-     21.78,
-     "als Aufseher der königlichen Münze."
-    ],
-    [
-     23.86,
-     "Er ließ Fälscher jagen."
-    ],
-    [
-     25.17,
-     "Einer von ihnen wurde 1699 gehängt."
-    ],
-    [
-     29.05,
-     "Silber steckt heute"
-    ],
-    [
-     29.94,
-     "in normalen Münzen keines mehr."
-    ],
-    [
-     31.81,
-     "Die Rillen sind geblieben."
-    ],
-    [
-     33.24,
-     "Blinde Menschen können damit"
-    ],
-    [
-     34.57,
-     "die Münzen ertasten."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "muenzen",
-     "ab": 0.0
-    },
-    {
-     "bild": "beschnitten",
-     "ab": 6.88
-    },
-    {
-     "bild": "muenzen",
-     "ab": 13.16
-    },
-    {
-     "bild": "newton",
-     "ab": 17.17
-    },
-    {
-     "bild": "muenzen",
-     "ab": 29.05
-    }
-   ]
+   }
   },
   {
    "id": "aufzug",
-   "typ": "video",
+   "typ": "fakt",
    "thema": "technik",
    "bild": "otis",
    "titel": "Der Mann, der sein eigenes Seil kappen ließ",
+   "text": "1854 stand Elisha Otis in New York auf einer offenen Aufzugplattform, hoch über dem Publikum, und ließ das Seil kappen. Die Plattform sackte ein paar Zentimeter ab und blieb stehen. Der Trick war eine Feder: Reißt das Seil, drückt sie Haken in die Schienen. Erst damit wurden hohe Häuser sinnvoll, denn vorher musste man zu Fuß hinauf.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Elisha_Graves_Otis"
+   },
    "quelle": {
     "name": "Guinness World Records: First safety elevator",
     "url": "https://www.guinnessworldrecords.com/world-records/72451-first-safety-elevator-lift"
+   }
+  },
+  {
+   "id": "suedsee",
+   "typ": "fakt",
+   "thema": "finanzen",
+   "bild": "suedsee",
+   "titel": "Selbst Isaac Newton verlor an der Börse ein Vermögen.",
+   "text": "1720 stieg die Aktie der englischen Südsee-Kompanie in wenigen Monaten von etwa 120 auf 950 Pfund. Im Dezember war sie wieder bei rund 100. Newton soll dabei 20.000 Pfund verloren haben. Der Satz, der ihm dazu zugeschrieben wird: Er könne die Bewegung von Körpern messen, aber nicht die Dummheit der Menschen.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/S%C3%BCdseeblase"
    },
-   "ton": "ton/aufzug-60064b81.m4a",
-   "dauer": 35.87,
-   "zeilen": [
-    [
-     0.0,
-     "1854 ließ sich ein Mann"
-    ],
-    [
-     2.41,
-     "hoch über dem Publikum"
-    ],
-    [
-     3.69,
-     "das Seil durchschneiden."
-    ],
-    [
-     5.4,
-     "Elisha Otis stand in New York"
-    ],
-    [
-     7.3,
-     "auf einer offenen Aufzugplattform."
-    ],
-    [
-     9.35,
-     "Ein Helfer kappte das Seil."
-    ],
-    [
-     11.25,
-     "Die Plattform sackte"
-    ],
-    [
-     12.12,
-     "ein paar Zentimeter ab"
-    ],
-    [
-     13.34,
-     "und blieb stehen."
-    ],
-    [
-     14.97,
-     "Der Trick war eine Feder."
-    ],
-    [
-     16.32,
-     "Solange das Seil zieht,"
-    ],
-    [
-     17.63,
-     "ist sie gespannt."
-    ],
-    [
-     18.53,
-     "Reißt es,"
-    ],
-    [
-     19.18,
-     "springt sie auf"
-    ],
-    [
-     19.84,
-     "und drückt Haken in die Schienen."
-    ],
-    [
-     22.02,
-     "1857 bekam ein Kaufhaus am Broadway"
-    ],
-    [
-     25.1,
-     "den ersten sicheren Aufzug für Personen."
-    ],
-    [
-     28.05,
-     "Vorher wollte kaum jemand"
-    ],
-    [
-     29.27,
-     "weit oben wohnen,"
-    ],
-    [
-     30.36,
-     "denn man musste zu Fuß hinauf."
-    ],
-    [
-     31.95,
-     "Erst mit dem Aufzug"
-    ],
-    [
-     33.0,
-     "wurden hohe Häuser sinnvoll."
-    ]
-   ],
-   "szenen": [
-    {
-     "bild": "otis",
-     "ab": 0.0
-    },
-    {
-     "bild": "otis_patent",
-     "ab": 14.97
-    },
-    {
-     "bild": "haughwout",
-     "ab": 22.02
-    },
-    {
-     "bild": "newyork",
-     "ab": 28.05
-    }
-   ]
+   "quelle": {
+    "name": "Wikipedia: Südseeblase",
+    "url": "https://de.wikipedia.org/wiki/S%C3%BCdseeblase"
+   }
+  },
+  {
+   "id": "inflation",
+   "typ": "fakt",
+   "thema": "finanzen",
+   "bild": "inflation",
+   "titel": "1923 klebte man sich Geldscheine als Tapete an die Wand.",
+   "text": "Papiergeld war in Deutschland so wenig wert, dass es als Tapete taugte. Im November 1923 kostete ein einziger Dollar 4,2 Billionen Mark. Dann kam die Rentenmark und strich zwölf Nullen: Eine Billion alte Mark war genau eine neue. Schuldner waren ihre Schulden los, Sparer ihr Erspartes.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Deutsche_Inflation_1914_bis_1923"
+   },
+   "quelle": {
+    "name": "Wikipedia: Deutsche Inflation 1914 bis 1923",
+    "url": "https://de.wikipedia.org/wiki/Deutsche_Inflation_1914_bis_1923"
+   }
+  },
+  {
+   "id": "ponzi",
+   "typ": "fakt",
+   "thema": "finanzen",
+   "bild": "ponzi",
+   "titel": "50 Prozent Gewinn in 45 Tagen. Tausende glaubten ihm.",
+   "text": "Charles Ponzi versprach 1920, mit Antwortscheinen der Post reich zu machen. Das Geld stapelte sich bei ihm in Schubladen und Papierkörben. Für die Summe hätte er 160 Millionen Scheine kaufen müssen, im Umlauf waren aber nur 27.000. In Wahrheit bezahlte er alte Anleger mit dem Geld der neuen. So ein Betrug heißt auf Englisch bis heute „Ponzi scheme“.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Charles_Ponzi"
+   },
+   "quelle": {
+    "name": "Wikipedia: Charles Ponzi",
+    "url": "https://de.wikipedia.org/wiki/Charles_Ponzi"
+   }
+  },
+  {
+   "id": "lustig",
+   "typ": "fakt",
+   "thema": "finanzen",
+   "bild": "lustig",
+   "titel": "Dieser Mann verkaufte den Eiffelturm. Als Schrott.",
+   "text": "1925 gab sich Victor Lustig in Paris als hoher Beamter aus und lud sechs Schrotthändler in ein Luxushotel ein. Der Turm werde abgerissen, sagte er, und das müsse geheim bleiben. Einer zahlte, sogar mit Schmiergeld obendrauf. Der Mann schämte sich danach so sehr, dass er nicht zur Polizei ging. Einen Monat später versuchte es Lustig gleich noch einmal.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Victor_Lustig"
+   },
+   "quelle": {
+    "name": "Wikipedia: Victor Lustig",
+    "url": "https://de.wikipedia.org/wiki/Victor_Lustig"
+   }
+  },
+  {
+   "id": "steingeld",
+   "typ": "fakt",
+   "thema": "finanzen",
+   "bild": "steingeld",
+   "titel": "Auf dieser Insel liegt das Geld am Wegrand, und keiner nimmt es mit.",
+   "text": "Die Steinscheiben auf der Pazifikinsel Yap können vier Meter groß sein und über fünf Tonnen wiegen. Wer damit bezahlt, lässt den Stein einfach liegen, und alle merken sich den neuen Besitzer. Sogar Steine, die beim Transport vor der Küste versanken, galten weiter als Geld.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Rai_(W%C3%A4hrung)"
+   },
+   "quelle": {
+    "name": "Wikipedia: Rai (Währung)",
+    "url": "https://de.wikipedia.org/wiki/Rai_(W%C3%A4hrung)"
+   }
+  },
+  {
+   "id": "deepblue",
+   "typ": "fakt",
+   "thema": "ki",
+   "bild": "deepblue",
+   "titel": "Er schlug den Schachweltmeister. Danach wurde er zerlegt.",
+   "text": "1997 verlor Garri Kasparow einen ganzen Wettkampf gegen den IBM-Computer Deep Blue. Die Maschine prüfte im Schnitt 126 Millionen Stellungen pro Sekunde. Kasparow vermutete, dass Menschen geholfen hatten, und wollte eine Revanche. IBM lehnte ab und nahm den Computer auseinander. Teile davon stehen heute im Museum.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Deep_Blue"
+   },
+   "quelle": {
+    "name": "Wikipedia: Deep Blue",
+    "url": "https://de.wikipedia.org/wiki/Deep_Blue"
+   }
+  },
+  {
+   "id": "alphago",
+   "typ": "fakt",
+   "thema": "ki",
+   "bild": "alphago",
+   "titel": "Vier zu eins gegen einen der besten Go-Spieler der Welt.",
+   "text": "Beim Brettspiel Go gibt es so viele Möglichkeiten, dass bloßes Durchrechnen nicht reicht. 2016 verlor der Südkoreaner Lee Sedol trotzdem mit 1:4 gegen das Programm AlphaGo. Es hatte aus menschlichen Partien gelernt. Der Nachfolger übte nur gegen sich selbst, war nach drei Tagen stärker und gewann gegen diese Version 100:0.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/AlphaGo"
+   },
+   "quelle": {
+    "name": "Wikipedia: AlphaGo",
+    "url": "https://de.wikipedia.org/wiki/AlphaGo"
+   }
+  },
+  {
+   "id": "ada",
+   "typ": "fakt",
+   "thema": "ki",
+   "bild": "ada",
+   "titel": "Sie schrieb ein Computerprogramm, bevor es Computer gab.",
+   "text": "Ada Lovelace war die Tochter des Dichters Lord Byron. 1843 übersetzte sie einen Artikel über eine Rechenmaschine, die nie fertig gebaut wurde, und schrieb Notizen dazu, die doppelt so lang waren wie der Text. Darin steht ein Ablauf, der oft als erstes Programm der Welt gilt. Sie ahnte auch schon, dass so eine Maschine einmal Musik komponieren könnte.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+   },
+   "quelle": {
+    "name": "Wikipedia: Ada Lovelace",
+    "url": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+   }
+  },
+  {
+   "id": "perzeptron",
+   "typ": "fakt",
+   "thema": "ki",
+   "bild": "perzeptron",
+   "titel": "Der Urahn der heutigen KI sah mit 400 Fotozellen.",
+   "text": "1957 stellte Frank Rosenblatt das Perzeptron vor, ein künstliches Nervennetz. Gebaut wurde es als echte Maschine, mit 400 lichtempfindlichen Zellen als Auge in einem Raster von 20 mal 20. Sie sollte Bilder unterscheiden lernen, statt feste Regeln zu befolgen. Nach diesem Grundgedanken lernen neuronale Netze bis heute.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Perzeptron"
+   },
+   "quelle": {
+    "name": "Wikipedia: Perzeptron",
+    "url": "https://de.wikipedia.org/wiki/Perzeptron"
+   }
+  },
+  {
+   "id": "jamais",
+   "typ": "fakt",
+   "thema": "autos",
+   "bild": "jamais",
+   "titel": "Das erste Auto über 100 km/h fuhr elektrisch. 1899.",
+   "text": "Der Belgier Camille Jenatzy lieferte sich mit einem französischen Grafen ein Duell um den Rekord, und beide fuhren Elektroautos. Am 29. April 1899 schaffte Jenatzy bei Paris fast 106 Stundenkilometer. Sein Wagen sah aus wie ein Torpedo auf Rädern und hieß „La Jamais Contente“, die nie Zufriedene.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/La_Jamais_Contente"
+   },
+   "quelle": {
+    "name": "Wikipedia: La Jamais Contente",
+    "url": "https://de.wikipedia.org/wiki/La_Jamais_Contente"
+   }
+  },
+  {
+   "id": "lohner",
+   "typ": "fakt",
+   "thema": "autos",
+   "bild": "lohner",
+   "titel": "Ferdinand Porsche baute um 1900 ein Elektroauto in Wien.",
+   "text": "Die Motoren saßen direkt in den Rädern. Gezeigt wurde der Wagen 1900 auf der Weltausstellung in Paris. Ludwig Lohner, der Chef der Wiener Fabrik, wollte Elektromotoren, weil Benziner die Luft „erbarmungslos“ verderben würden. Die Batterien waren das Problem, also baute Porsche noch im selben Jahr ein Hybridauto.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Lohner-Porsche"
+   },
+   "quelle": {
+    "name": "Wikipedia: Lohner-Porsche",
+    "url": "https://de.wikipedia.org/wiki/Lohner-Porsche"
+   }
+  },
+  {
+   "id": "scheibenwischer",
+   "typ": "fakt",
+   "thema": "autos",
+   "bild": "anderson",
+   "titel": "Den Scheibenwischer wollte ihr niemand abkaufen.",
+   "text": "Mary Anderson fuhr im Winter 1902 in New York mit der Straßenbahn. Der Fahrer musste die Scheibe öffnen, um im Eisregen etwas zu sehen. 1903 bekam sie das Patent auf einen Wischer mit Hebel. Eine Firma lehnte ab, weil sie darin kein Geschäft sah. Als das Patent 1920 abgelaufen war, bauten ihn die Autohersteller in Serie ein.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Mary_Anderson_(Erfinderin)"
+   },
+   "quelle": {
+    "name": "Wikipedia: Mary Anderson (Erfinderin)",
+    "url": "https://de.wikipedia.org/wiki/Mary_Anderson_(Erfinderin)"
+   }
+  },
+  {
+   "id": "modelt",
+   "typ": "fakt",
+   "thema": "autos",
+   "bild": "modelt",
+   "titel": "Beim berühmtesten schwarzen Auto gab es zuerst alles außer Schwarz.",
+   "text": "„Jede Farbe, solange sie schwarz ist“, soll Henry Ford über das Modell T gesagt haben. In den ersten Jahren stand Schwarz aber gar nicht auf der Liste. Erst ab dem Modelljahr 1914 waren alle Wagen schwarz, weil der Lack billig und haltbar war und eine einzige Lackierstraße reichte. Am Ende wurden es 15 Millionen Stück.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ford_Modell_T"
+   },
+   "quelle": {
+    "name": "Wikipedia: Ford Modell T",
+    "url": "https://de.wikipedia.org/wiki/Ford_Modell_T"
+   }
+  },
+  {
+   "id": "trabant",
+   "typ": "fakt",
+   "thema": "autos",
+   "bild": "trabant",
+   "titel": "Die Außenhaut des Trabis bestand zum Teil aus Baumwolle.",
+   "text": "Blech war in der DDR knapp. Also presste man Baumwollfasern mit Kunstharz zu Platten und befestigte sie auf einem Stahlgerippe. Das war leicht und rostete nicht. Auf einen neuen Trabant wartete man so lange, dass sich ein mehrere Jahre alter Wagen noch zum Neupreis verkaufen ließ.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Trabant_(Pkw)"
+   },
+   "quelle": {
+    "name": "Wikipedia: Trabant (Pkw)",
+    "url": "https://de.wikipedia.org/wiki/Trabant_(Pkw)"
+   }
+  },
+  {
+   "id": "klett",
+   "typ": "fakt",
+   "thema": "technik",
+   "bild": "klett",
+   "titel": "Diese Erfindung klebte zuerst im Hundefell.",
+   "text": "Der Schweizer Ingenieur George de Mestral ging oft mit seinen Hunden spazieren und musste danach Kletten aus dem Fell zupfen. Unter dem Mikroskop sah er winzige elastische Häkchen, die nicht abbrechen. Das baute er nach und meldete 1951 den Klettverschluss zum Patent an. Der Markenname Velcro kommt von Velours und Crochet, also Samt und Haken.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Klettverschluss"
+   },
+   "quelle": {
+    "name": "Wikipedia: Klettverschluss",
+    "url": "https://de.wikipedia.org/wiki/Klettverschluss"
+   }
+  },
+  {
+   "id": "falkirk",
+   "typ": "fakt",
+   "thema": "technik",
+   "bild": "falkirk",
+   "titel": "Dieses Riesenrad hebt Schiffe und braucht dafür kaum Strom.",
+   "text": "Das Falkirk Wheel in Schottland hebt Boote 24 Meter hoch, samt dem Wasser, in dem sie schwimmen. Pro Dreh braucht es nur etwa 1,5 Kilowattstunden, ungefähr so viel wie ein Föhn in einer Stunde. Beide Gondeln sind nämlich immer gleich schwer: Fährt ein Boot hinein, verdrängt es genau so viel Wasser, wie es selbst wiegt.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Falkirk_Wheel"
+   },
+   "quelle": {
+    "name": "Wikipedia: Falkirk Wheel",
+    "url": "https://de.wikipedia.org/wiki/Falkirk_Wheel"
+   }
+  },
+  {
+   "id": "mikrowelle",
+   "typ": "fakt",
+   "thema": "technik",
+   "bild": "mikrowelle",
+   "titel": "Die Mikrowelle verdanken wir einem geschmolzenen Schokoriegel.",
+   "text": "Percy Spencer arbeitete 1945 an einem Radargerät, als die Schokolade in seiner Tasche weich wurde. Er verstand sofort, warum, und testete es mit Popcorn. Der zweite Versuch war ein Ei, und das explodierte. Sein erster Mikrowellenherd war fast 1,80 Meter hoch und wog 340 Kilo. Die Schule hatte Spencer nach der siebten Klasse verlassen.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Mikrowellenherd"
+   },
+   "quelle": {
+    "name": "Wikipedia: Mikrowellenherd",
+    "url": "https://de.wikipedia.org/wiki/Mikrowellenherd"
+   }
+  },
+  {
+   "id": "antikythera",
+   "typ": "fakt",
+   "thema": "technik",
+   "bild": "antikythera",
+   "titel": "Ein Rechner aus Zahnrädern, über 2.000 Jahre alt.",
+   "text": "1900 fanden Schwammtaucher vor der griechischen Insel Antikythera ein antikes Schiffswrack. Darin lag ein Klumpen Bronze voller Zahnräder. Das Gerät zeigte den Stand von Sonne und Mond, sagte Finsternisse voraus und kannte sogar die Termine der großen Sportspiele. Das Schiff war zwischen 70 und 60 vor Christus gesunken.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Mechanismus_von_Antikythera"
+   },
+   "quelle": {
+    "name": "Wikipedia: Mechanismus von Antikythera",
+    "url": "https://de.wikipedia.org/wiki/Mechanismus_von_Antikythera"
+   }
+  },
+  {
+   "id": "concorde",
+   "typ": "fakt",
+   "thema": "technik",
+   "bild": "concorde",
+   "titel": "Dieses Flugzeug wurde im Flug 14 Zentimeter länger.",
+   "text": "Die Concorde flog so schnell, dass ihr Rumpf heiß wurde und sich ausdehnte. Im Cockpit entstand dabei ein fingerbreiter Spalt, der nach der Landung wieder weg war. Von Paris oder London nach New York brauchte sie rund dreieinhalb Stunden, etwa halb so lang wie heute. Manche feierten damit zweimal Silvester: erst in Paris, dann in New York.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Concorde"
+   },
+   "quelle": {
+    "name": "Wikipedia: Concorde",
+    "url": "https://de.wikipedia.org/wiki/Concorde"
+   }
+  },
+  {
+   "id": "emus",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "emus",
+   "titel": "Australien schickte Soldaten mit Maschinengewehren gegen Vögel.",
+   "text": "1932 zertrampelten rund 20.000 Emus die Weizenfelder im Westen Australiens. Die Armee rückte an, verschoss am Anfang sehr viel Munition und traf wenig. Bald schienen einzelne Vögel Wache zu halten und die anderen zu warnen. Am Ende meldete der Major 986 erlegte Emus. Jahre später baute man dann doch lieber einen Zaun.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Emu_War"
+   },
+   "quelle": {
+    "name": "Wikipedia: Emu War",
+    "url": "https://de.wikipedia.org/wiki/Emu_War"
+   }
+  },
+  {
+   "id": "sansibar",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "sansibar",
+   "titel": "Der kürzeste Krieg der Geschichte dauerte 38 Minuten.",
+   "text": "Am 27. August 1896 um 9 Uhr begannen britische Kriegsschiffe, den Palast des Sultans von Sansibar zu beschießen. Um 9:38 Uhr war alles vorbei. Auf der Seite Sansibars gab es rund 300 Tote, bei den Briten einen Verletzten. Der Sultan flüchtete ins deutsche Konsulat. Er war erst zwei Tage davor an die Macht gekommen.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Britisch-Sansibarischer_Krieg"
+   },
+   "quelle": {
+    "name": "Wikipedia: Britisch-Sansibarischer Krieg",
+    "url": "https://de.wikipedia.org/wiki/Britisch-Sansibarischer_Krieg"
+   }
+  },
+  {
+   "id": "melasse",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "melasse",
+   "titel": "1919 rollte eine neun Meter hohe Welle aus Sirup durch Boston.",
+   "text": "In einem Tank lagerten rund neun Millionen Liter Melasse, ein zäher Zuckersirup. Er hatte Baumängel und platzte. Die Welle schoss mit bis zu 50 Stundenkilometern in die Stadt, riss Häuser von den Fundamenten und beschädigte sogar die Hochbahn. 21 Menschen starben, 150 wurden verletzt.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Melassekatastrophe_von_Boston"
+   },
+   "quelle": {
+    "name": "Wikipedia: Melassekatastrophe von Boston",
+    "url": "https://de.wikipedia.org/wiki/Melassekatastrophe_von_Boston"
+   }
+  },
+  {
+   "id": "terrakotta",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "terrakotta",
+   "titel": "Bauern wollten einen Brunnen graben und fanden eine Armee.",
+   "text": "1974 stießen Bauern in China in vier Metern Tiefe auf Tonscherben. Darunter lag die Terrakotta-Armee, geschätzt knapp 8.000 Figuren, die den ersten Kaiser im Tod bewachen sollten. Sie waren einmal bunt bemalt. Die Grabkammer selbst ist bis heute zu. Im Hügel wurde viel Quecksilber gemessen, und alte Texte erzählen von Flüssen daraus.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Mausoleum_Qin_Shihuangdis"
+   },
+   "quelle": {
+    "name": "Wikipedia: Mausoleum Qin Shihuangdis",
+    "url": "https://de.wikipedia.org/wiki/Mausoleum_Qin_Shihuangdis"
+   }
+  },
+  {
+   "id": "oxford",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "oxford",
+   "titel": "Die Uni Oxford ist älter als die Hauptstadt der Azteken.",
+   "text": "In Oxford wurde schon um 1096 unterrichtet. Tenochtitlan, die Hauptstadt der Azteken, entstand der Überlieferung nach erst 1325. Als dort die ersten Tempel gebaut wurden, stritten in Oxford also schon seit mehr als 200 Jahren Studenten mit ihren Lehrern. Wir stellen uns das meistens genau umgekehrt vor.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/University_of_Oxford"
+   },
+   "quelle": {
+    "name": "Wikipedia: University of Oxford",
+    "url": "https://de.wikipedia.org/wiki/University_of_Oxford"
+   }
+  },
+  {
+   "id": "tanzwut",
+   "typ": "fakt",
+   "thema": "geschichte",
+   "bild": "tanzwut",
+   "titel": "1518 tanzten Menschen in Straßburg, bis sie umfielen.",
+   "text": "Ganze Gruppen tanzten wie willenlos, bis sie erschöpft oder verletzt zusammenbrachen. Es war nicht das erste Mal: Große Ausbrüche gab es auch 1374 am Rhein und 1463 in der Eifel. Heute vermuten viele Forscher eine Massenhysterie. Ganz geklärt ist es nicht.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Tanzwut"
+   },
+   "quelle": {
+    "name": "Wikipedia: Tanzwut",
+    "url": "https://de.wikipedia.org/wiki/Tanzwut"
+   }
+  },
+  {
+   "id": "gage",
+   "typ": "fakt",
+   "thema": "psychologie",
+   "bild": "gage",
+   "titel": "Eine Eisenstange flog durch seinen Kopf. Er konnte davon erzählen.",
+   "text": "1848 ging bei Phineas Gage eine Sprengung schief. Eine über einen Meter lange Stange schoss unter dem Wangenknochen hinein und oben wieder hinaus. Er blieb bei Bewusstsein und lebte noch elf Jahre. Danach soll er aber ein anderer Mensch gewesen sein. Für die Forschung war das ein früher Hinweis, dass Persönlichkeit im Gehirn sitzt.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Phineas_Gage"
+   },
+   "quelle": {
+    "name": "Wikipedia: Phineas Gage",
+    "url": "https://de.wikipedia.org/wiki/Phineas_Gage"
+   }
+  },
+  {
+   "id": "pawlow",
+   "typ": "fakt",
+   "thema": "psychologie",
+   "bild": "pawlow",
+   "titel": "Diese Hunde sabberten beim Klang einer Glocke.",
+   "text": "Iwan Pawlow erforschte eigentlich die Verdauung. Dabei fiel ihm auf, dass seinen Hunden schon bei den Schritten ihres Besitzers das Wasser im Maul zusammenlief, ganz ohne Futter. Also ließ er vor dem Füttern immer einen Ton erklingen, und bald reichte der Ton allein. Fachleute nennen das klassische Konditionierung.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Pawlowscher_Hund"
+   },
+   "quelle": {
+    "name": "Wikipedia: Pawlowscher Hund",
+    "url": "https://de.wikipedia.org/wiki/Pawlowscher_Hund"
+   }
+  },
+  {
+   "id": "gesichter",
+   "typ": "fakt",
+   "thema": "psychologie",
+   "bild": "stecker",
+   "titel": "Du siehst hier Gesichter. Es sind aber nur Stecker und Dosen.",
+   "text": "Unser Gehirn sucht ständig nach Gesichtern und findet sie auch dort, wo keine sind: in Wolken, Autos und Steckdosen. Der Fachbegriff heißt Pareidolie. Anders als eine Halluzination verschwindet das Gesicht nicht, wenn du genau weißt, dass es keines ist. Schau noch einmal hin.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Pareidolie"
+   },
+   "quelle": {
+    "name": "Wikipedia: Pareidolie",
+    "url": "https://de.wikipedia.org/wiki/Pareidolie"
+   }
+  },
+  {
+   "id": "gesichtsblind",
+   "typ": "fakt",
+   "thema": "psychologie",
+   "bild": "kreuzung",
+   "titel": "Manche Menschen erkennen niemanden am Gesicht.",
+   "text": "Sie sehen Augen, Nase und Mund ganz normal, können das Gesicht aber keiner Person zuordnen. Das heißt Gesichtsblindheit und ist meistens angeboren. In einer Untersuchung in Münster traf es 17 von 689 Schülern und Studenten. Viele helfen sich mit Stimme, Gang und Kleidung.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Prosopagnosie"
+   },
+   "quelle": {
+    "name": "Wikipedia: Prosopagnosie",
+    "url": "https://de.wikipedia.org/wiki/Prosopagnosie"
+   }
+  },
+  {
+   "id": "olympus",
+   "typ": "fakt",
+   "thema": "weltall",
+   "bild": "olympus",
+   "titel": "Der höchste Berg im Sonnensystem steht auf dem Mars.",
+   "text": "Olympus Mons ist rund zweieinhalb Mal so hoch wie der Mount Everest und fast 600 Kilometer breit. Oben wärst du trotzdem enttäuscht: Der Vulkan steigt so flach an, dass du kaum merken würdest, dass du auf einem Berg stehst. 1971 ragte er aus einem Staubsturm heraus, der den ganzen Planeten verhüllte.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Olympus_Mons"
+   },
+   "quelle": {
+    "name": "Wikipedia: Olympus Mons",
+    "url": "https://de.wikipedia.org/wiki/Olympus_Mons"
+   }
+  },
+  {
+   "id": "goldplatte",
+   "typ": "fakt",
+   "thema": "weltall",
+   "bild": "goldplatte",
+   "titel": "Weit hinter Pluto fliegt eine Schallplatte mit Chuck Berry.",
+   "text": "1977 schickte die NASA zwei Raumsonden los, jede mit einer vergoldeten Platte an Bord. Darauf sind Grüße in 55 Sprachen und 90 Minuten Musik, von Mozart bis Chuck Berry. Auf der Hülle steht eine Anleitung zum Abspielen, falls sie jemand findet. Halten sollen die Platten rund 500 Millionen Jahre.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Voyager_Golden_Record"
+   },
+   "quelle": {
+    "name": "Wikipedia: Voyager Golden Record",
+    "url": "https://de.wikipedia.org/wiki/Voyager_Golden_Record"
+   }
+  },
+  {
+   "id": "pluto",
+   "typ": "fakt",
+   "thema": "weltall",
+   "bild": "pluto",
+   "titel": "Den Namen Pluto hat sich ein elfjähriges Mädchen ausgedacht.",
+   "text": "Venetia Burney aus Oxford mochte alte Sagen und schlug 1930 den Gott der Unterwelt vor. Für eine Runde um die Sonne braucht Pluto fast 248 Jahre. Seit seiner Entdeckung hat er also noch keine einzige geschafft. Ein Planet war er dabei nur 76 Jahre lang, seit 2006 gilt er als Zwergplanet.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Pluto"
+   },
+   "quelle": {
+    "name": "Wikipedia: Pluto",
+    "url": "https://de.wikipedia.org/wiki/Pluto"
+   }
+  },
+  {
+   "id": "saturn",
+   "typ": "fakt",
+   "thema": "weltall",
+   "bild": "saturn",
+   "titel": "Saturn ist leichter als Wasser.",
+   "text": "Er ist nach Jupiter der zweitgrößte Planet und wiegt so viel wie 95 Erden. Trotzdem bringt ein Liter Saturn im Durchschnitt nur rund 700 Gramm auf die Waage, ein Liter Wasser dagegen ein Kilo. Er besteht nämlich vor allem aus Wasserstoff und Helium. Kein anderer Planet im Sonnensystem ist so locker gebaut.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Saturn_(Planet)"
+   },
+   "quelle": {
+    "name": "Wikipedia: Saturn (Planet)",
+    "url": "https://de.wikipedia.org/wiki/Saturn_(Planet)"
+   }
+  },
+  {
+   "id": "fleck",
+   "typ": "fakt",
+   "thema": "weltall",
+   "bild": "jupiter",
+   "titel": "Dieser Sturm tobt seit mindestens 1878. Er ist größer als die Erde.",
+   "text": "Der Große Rote Fleck auf dem Jupiter ist etwa eineinhalb Mal so breit wie die Erde. An seinem Rand bläst es mit bis zu 680 Stundenkilometern, in der Mitte ist es fast windstill. Einen Fleck sah man dort schon im 17. Jahrhundert. Ob das derselbe Sturm war, ist umstritten.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Roter_Fleck"
+   },
+   "quelle": {
+    "name": "Wikipedia: Großer Roter Fleck",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Roter_Fleck"
+   }
+  },
+  {
+   "id": "enceladus",
+   "typ": "fakt",
+   "thema": "weltall",
+   "bild": "enceladus",
+   "titel": "Dieser Mond spuckt Wasser ins All.",
+   "text": "Enceladus kreist um den Saturn und ist von Eis bedeckt. Er wirft 99 Prozent des Sonnenlichts zurück, mehr als frischer Schnee. Am Südpol schießen riesige Fontänen aus Eiskristallen heraus, denn unter der Kruste liegt ein Meer. Darin könnte es heiße Quellen geben, ähnlich wie am Grund unserer Ozeane. Darum sucht man dort nach Leben.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Enceladus_(Mond)"
+   },
+   "quelle": {
+    "name": "Wikipedia: Enceladus (Mond)",
+    "url": "https://de.wikipedia.org/wiki/Enceladus_(Mond)"
+   }
+  },
+  {
+   "id": "axolotl",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "axolotl",
+   "titel": "Verliert er ein Bein, wächst ihm einfach ein neues.",
+   "text": "Der Axolotl kann Beine, Organe und sogar Teile von Gehirn und Herz nachwachsen lassen, meist ohne Fehler. Und er wird nie richtig erwachsen: Er bleibt sein Leben lang eine Larve mit Kiemen und bekommt trotzdem Junge. In freier Natur gibt es ihn nur bei Mexiko-Stadt, und dort ist er fast verschwunden.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Axolotl"
+   },
+   "quelle": {
+    "name": "Wikipedia: Axolotl",
+    "url": "https://de.wikipedia.org/wiki/Axolotl"
+   }
+  },
+  {
+   "id": "pando",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "pando",
+   "titel": "Dieser Wald ist ein einziger Baum.",
+   "text": "In Utah stehen etwa 47.000 Stämme, die alle an derselben Wurzel hängen. Das Ganze heißt Pando, lateinisch für „ich breite mich aus“, und wiegt geschätzt 6.000 Tonnen. Ein einzelner Stamm wird selten älter als 130 Jahre. Der Baum als Ganzes ist viele tausend Jahre alt, wie viele genau, ist umstritten.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Pando_(Baum)"
+   },
+   "quelle": {
+    "name": "Wikipedia: Pando (Baum)",
+    "url": "https://de.wikipedia.org/wiki/Pando_(Baum)"
+   }
+  },
+  {
+   "id": "totesmeer",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "totesmeer",
+   "titel": "Im Toten Meer kannst du liegen und Zeitung lesen.",
+   "text": "Das Wasser hat im Schnitt 28 Prozent Salz, das Mittelmeer nicht einmal vier. Dadurch ist es so schwer, dass es dich trägt. Kein See der Erde liegt tiefer: mehr als 400 Meter unter dem Meeresspiegel. Und er schrumpft. Der Wasserstand sinkt jedes Jahr um etwa einen Meter, weil der Jordan vorher schon angezapft wird.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Totes_Meer"
+   },
+   "quelle": {
+    "name": "Wikipedia: Totes Meer",
+    "url": "https://de.wikipedia.org/wiki/Totes_Meer"
+   }
+  },
+  {
+   "id": "uyuni",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "uyuni",
+   "titel": "Diese Fläche ist fast so groß wie Oberösterreich und besteht aus Salz.",
+   "text": "Der Salar de Uyuni in Bolivien ist der Rest eines Sees, der vor mehr als 10.000 Jahren austrocknete. Mit über 10.000 Quadratkilometern ist er die größte Salzpfanne der Erde. In der Regenzeit steht stellenweise Wasser darauf, und Flamingos kommen zum Brüten. Darunter liegt einer der größten Lithiumvorräte der Welt, der Stoff für unsere Akkus.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Salar_de_Uyuni"
+   },
+   "quelle": {
+    "name": "Wikipedia: Salar de Uyuni",
+    "url": "https://de.wikipedia.org/wiki/Salar_de_Uyuni"
+   }
+  },
+  {
+   "id": "baarle",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "baarle",
+   "titel": "Hier läuft die Staatsgrenze mitten durch den Ort.",
+   "text": "In Baarle liegen Stücke von Belgien in den Niederlanden, und in manchen davon liegen wieder Stücke der Niederlande. Darum gibt es fast alles doppelt: zwei Bürgermeister, zwei Polizeiwachen, zwei Stromnetze. Nur die Feuerwehr hat man 2008 zusammengelegt. 1995 wurde die Grenze auf den Zentimeter genau neu vermessen.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Baarle"
+   },
+   "quelle": {
+    "name": "Wikipedia: Baarle",
+    "url": "https://de.wikipedia.org/wiki/Baarle"
+   }
+  },
+  {
+   "id": "sokotra",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "sokotra",
+   "titel": "Aus diesem Baum fließt Drachenblut.",
+   "text": "So heißt das Harz der Drachenbäume auf der Insel Sokotra, die zum Jemen gehört. Verwendet wird es für Naturheilmittel und Weihrauch. Die Insel ist so abgelegen, dass sich dort viele Tiere und Pflanzen entwickelt haben, die es sonst nirgends gibt. Die Baumart gilt als Überbleibsel aus der Zeit der Dinosaurier.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Sokotra"
+   },
+   "quelle": {
+    "name": "Wikipedia: Sokotra",
+    "url": "https://de.wikipedia.org/wiki/Sokotra"
+   }
+  },
+  {
+   "id": "kaenguru",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "kaenguru",
+   "titel": "Ein Känguru kann drei Kinder gleichzeitig haben, jedes in einem anderen Alter.",
+   "text": "Eines hüpft schon neben ihr her, eines sitzt im Beutel, und eines wartet als winziger Embryo im Bauch. Dieser macht einfach Pause, bis der Beutel frei wird. Rote Riesenkängurus springen bis zu neun Meter weit und schaffen über 60 Stundenkilometer. Der Schwanz hält sie dabei im Gleichgewicht.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Rotes_Riesenk%C3%A4nguru"
+   },
+   "quelle": {
+    "name": "Wikipedia: Rotes Riesenkänguru",
+    "url": "https://de.wikipedia.org/wiki/Rotes_Riesenk%C3%A4nguru"
+   }
+  },
+  {
+   "id": "nauru",
+   "typ": "fakt",
+   "thema": "welt",
+   "bild": "nauru",
+   "titel": "Diese Insel war steinreich, und dann war der Boden weg.",
+   "text": "Nauru im Pazifik war fast ganz von Phosphat bedeckt, einem begehrten Dünger. Nach 1970 war das Land pro Kopf das zweitreichste der Welt. Der Staat kaufte eine Fluglinie und bezahlte sogar ein Musical in London, das sofort durchfiel. Als das Phosphat weniger wurde, war auch das Geld weg. Geblieben sind Felszacken im Inselinneren.",
+   "mehr": {
+    "name": "Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Nauru"
+   },
+   "quelle": {
+    "name": "Wikipedia: Nauru",
+    "url": "https://de.wikipedia.org/wiki/Nauru"
+   }
   }
  ]
 }
