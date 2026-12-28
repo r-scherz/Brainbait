@@ -1,6 +1,6 @@
 ---
 name: neue-beitraege
-description: Schreibt mindestens 20 neue Beiträge für Brainbait, mit geprüften Fakten und freien Fotos, und legt einen Pull Request an. Verwenden bei jedem Sitzungsstart in diesem Projekt oder wenn neue Beiträge gewünscht sind.
+description: Schreibt mindestens 20 neue Beiträge für Brainbait, mit geprüften Fakten und freien Fotos, und stellt sie online. Verwenden bei jedem Sitzungsstart in diesem Projekt oder wenn neue Beiträge gewünscht sind.
 ---
 
 # Neue Beiträge für Brainbait
@@ -10,7 +10,7 @@ Ziel: mindestens 20 neue Beiträge, verteilt auf mindestens 8 Themen. Mit dem Be
 ## 1. Ausgangspunkt
 
 - Den neuesten Stand von `main` holen.
-- Gibt es schon einen offenen Pull Request mit neuen Beiträgen, auf dessen Zweig weiterarbeiten. Sonst einen neuen Zweig von `main` anlegen.
+- Einen neuen Zweig von `main` anlegen. Gibt es noch einen offenen Pull Request, der nur neue Beiträge enthält, auf dessen Zweig weiterarbeiten.
 - `python3 werkzeug/bauen.py` zeigt, wie viele Beiträge jedes Thema hat. Themen mit wenigen Beiträgen zuerst füllen. Neue Themen sind willkommen, wenn mindestens 6 Beiträge dafür da sind.
 
 ## 2. Fakten suchen
@@ -52,6 +52,15 @@ Reihenfolge: Kennung, Thema, Bild, Titel, Text, Name des Wikipedia-Artikels.
 
 ## 6. Veröffentlichen
 
-- Sichern, hochladen und einen Pull Request nach `main` anlegen (oder den offenen ergänzen). Nicht selbst zusammenführen, das macht der Besitzer.
-- Zum Schluss den Link schicken und in zwei, drei Sätzen sagen, was neu ist und was nicht geprüft werden konnte.
+Der Besitzer hat entschieden: Neue Beiträge gehen ohne seine Freigabe direkt online. Das gilt nur für Beiträge und nur, wenn alles davon zutrifft:
+
+- Geändert sind nur `werkzeug/beitraege.py`, `werkzeug/bilder.json`, `daten/beitraege.json` und die Anzahl in `README.md`.
+- Bestehende Beiträge sind unverändert.
+- Alle Prüfungen aus Schritt 5 sind bestanden.
+
+Dann sichern, hochladen, einen Pull Request nach `main` anlegen und ihn gleich selbst zusammenführen.
+
+Trifft etwas nicht zu, oder ist das Zusammenführen in der Sitzung nicht erlaubt, den Pull Request offen lassen und dem Besitzer den Link schicken. Eine Sperre nie umgehen. Änderungen an der App selbst gibt immer der Besitzer frei.
+
+- Zum Schluss in zwei, drei Sätzen sagen, was neu ist und was nicht geprüft werden konnte.
 - Nichts einrichten, das Geld kosten könnte.
