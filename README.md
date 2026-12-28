@@ -2,7 +2,7 @@
 
 Lern-App fürs iPhone, die sich wie Instagram bedient. Idee und Regeln stehen in [KONZEPT.md](KONZEPT.md).
 Die Startseite ist ein Foto-Strom ohne Ende: ein Foto pro Bildschirm, darunter ein ganzer Absatz und ein Link zum Weiterlesen.
-Derzeit sind es 230 Beiträge.
+Derzeit sind es 741 Beiträge.
 
 ## Aufs iPhone bringen
 

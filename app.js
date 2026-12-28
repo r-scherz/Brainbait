@@ -74,7 +74,7 @@ const link = (url, text) => `<a href="${sicher(url)}" target="_blank" rel="noope
 
 function karteHtml(b) {
   const antwort = b.antworten && !faellig(b) && merk.antworten[b.id];
-  return `<article class="karte" data-id="${b.id}">
+  return `<article class="karte${b.antworten ? " mitfrage" : ""}" data-id="${b.id}">
     <div class="kbild" data-tat="bild">${foto(b.bild)}</div>
     <div class="ktext">
       <div class="kkopf"><button data-tat="thema">${sicher(themen[b.thema].name)}</button></div>
@@ -99,11 +99,13 @@ function frageHtml(b, antwort) {
 }
 
 const mischen = liste => liste.map(b => [Math.random(), b]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
-// Nie zweimal dasselbe Thema hintereinander, solange noch ein anderes da ist.
+// Nie zweimal dasselbe Thema und nie zwei Fragen hintereinander, solange noch etwas anderes da ist.
 function abwechseln(liste) {
   const rest = [...liste], neu = [];
   while (rest.length) {
-    const i = rest.findIndex(b => b.thema !== neu.at(-1)?.thema);
+    const vor = neu.at(-1), anders = b => b.thema !== vor?.thema;
+    let i = rest.findIndex(b => anders(b) && !(b.antworten && vor?.antworten));
+    if (i < 0) i = rest.findIndex(anders);
     neu.push(...rest.splice(Math.max(0, i), 1));
   }
   return neu;

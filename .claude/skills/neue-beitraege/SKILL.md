@@ -33,6 +33,20 @@ Neue Beiträge kommen ans Ende von `BEITRAEGE` in `werkzeug/beitraege.py`:
 
 Reihenfolge: Kennung, Thema, Bild, Titel, Text, Name des Wikipedia-Artikels.
 
+Etwa jeder zehnte Beitrag ist eine Frage. Die Antworten stehen vor dem Text, die Zahl danach sagt, welche stimmt (gezählt ab 0):
+
+```python
+    frage("ubahn", "technik", "ubahn",
+          "In welcher Stadt fuhr die erste U-Bahn?",
+          ["Paris", "Budapest", "London", "New York"], 2,
+          "Am 10. Januar 1863 ging es zwischen Paddington und Farringdon los. …",
+          "U-Bahn"),
+```
+
+- Zwei bis vier kurze Antworten, die Anzahl wechselt ab. Die richtige steht nicht immer an derselben Stelle.
+- Der Text erscheint erst nach dem Antworten und erklärt die Lösung. Hier reichen 150 Zeichen.
+- Falsche Antworten klingen möglich, sind aber eindeutig falsch.
+
 - Der Titel macht neugierig, stimmt aber genau. Höchstens 80 Zeichen.
 - Der Text hat 250 bis 400 Zeichen, ist für sich allein verständlich und endet mit einem ganzen Satz.
 - Einfache, kurze Sätze ohne Fachwörter. Keine Floskeln, keine Gedankenstriche, keine Ausrufe.

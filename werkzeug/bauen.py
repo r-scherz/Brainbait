@@ -34,6 +34,9 @@ def main():
     fehler = [f"{i}: Kennung doppelt" for i, n in anzahl.items() if n > 1]
     fehler += [f"{b['id']}: Text hat {len(b['text'])} Zeichen" for b in BEITRAEGE if len(b["text"]) > 400]
     fehler += [f"{b['id']}: Thema {b['thema']} gibt es nicht" for b in BEITRAEGE if b["thema"] not in {t[0] for t in THEMEN}]
+    for b in BEITRAEGE:
+        if "antworten" in b and not (2 <= len(set(b["antworten"])) == len(b["antworten"]) <= 4 and 0 <= b["richtig"] < len(b["antworten"])):
+            fehler.append(f"{b['id']}: Fragen brauchen 2 bis 4 verschiedene Antworten, und richtig zählt ab 0")
     if fehler:
         sys.exit("\n".join(fehler))
     daten = {
@@ -45,6 +48,7 @@ def main():
     ziel.write_text(json.dumps(daten, ensure_ascii=False, indent=1) + "\n")
     lies = WURZEL / "README.md"
     lies.write_text(re.sub(r"Derzeit sind es \d+ Beiträge", f"Derzeit sind es {len(BEITRAEGE)} Beiträge", lies.read_text()))
+    print(sum("antworten" in b for b in BEITRAEGE), "davon sind Fragen")
     print(len(BEITRAEGE), "Beiträge:", ", ".join(f"{n} {proThema[i]}" for i, n, _ in THEMEN))
 
 
