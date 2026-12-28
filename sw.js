@@ -1,5 +1,5 @@
 // Hält die App und alles bereits Gesehene am Handy vor, damit sie auch ohne Netz läuft.
-const APP = "app-1", MEDIEN = "medien-1";
+const APP = "app-2", MEDIEN = "medien-1";
 const GRUND = ["./", "app.css", "app.js", "daten/beitraege.json", "fonts/schibsted.woff2", "manifest.webmanifest", "icon.svg", "icon-180.png"];
 
 self.addEventListener("install", e => {

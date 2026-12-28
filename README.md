@@ -1,7 +1,8 @@
 # Brainbait
 
 Lern-App fürs iPhone, die sich wie Instagram bedient. Idee und Regeln stehen in [KONZEPT.md](KONZEPT.md).
-Das hier ist die Testversion mit 20 Beiträgen.
+Die Startseite ist ein Foto-Strom ohne Ende: ein Foto pro Bildschirm, darunter ein ganzer Absatz und ein Link zum Weiterlesen.
+Derzeit sind es 63 Beiträge, 12 davon gibt es auch als Video.
 
 ## Aufs iPhone bringen
 

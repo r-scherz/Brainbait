@@ -54,7 +54,8 @@ const pumpe = () => {
 };
 
 /* ---------- Auswahl und Reihenfolge ---------- */
-const passt = b => !merk.themenAus.includes(b.thema) && !merk.gemeldet.some(g => g.id === b.id) && (!merk.muede || b.typ === "video");
+const passt = b => !merk.themenAus.includes(b.thema) && !gemeldet(b);
+const gemeldet = b => merk.gemeldet.some(g => g.id === b.id);
 const ABSTAND = [2, 7, 30];
 // Beantwortete Fragen kommen nach 2, 7 und 30 Tagen wieder.
 const faellig = b => {
@@ -65,7 +66,7 @@ function reihenfolge(liste) {
   const mag = {};
   for (const id of merk.herz) { const t = beitraege[id]?.thema; if (t) mag[t] = (mag[t] || 0) + 1; }
   for (const [t, n] of Object.entries(merk.weniger)) mag[t] = (mag[t] || 0) - 2 * n;
-  const wert = (b, i) => i - 1.5 * Math.max(-6, Math.min(4, mag[b.thema] || 0)) + (faellig(b) ? -100 : merk.gesehen[b.id] ? 100 : 0);
+  const wert = (b, i) => i - 1.5 * Math.max(-6, Math.min(4, mag[b.thema] || 0)) + (faellig(b) ? -1000 : merk.gesehen[b.id] ? 1000 : 0);
   const nach = liste.map((b, i) => [wert(b, i), b]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
   // Jeder fünfte Beitrag ist eine Überraschung von weiter hinten.
   const neu = nach.filter(b => !merk.gesehen[b.id]);
@@ -73,51 +74,97 @@ function reihenfolge(liste) {
   return [...nach.filter(faellig), ...neu.filter(b => !faellig(b)), ...nach.filter(b => merk.gesehen[b.id] && !faellig(b))];
 }
 
-/* ---------- Beitrag auf der Startseite ---------- */
+/* ---------- Startseite: ein Beitrag pro Bildschirm, ohne Ende ---------- */
 const gedrueckt = (liste, id) => `aria-pressed="${merk[liste].includes(id)}"`;
 const minuten = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
+const link = (url, text) => `<a href="${sicher(url)}" target="_blank" rel="noopener">${sicher(text)}</a>`;
 
-function beitragHtml(b, offen = false) {
-  const t = themen[b.thema];
-  const frage = b.antworten;
-  const antwort = frage && !faellig(b) && merk.antworten[b.id];
-  let unten = "";
-  if (frage) unten = `<div class="frage">${frageHtml(b, antwort)}</div>`;
-  else if (b.text) unten = offen ? langHtml(b) : `<p class="kurz" data-tat="mehr"><span>${sicher(b.text)}</span><button class="mehr">… mehr</button></p>`;
-  return `<article class="beitrag" data-id="${b.id}">
-    <div class="wer"><button class="name" data-tat="thema">${mini(t.bild)}${sicher(t.name)}</button><button class="punkte" data-tat="menue" aria-label="Mehr">${zeichen("mehr")}</button></div>
-    <div class="bild" data-tat="bild">${foto(b.bild)}${b.typ === "video" ? `<span class="spielt">${minuten(b.dauer)}${zeichen("videos")}</span>` : ""}</div>
-    <div class="knoepfe">
-      <button data-tat="herz" aria-label="Gefällt mir" ${gedrueckt("herz", b.id)}>${zeichen("herz")}</button>
-      <button data-tat="senden" aria-label="Teilen">${zeichen("senden")}</button>
-      <button data-tat="merken" aria-label="Speichern" ${gedrueckt("merken", b.id)}>${zeichen("merken")}</button>
+function karteHtml(b) {
+  const antwort = b.antworten && !faellig(b) && merk.antworten[b.id];
+  return `<article class="karte" data-id="${b.id}">
+    <div class="kbild" data-tat="bild">${foto(b.bild)}</div>
+    <div class="ktext">
+      <div class="kkopf"><button data-tat="thema">${sicher(themen[b.thema].name)}</button>${b.typ === "video" ? `<button data-tat="video">${zeichen("videos")}Als Video, ${minuten(b.dauer)}</button>` : ""}</div>
+      <h2>${sicher(b.titel)}</h2>
+      ${b.antworten ? `<div class="frage">${frageHtml(b, antwort)}</div>` : `<p>${sicher(b.text)}</p>`}
+      <div class="kfuss">${link(b.mehr.url, "Weiter auf " + b.mehr.name)}
+        <button data-tat="herz" aria-label="Gefällt mir" ${gedrueckt("herz", b.id)}>${zeichen("herz")}</button>
+        <button data-tat="merken" aria-label="Speichern" ${gedrueckt("merken", b.id)}>${zeichen("merken")}</button>
+        <button data-tat="senden" aria-label="Teilen">${zeichen("senden")}</button>
+        <button data-tat="menue" aria-label="Mehr">${zeichen("mehr")}</button>
+      </div>
     </div>
-    <h2>${sicher(b.titel)}</h2>${unten}
   </article>`;
 }
-const langHtml = b => `<p>${sicher(b.text)}</p><button class="herkunft" data-tat="quelle">Quelle ansehen</button>`;
 function frageHtml(b, antwort) {
   return `<ul class="antworten">${b.antworten.map((a, i) => {
     if (!antwort) return `<li><button data-tat="antwort" data-nr="${i}">${sicher(a)}</button></li>`;
-    const art = i === b.richtig ? "richtig" : i === antwort.nr ? "falsch" : "egal";
-    return `<li><button disabled class="${art}">${sicher(a)}${art === "richtig" ? zeichen("haken") : art === "falsch" ? zeichen("kreuz") : ""}</button></li>`;
-  }).join("")}</ul>${antwort ? langHtml(b) : ""}`;
+    if (i !== b.richtig && i !== antwort.nr) return "";
+    const art = i === b.richtig ? "richtig" : "falsch";
+    return `<li><button disabled class="${art}">${sicher(a)}${zeichen(art === "richtig" ? "haken" : "kreuz")}</button></li>`;
+  }).join("")}</ul>${antwort ? `<p>${sicher(b.text)}</p>` : ""}`;
 }
 
-function feedBauen() {
-  const liste = reihenfolge(daten.beitraege.filter(passt));
-  $("#feed").innerHTML = liste.length
-    ? liste.map(b => beitragHtml(b)).join("") + `<p class="ende">Das waren alle ${liste.length} Beiträge der Testversion.</p>`
-    : `<p class="ende">Hier ist gerade nichts. Unter Entdecken kannst du Themen wieder einschalten.</p>`;
-  $$("#feed .beitrag").forEach(e => gesehenWaechter.observe(e));
-}
-const gesehenWaechter = new IntersectionObserver(eintraege => {
-  for (const e of eintraege) {
-    const id = e.target.dataset.id;
-    clearTimeout(e.target.uhr);
-    if (e.isIntersecting && !merk.gesehen[id]) e.target.uhr = setTimeout(() => { merk.gesehen[id] = Date.now(); sichern(); }, 1500);
+const mischen = liste => liste.map(b => [Math.random(), b]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+// Nie zweimal dasselbe Thema hintereinander, solange noch ein anderes da ist.
+function abwechseln(liste) {
+  const rest = [...liste], neu = [];
+  while (rest.length) {
+    const i = rest.findIndex(b => b.thema !== neu.at(-1)?.thema);
+    neu.push(...rest.splice(Math.max(0, i), 1));
   }
-}, { threshold: .6 });
+  return neu;
+}
+let nurThema = "", vorrat = [], runde = 0;
+const feedListe = () => daten.beitraege.filter(b => !gemeldet(b) && !(merk.muede && b.antworten) && (nurThema ? b.thema === nurThema : passt(b)));
+
+function feedBauen(zuerst) {
+  const alle = feedListe();
+  // Erst Neues, dann schon Gesehenes.
+  const liste = reihenfolge(mischen(alle));
+  const alt = liste.filter(b => merk.gesehen[b.id] && !faellig(b));
+  vorrat = [...abwechseln(liste.filter(b => !alt.includes(b))), ...abwechseln(alt)];
+  // Nicht mit einer Frage anfangen.
+  if (vorrat[0]?.antworten) vorrat.splice(3, 0, vorrat.shift());
+  if (zuerst) vorrat = [beitraege[zuerst], ...vorrat.filter(b => b.id !== zuerst)];
+  runde = 1;
+  feedWaechter.disconnect();
+  $("#feed").innerHTML = alle.length ? "" : `<p class="leer">Hier ist gerade nichts. Unter Entdecken kannst du Themen wieder einschalten.</p>`;
+  $("#feed").scrollTop = 0;
+  nachlegen();
+  $("#wahl").innerHTML = [{ id: "", name: "Alle" }, ...daten.themen].map(t => `<button data-tat="wahl" data-thema="${t.id}" aria-pressed="${t.id === nurThema}">${sicher(t.name)}</button>`).join("");
+}
+function nachlegen() {
+  let neueRunde = false;
+  if (!vorrat.length) {
+    const alle = feedListe(), letzter = $("#feed").lastElementChild?.dataset.id;
+    if (alle.length < 2) return;
+    vorrat = abwechseln(mischen(alle));
+    if (vorrat[0].id === letzter) vorrat.push(vorrat.shift());
+    runde++;
+    neueRunde = runde === 2;
+  }
+  const vorher = $("#feed").children.length;
+  $("#feed").insertAdjacentHTML("beforeend", vorrat.splice(0, 5).map(karteHtml).join(""));
+  const neu = [...$("#feed").children].slice(vorher).filter(e => e.matches(".karte"));
+  if (neueRunde && neu[0]) neu[0].dataset.vonVorne = 1;
+  neu.forEach(e => feedWaechter.observe(e));
+}
+const feedWaechter = new IntersectionObserver(eintraege => {
+  for (const { target: el, isIntersecting } of eintraege) {
+    clearTimeout(el.uhr);
+    if (!isIntersecting) continue;
+    const id = el.dataset.id;
+    el.uhr = setTimeout(() => { merk.gesehen[id] ||= Date.now(); sichern(); }, 1500);
+    if (el.dataset.vonVorne) { delete el.dataset.vonVorne; sagen("Du hast hier alles gesehen. Es geht von vorne los."); }
+    if (!el.nextElementSibling?.nextElementSibling?.nextElementSibling) nachlegen();
+  }
+}, { root: $("#feed"), threshold: .6 });
+function themaWaehlen(id) {
+  nurThema = id;
+  feedBauen();
+  $("#wahl [aria-pressed=true]").scrollIntoView({ inline: "center", block: "nearest" });
+}
 
 /* ---------- Videos ---------- */
 const ton = new Audio();
@@ -250,7 +297,7 @@ function profilBauen() {
     <h2 class="abschnitt" style="padding-top:8px">Gespeichert</h2>
     ${liste.length ? gitter(liste) : `<p class="nichts">Tippe bei einem Beitrag auf das Lesezeichen, dann findest du ihn hier wieder.</p>`}
     <h2 class="abschnitt">Einstellungen</h2>
-    <div class="zeile"><span>Müde<small>Nur Videos, keine Fragen</small></span>${schalter("muede", merk.muede, "Müde")}</div>
+    <div class="zeile"><span>Müde<small>Keine Fragen auf der Startseite</small></span>${schalter("muede", merk.muede, "Müde")}</div>
     <div class="zeile"><span>Ton bei Videos</span>${schalter("ton", !merk.stumm, "Ton bei Videos")}</div>
     ${merk.gemeldet.length ? `<button class="zeile" data-tat="gemeldet"><span>Gemeldete Beiträge<small>${merk.gemeldet.length} ausgeblendet</small></span></button>` : ""}
     <button class="zeile" data-tat="nachweise"><span>Bildnachweise</span></button>
@@ -276,7 +323,12 @@ const themaZeigen = id => einzelnZeigen(themen[id].name, gitter(daten.beitraege.
 function oeffnen(id) {
   const b = beitraege[id];
   if (b.typ === "video") wechseln("videos", id);
-  else einzelnZeigen(themen[b.thema].name, beitragHtml(b, true));
+  else imFeedZeigen(id);
+}
+function imFeedZeigen(id) {
+  nurThema = "";
+  wechseln("start");
+  feedBauen(id);
 }
 
 /* ---------- Blatt von unten ---------- */
@@ -287,7 +339,6 @@ let blattStart = null;
 blatt.addEventListener("touchstart", e => { blattStart = blatt.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
 blatt.addEventListener("touchend", e => { if (blattStart !== null && e.changedTouches[0].clientY - blattStart > 70) blatt.close(); });
 
-const link = (url, text) => `<a href="${sicher(url)}" target="_blank" rel="noopener">${sicher(text)}</a>`;
 const nachweis = key => {
   const b = daten.bilder[key];
   return `<p>${link(b.seite, b.was)}<br><small>${sicher(b.urheber)}, ${b.lizenzUrl ? link(b.lizenzUrl, b.lizenz) : sicher(b.lizenz)}, Wikimedia Commons, Ausschnitt</small></p>`;
@@ -338,8 +389,9 @@ const taten = {
   senden: teilen,
   menue: menueZeigen,
   quelle: quelleZeigen,
-  mehr: (b, el) => { el.outerHTML = langHtml(b); },
-  thema: (b, el) => themaZeigen(el.dataset.thema || b.thema),
+  video: b => wechseln("videos", b.id),
+  wahl: (b, el) => themaWaehlen(el.dataset.thema),
+  thema: (b, el) => el.closest(".karte") ? themaWaehlen(b.thema) : themaZeigen(el.dataset.thema || b.thema),
   oeffnen: b => oeffnen(b.id),
   zurueck: einzelnZu,
   zu: () => blatt.close(),
@@ -358,6 +410,7 @@ const taten = {
     merk.gemeldet.push({ id: b.id, am: Date.now() });
     sichern(); blatt.close();
     $$(`#feed [data-id="${b.id}"]`).forEach(e => e.remove());
+    vorrat = vorrat.filter(v => v.id !== b.id);
     const f = $(`.film[data-id="${b.id}"]`);
     if (f) { if (f === film) filmAus(); f.remove(); rollenliste = ""; }
     einzelnZu();
@@ -395,19 +448,8 @@ document.addEventListener("click", e => {
     // Steht das Video, sofort starten: Das iPhone erlaubt Ton nur direkt beim Tippen.
     if (ton.paused) return abspielen();
     tippUhr = setTimeout(() => { ton.pause(); film?.classList.add("wartet"); }, 280);
-  } else if (b.typ === "video") {
-    tonFreischalten(b);
-    tippUhr = setTimeout(() => wechseln("videos", b.id), 280);
   }
 });
-// Schon beim ersten Tippen starten, sonst bleibt das iPhone stumm.
-function tonFreischalten(b) {
-  if (ton.dataset.frei) return;
-  ton.src = b.ton;
-  ton.muted = true;
-  ton.play().then(() => { ton.dataset.frei = 1; if (!film) ton.pause(); }, () => {}).finally(tonZeigen);
-}
-
 function schalterTippen(s) {
   const an = s.getAttribute("aria-checked") !== "true";
   s.setAttribute("aria-checked", an);
@@ -422,13 +464,12 @@ function muedeSetzen(an) {
   sichern();
   $("#muede").setAttribute("aria-pressed", an);
   feedBauen();
-  $("#start").scrollTop = 0;
 }
-$("#muede").onclick = () => { muedeSetzen(!merk.muede); sagen(merk.muede ? "Müde: nur Videos, keine Fragen" : "Wieder alles gemischt"); };
+$("#muede").onclick = () => { muedeSetzen(!merk.muede); sagen(merk.muede ? "Müde: keine Fragen" : "Wieder alles gemischt"); };
 
 /* ---------- Bereiche wechseln ---------- */
 function leisteFaerben() {
-  const dunkel = !$("#videos").hidden && $("#einzeln").hidden;
+  const dunkel = (!$("#videos").hidden || !$("#start").hidden) && $("#einzeln").hidden;
   $("meta[name=theme-color]").content = dunkel ? "#000000" : "#ffffff";
 }
 function filmSichtbarStarten() {
@@ -439,7 +480,7 @@ function wechseln(ziel, id) {
   const jetzt = $("nav [aria-current]").dataset.ziel;
   const warOffen = !$("#einzeln").hidden;
   $("#einzeln").hidden = true;
-  if (jetzt === ziel && !id && ziel !== "videos" && !warOffen) $("#" + ziel).scrollTo({ top: 0, behavior: "smooth" });
+  if (jetzt === ziel && !id && ziel !== "videos" && !warOffen) $(ziel === "start" ? "#feed" : "#" + ziel).scrollTo({ top: 0, behavior: "smooth" });
   for (const n of $$("nav button")) {
     const an = n.dataset.ziel === ziel;
     an ? n.setAttribute("aria-current", "page") : n.removeAttribute("aria-current");
@@ -470,5 +511,5 @@ tonZeigen();
 feedBauen();
 entdeckenBauen();
 const anker = location.hash.slice(1);
-if (beitraege[anker]) { oeffnen(anker); history.replaceState(null, "", location.pathname); }
+if (beitraege[anker]) { imFeedZeigen(anker); history.replaceState(null, "", location.pathname); }
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
